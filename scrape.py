@@ -306,6 +306,9 @@ def main():
             print(f"! listing failed {url}: {e}", file=sys.stderr)
             continue
         print(f"{url}: {len(found)} agendas")
+        from collections import Counter
+        print("  boards seen:", dict(Counter(a["board"] for a in found)))
+        print("  sample titles:", [a["title"][:60] for a in found[:3]])
         listings += [a for a in found if board_wanted(a["board"], cfg.get("boards"))]
 
     new = update(state, listings, today)
