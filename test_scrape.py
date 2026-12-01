@@ -67,6 +67,12 @@ class Parsing(unittest.TestCase):
         self.assertEqual(got[1]["url"], "https://x.org/AgendaCenter/ViewFile/Agenda/_01192026-1120")
         self.assertEqual(got[2]["board"], "Board of Commissioners")
 
+    def test_date_headings_do_not_replace_board(self):
+        html_ = ('<h2>Planning Board</h2><h3>Nov 16, 2026 \u2014 Posted Nov 13, 2026 3:01 PM</h3>'
+                 '<a href="/AgendaCenter/ViewFile/Agenda/_11162026-593">Planning Board Regular Meeting Agenda (PDF)</a>')
+        got = scrape.parse_listing(html_, "https://x.org/AgendaCenter")
+        self.assertEqual(got[0]["board"], "Planning Board")
+
     def test_board_filter(self):
         wanted = ["Planning Board", "Board of Commissioners"]
         self.assertTrue(scrape.board_wanted("Planning Board", wanted))

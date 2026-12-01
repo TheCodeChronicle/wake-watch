@@ -26,7 +26,7 @@ STATE = HERE / "data" / "state.json"
 PAGE = HERE / "docs" / "index.html"
 
 UA = "wake-watch/0.1 (resident tool; contact: see repo)"
-MAX_PDFS_PER_RUN = 40
+MAX_PDFS_PER_RUN = 80
 NEW_BADGE_DAYS = 7
 
 # ---------------------------------------------------------------- parsing
@@ -73,7 +73,8 @@ class AgendaParser(HTMLParser):
         if tag in ("h2", "h3") and self._in_heading:
             self._in_heading = False
             text = " ".join("".join(self._heading_buf).split())
-            if text:
+            # Date lines ("Nov 17, 2026 — Posted ...") are also headings; skip them.
+            if text and not re.search(r"\b(19|20)\d\d\b|Posted", text):
                 self.heading = text
         elif tag == "a" and self._href:
             m = LINK_RE.search(self._href)
@@ -309,7 +310,7 @@ def main():
         from collections import Counter
         print("  boards seen:", dict(Counter(a["board"] for a in found)))
         print("  sample titles:", [a["title"][:60] for a in found[:3]])
-        listings += [a for a in found if board_wanted(a["board"], cfg.get("boards"))]
+        listings += [a for a in found if board_wanted(a["board"] or a["title"], cfg.get("boards"))]
 
     new = update(state, listings, today)
     state["baseline"] = False
