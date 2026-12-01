@@ -1,0 +1,10 @@
+{
+  "base": "https://www.fuquay-varina.org",
+  "listing_urls": [
+    "/AgendaCenter",
+    "/AgendaCenter/Planning-Board-3",
+    "/AgendaCenter/Board-of-Commissioners-2",
+    "/AgendaCenter/Board-of-Adjustment-4"
+  ],
+  "boards": ["Planning Board", "Board of Commissioners", "Board of Adjustment"]
+}
