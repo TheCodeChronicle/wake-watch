@@ -1,4 +1,1201 @@
 {
-  "agendas": {},
+  "agendas": {
+    "538": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "538",
+      "items": [
+        {
+          "acres": null,
+          "address": "9713 Eden Trail",
+          "case": "ANX 2025-21",
+          "context": "Voluntary Annexation Petition - Yudith C. Argueta Rivera & Jose Ismael Rivera Garay, 9713 Eden Trail - PIN 0688172970 - ANX-2025-21 - (Davison) - Item 7.B",
+          "pins": [
+            "0688172970"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "1212 Rogers Rd",
+          "case": "REZ 2025-08",
+          "context": "Zoning Map Amendment - The Curry Engineering Group, PLLC - 1212 Rogers Rd - PIN 0665355634 - REZ-2025-08 - (ITEM TO BE TABLED) (Davison) - Item 7.A",
+          "pins": [
+            "0665355634"
+          ]
+        }
+      ],
+      "meeting_date": "2026-01-05",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_01052026-538"
+    },
+    "539": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-01",
+      "id": "539",
+      "items": [
+        {
+          "acres": null,
+          "address": "5800 Johnson Pond Road",
+          "case": "REZ 2025-09",
+          "context": "Zoning Map Amendment - Blake Massengill, Massengill Design Build - 5800 Johnson Pond Road - PIN 0678425427 - REZ-2025-09",
+          "pins": [
+            "0678425427"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "2228 N Main Street",
+          "case": "REZ 2025-15",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 2228 N Main Street - PIN 0677556603 - REZ-2025-15",
+          "pins": [
+            "0677556603"
+          ]
+        }
+      ],
+      "meeting_date": "2026-01-13",
+      "title": "Planning Board Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_01132026-539"
+    },
+    "540": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-01",
+      "id": "540",
+      "items": [
+        {
+          "acres": null,
+          "address": "1300 Ivey Grove Ct",
+          "case": "SUP 2025-02",
+          "context": "Special Use Permit Petition - 1300 Ivey Grove Ct - Kateryna Ripa - PIN 0666610140 - BOA- SUP-2025-02",
+          "pins": [
+            "0666610140"
+          ]
+        }
+      ],
+      "meeting_date": "2026-01-14",
+      "title": "Board of Adjustment Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_01142026-540"
+    },
+    "541": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "541",
+      "items": [
+        {
+          "acres": null,
+          "address": "1212 Rogers Rd",
+          "case": "REZ 2025-08",
+          "context": "Zoning Map Amendment - The Curry Engineering Group, PLLC - 1212 Rogers Rd - PIN 0665355634 - REZ-2025-08 - (Davison) - Item 6.A",
+          "pins": [
+            "0665355634"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "5800 Johnson Pond Road",
+          "case": "REZ 2025-09",
+          "context": "Zoning Map Amendment - Blake Massengill, Massengill Design Build - 5800 Johnson Pond Road - PIN 0678425427 - REZ-2025-09 - (FIRST READING) - (Davison) - Item 11.F 1",
+          "pins": [
+            "0678425427"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "2228 N Main Street",
+          "case": "REZ 2025-15",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 2228 N Main Street - PIN 0677556603 - REZ-2025-15 - (FIRST READING) - (Davison) - Item 11.G",
+          "pins": [
+            "0677556603"
+          ]
+        }
+      ],
+      "meeting_date": "2026-01-20",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_01202026-541"
+    },
+    "542": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "542",
+      "items": [
+        {
+          "acres": null,
+          "address": "5800 Johnson Pond Road",
+          "case": "REZ 2025-09",
+          "context": "Zoning Map Amendment - Blake Massengill, Massengill Design Build - 5800 Johnson Pond Road - PIN 0678425427 - REZ-2025-09 - (Davison) - Item 7.A",
+          "pins": [
+            "0678425427"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "2228 N Main Street",
+          "case": "REZ 2025-15",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 2228 N Main Street - PIN 0677556603 - REZ-2025-15 - (Davison) - Item 7.B",
+          "pins": [
+            "0677556603"
+          ]
+        }
+      ],
+      "meeting_date": "2026-02-02",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_02022026-542"
+    },
+    "547": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-01",
+      "id": "547",
+      "items": [
+        {
+          "acres": null,
+          "address": "7601 Purfoy Road",
+          "case": "REZ 2025-13",
+          "context": "Zoning Map Amendment - Penny Allen, New Horizon Academy - 7601 Purfoy Road - PIN 0666795819 - REZ-2025-13 - (ITEM TO BE TABLED)",
+          "pins": [
+            "0666795819"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "220 W Academy Street",
+          "case": "REZ 2025-16",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 220 W Academy Street - PIN 0656879758 - REZ-2025-16",
+          "pins": [
+            "0656879758"
+          ]
+        }
+      ],
+      "meeting_date": "2026-02-16",
+      "title": "Planning Board Regular Meeting Agenda",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_02162026-547"
+    },
+    "548": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "548",
+      "items": [
+        {
+          "acres": null,
+          "address": "220 W Academy Street",
+          "case": "REZ 2025-16",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 220 W Academy Street - PIN 0656879758 - REZ-2025-16 - (FIRST READING) - (Davison) - Item 1",
+          "pins": [
+            "0656879758"
+          ]
+        }
+      ],
+      "meeting_date": "2026-02-17",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_02172026-548"
+    },
+    "549": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "549",
+      "items": [
+        {
+          "acres": null,
+          "address": "220 W Academy Street",
+          "case": "REZ 2025-16",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 220 W Academy Street - PIN 0656879758 - REZ-2025-16 - (Davison) - Item 7.A",
+          "pins": [
+            "0656879758"
+          ]
+        }
+      ],
+      "meeting_date": "2026-03-09",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_03092026-549"
+    },
+    "551": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-01",
+      "id": "551",
+      "items": [
+        {
+          "acres": null,
+          "address": "304 E Broad Street",
+          "case": "REZ 2024-21",
+          "context": "Zoning Map Amendment - Brian Duncan - 304 E Broad Street - PIN 0667012564 - REZ-2024-21 (ITEM TO BE TABLED)",
+          "pins": [
+            "0667012564"
+          ]
+        }
+      ],
+      "meeting_date": "2026-03-16",
+      "title": "The Planning Board meeting scheduled for March 16 has been canceled due to adverse weather. The next scheduled meeting is April 20.",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_03162026-551"
+    },
+    "552": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "552",
+      "items": [
+        {
+          "acres": null,
+          "address": "5255 Wade Nash Road",
+          "case": "ANX 2023-13",
+          "context": "Grimes, David Charles Davis, Dava Davis Scott Revocable Trust, & Rebecca Shelton Davis, FUQUAY-VARINA BOARD MEETING BOARD MEETING AGENDA MARCH 24, 2026 1 5441, 0, 5301, & 5255 Wade Nash Road - PINs 0647992082, 0657080903, 0657097344, & 0657191010 - ANX-2023-13 - (Davison) - Item 8.A",
+          "pins": [
+            "0647992082",
+            "0657080903",
+            "0657097344",
+            "0657191010"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "6475 Hilltop Road",
+          "case": "ANX 2026-01",
+          "context": "Voluntary Annexation Petition - TJ Homes LLC, 6475 Hilltop Road - PIN 0687430130 - ANX-2026-01 - (Davison) - Item 8.B",
+          "pins": [
+            "0687430130"
+          ]
+        }
+      ],
+      "meeting_date": "2026-03-24",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_03242026-552"
+    },
+    "553": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "553",
+      "items": [
+        {
+          "acres": null,
+          "address": "5255 Wade Nash Road",
+          "case": "ANX 2023-13",
+          "context": "Voluntary Annexation Petition - Collin H. Grimes, Jennifer P. Grimes, David Charles Davis, Dava Davis Scott Revocable Trust, & Rebecca Shelton Davis, 5441, 0, 5301, & 5255 Wade Nash Road - PINs 0647992082, 0657080903, 0657097344, & 0657191010 - ANX-2023-13 - (ITEM TO BE TABLED) - Item 7.A",
+          "pins": [
+            "0647992082",
+            "0657080903",
+            "0657097344",
+            "0657191010"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "6475 Hilltop Road",
+          "case": "ANX 2026-01",
+          "context": "Voluntary Annexation Petition - TJ Homes LLC, 6475 Hilltop Road - PIN 0687430130 - ANX-2026-01 - (Davison) - Item 7.B",
+          "pins": [
+            "0687430130"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "1210 Phelps West Road",
+          "case": "ANX 2026-02",
+          "context": "Voluntary Annexation Petition - Phelps West Farms LLC, 1210 Phelps West Road - PIN 0656275037 - ANX-2026-02 - (Davison) - Item 8.A",
+          "pins": [
+            "0656275037"
+          ]
+        }
+      ],
+      "meeting_date": "2026-04-07",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_04072026-553"
+    },
+    "555": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-01",
+      "id": "555",
+      "items": [
+        {
+          "acres": null,
+          "address": "1340 Forest Fern Lane",
+          "case": "SUP 2026-01",
+          "context": "Special Use Permit Petition - 1340 Forest Fern Lane - Diana Alejandra Becerra Torres - PIN 0657214731 - BOA- SUP-2026-01",
+          "pins": [
+            "0657214731"
+          ]
+        }
+      ],
+      "meeting_date": "2026-04-13",
+      "title": "Board of Adjustment Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_04132026-555"
+    },
+    "556": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-01",
+      "id": "556",
+      "items": [
+        {
+          "acres": null,
+          "address": "304 E Broad Street",
+          "case": "REZ 2024-21",
+          "context": "Zoning Map Amendment - Brian Duncan - 304 E Broad Street - PIN 0667012564 - REZ-2024-21 (ITEM TO BE TABLED)",
+          "pins": [
+            "0667012564"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "708 S Fuquay Avenue",
+          "case": "REZ 2026-02",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 708 S Fuquay Avenue - PIN 0656948640 - REZ-2026-02",
+          "pins": [
+            "0656948640"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "501 North Street",
+          "case": "REZ 2026-03",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 501 North Street & 904 Ransdell Road - PINs 0667113352 & 0667114359 - REZ-2026-03",
+          "pins": [
+            "0667113352",
+            "0667114359"
+          ]
+        }
+      ],
+      "meeting_date": "2026-04-20",
+      "title": "Planning Board Regular Meeting Agenda",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_04202026-556"
+    },
+    "557": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "557",
+      "items": [
+        {
+          "acres": null,
+          "address": "1210 Phelps West Road",
+          "case": "ANX 2026-02",
+          "context": "Voluntary Annexation Petition - Phelps West Farms LLC, 1210 Phelps West Road - PIN 0656275037 - ANX-2026-02 - (Davison) - Item 7.A",
+          "pins": [
+            "0656275037"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "5800 Johnson Pond Road",
+          "case": "ANX 2026-03",
+          "context": "Voluntary Annexation Petition - Woodcrest Johnson Pond, LLC, 5800 Johnson Pond Road - PIN 0678425427 - ANX-2026-03 - (Davison) - Item 8.B",
+          "pins": [
+            "0678425427"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "708 S Fuquay Avenue",
+          "case": "REZ 2026-02",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 708 S Fuquay Avenue - PIN 0656948640 - REZ-2026-02 - (FIRST READING) - Davison - Item 1",
+          "pins": [
+            "0656948640"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "501 North Street",
+          "case": "REZ 2026-03",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 501 North Street & 904 Ransdell Road - PINs 0667113352 & 0667114359 - REZ-2026-03 - (FIRST READING) - Davison - Item 11.E 1",
+          "pins": [
+            "0667113352",
+            "0667114359"
+          ]
+        }
+      ],
+      "meeting_date": "2026-04-21",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_04212026-557"
+    },
+    "558": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "558",
+      "items": [
+        {
+          "acres": null,
+          "address": "5800 Johnson Pond Road",
+          "case": "ANX 2026-03",
+          "context": "Voluntary Annexation Petition - Woodcrest Johnson Pond, LLC, 5800 Johnson Pond Road - PIN 0678425427 - ANX-2026-03 - (Davison) - Item 7.A",
+          "pins": [
+            "0678425427"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "708 S Fuquay Avenue",
+          "case": "REZ 2026-02",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 708 S Fuquay Avenue - PIN 0656948640 - REZ-2026-02 - (Davison) - Item 7.E",
+          "pins": [
+            "0656948640"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "501 North Street",
+          "case": "REZ 2026-03",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 501 North Street & 904 Ransdell Road - PINs 0667113352 & 0667114359 - REZ-2026-03 - (Davison) - Item 7.F",
+          "pins": [
+            "0667113352",
+            "0667114359"
+          ]
+        }
+      ],
+      "meeting_date": "2026-05-04",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_05042026-558"
+    },
+    "559": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-01",
+      "id": "559",
+      "items": [
+        {
+          "acres": null,
+          "address": "313 Raleigh Street",
+          "case": "REZ 2026-06",
+          "context": "Zoning Map Amendment - Herbert Proctor, Stewart & Proctor PLLC - 313 Raleigh Street - PIN 0666078196 - REZ-2026-06",
+          "pins": [
+            "0666078196"
+          ]
+        }
+      ],
+      "meeting_date": "2026-05-18",
+      "title": "Planning Board Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_05182026-559"
+    },
+    "560": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "560",
+      "items": [
+        {
+          "acres": null,
+          "address": "313 Raleigh Street",
+          "case": "REZ 2026-06",
+          "context": "Zoning Map Amendment - Herbert Proctor, Stewart & Proctor PLLC - 313 Raleigh Street - PIN 0666078196 - REZ-2026-06 - (FIRST READING) - Davison - Item 1",
+          "pins": [
+            "0666078196"
+          ]
+        }
+      ],
+      "meeting_date": "2026-05-19",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_05192026-560"
+    },
+    "562": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "562",
+      "items": [
+        {
+          "acres": null,
+          "address": "313 Raleigh Street",
+          "case": "REZ 2026-06",
+          "context": "Zoning Map Amendment - Herbert Proctor, Stewart & Proctor PLLC - 313 Raleigh Street - PIN 0666078196 - REZ-2026-06 - (Davison) - Item 7.A - ITEM TO BE TABLED",
+          "pins": [
+            "0666078196"
+          ]
+        }
+      ],
+      "meeting_date": "2026-06-01",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_06012026-562"
+    },
+    "568": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-01",
+      "id": "568",
+      "items": [
+        {
+          "acres": null,
+          "address": "5417 Spence Farm Road",
+          "case": "SUP 2024-02",
+          "context": "Special Use Permit Extension Petition - 5417 Spence Farm Road - Vertical Life Church - PIN 0657152630 - BOA- SUP-2024-02",
+          "pins": [
+            "0657152630"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "1212 Holland Road",
+          "case": "SUP 2026-02",
+          "context": "Special Use Permit Petition - 1212 Holland Road - Duke Energy Progress, LLC - PIN 0666725652 - BOA- SUP-2026-02",
+          "pins": [
+            "0666725652"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "1724 Balfour Downs Circle",
+          "case": "SUP 2026-03",
+          "context": "Special Use Permit Petition - 1724 Balfour Downs Circle - Ashley & Joshua Gage - PIN 0657652784 - BOA- SUP-2026-03",
+          "pins": [
+            "0657652784"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "1212 Holland Road",
+          "case": "VAR 2026-01",
+          "context": "Variance Petition - BOA- VAR-2026-01 - 1212 Holland Road - PIN 0666725652 - Duke Energy Progress, LLC",
+          "pins": [
+            "0666725652"
+          ]
+        }
+      ],
+      "meeting_date": "2026-06-08",
+      "title": "Board of Adjustment Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_06082026-568"
+    },
+    "571": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "571",
+      "items": [
+        {
+          "acres": null,
+          "address": "5255 Wade Nash Road",
+          "case": "ANX 2023-13",
+          "context": "Voluntary Annexation Petition - Collin H. Grimes, Jennifer P. Grimes, David Charles Davis, Dava Davis Scott Revocable Trust, & Rebecca Shelton Davis, 5441, 0, 5301, & 5255 Wade Nash Road - PINs 0647992082, 0657080903, 0657097344, & 0657191010 - ANX-2023-13 - (ITEM TO BE TABLED) - Item 6.B",
+          "pins": [
+            "0647992082",
+            "0657080903",
+            "0657097344",
+            "0657191010"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "313 Raleigh Street",
+          "case": "REZ 2026-06",
+          "context": "Zoning Map Amendment - Herbert Proctor, Stewart & Proctor PLLC - 313 Raleigh Street - PIN 0666078196 - REZ-2026-06 - (Davison) - Item 6.A",
+          "pins": [
+            "0666078196"
+          ]
+        }
+      ],
+      "meeting_date": "2026-06-16",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_06162026-571"
+    },
+    "572": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "572",
+      "items": [],
+      "meeting_date": "2026-07-07",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_07072026-572"
+    },
+    "573": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-01",
+      "id": "573",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP 2026-04",
+          "context": "Sepulveda - PIN 0678941052 - BOA- SUP-2026-04",
+          "pins": [
+            "0678941052"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "4813 Hilltop Needmore Rd",
+          "case": "SUP 2026-05",
+          "context": "Special Use Permit Petition - 4813 Hilltop Needmore Rd - Alpha Towers PropCo III, LLC - PIN 0678545736 - BOA- SUP-2026-05 - ITEM TO BE TABLED",
+          "pins": [
+            "0678545736"
+          ]
+        }
+      ],
+      "meeting_date": "2026-07-13",
+      "title": "Board of Adjustment Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_07132026-573"
+    },
+    "575": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "575",
+      "items": [],
+      "meeting_date": "2026-02-05",
+      "title": "Strategic Town Board Retreat-Feb. 5-6, 2026",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_02052026-575"
+    },
+    "576": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-01",
+      "id": "576",
+      "items": [
+        {
+          "acres": null,
+          "address": "6823 Sunset Lake Road",
+          "case": "REZ 2025-18",
+          "context": "Zoning Map Amendment - M/I Homes of Raleigh, LLC - 0, 6921 & a portion of 6823 Sunset Lake Road - PINs 0667674582, 0667681140 & a portion of 0667589880 - REZ-2025-18",
+          "pins": [
+            "0667674582",
+            "0667681140",
+            "0667589880"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "210 S West Street",
+          "case": "REZ 2026-10",
+          "context": "Zoning Map Amendment - Wayne Mauldin, Mauldin Watkins Surveying - 210 S West Street - PIN 0656867994 - REZ-2026-10",
+          "pins": [
+            "0656867994"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "419 Raleigh Street",
+          "case": "REZ 2026-11",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 417 & 419 Raleigh Street - PIN 0666173158 & 0666174128 - REZ-2026-11",
+          "pins": [
+            "0666173158",
+            "0666174128"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "2221 Piney Grove Wilbon Road",
+          "case": "REZ 2026-12",
+          "context": "Zoning Map Amendment & Land Use Plan Amendment - Sampson-Bladen Oil Company, Inc - 2201, 2205 & a portion of 2221 Piney Grove Wilbon Road - PINs 0647825346, 0647825183, & a portion of 0647725066 - REZ-2026-12",
+          "pins": [
+            "0647825346",
+            "0647825183",
+            "0647725066"
+          ]
+        }
+      ],
+      "meeting_date": "2026-07-20",
+      "title": "Planning Board Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_07202026-576"
+    },
+    "577": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "577",
+      "items": [
+        {
+          "acres": null,
+          "address": "2221 Piney Grove Wilbon Road",
+          "case": "ANX 2026-04",
+          "context": "Voluntary Annexation Petition - Callis Properties, LLC & The Callis Family Limited Partnership, 2201, 2205, & a portion of 2221 Piney Grove Wilbon Road - PINs 0647825346, 0647825183, & a portion of 0647725066 - ANX-2026-04 - (Ward) - Item 8. B FUQUAY-VARINA BOARD MEETING BOARD MEETING AGENDA AUGUST ",
+          "pins": [
+            "0647825346",
+            "0647825183",
+            "0647725066"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "6823 Sunset Lake Road",
+          "case": "REZ 2025-18",
+          "context": "Zoning Map Amendment - M/I Homes of Raleigh, LLC - 0, 6921 & a portion of 6823 Sunset Lake Road - PINs 0667674582, 0667681140 & a portion of 0667589880 - REZ-2025-18 - (FIRST READING) - Ward - Item 11.K FUQUAY-VARINA BOARD MEETING BOARD MEETING AGENDA AUGUST 3, 2026 2",
+          "pins": [
+            "0667674582",
+            "0667681140",
+            "0667589880"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "210 S West Street",
+          "case": "REZ 2026-10",
+          "context": "Zoning Map Amendment - Wayne Mauldin, Mauldin Watkins Surveying - 210 S West Street - PIN 0656867994 - REZ-2026-10 - (FIRST READING) - Ward - Item 1",
+          "pins": [
+            "0656867994"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "419 Raleigh Street",
+          "case": "REZ 2026-11",
+          "context": "Zoning Map Amendment - Mauldin-Watkins Surveying, PA - 417 & 419 Raleigh Street - PIN 0666173158 & 0666174128 - REZ-2026-11 - (FIRST READING) - Ward - Item 11.I 1",
+          "pins": [
+            "0666173158",
+            "0666174128"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "2221 Piney Grove Wilbon Road",
+          "case": "REZ 2026-12",
+          "context": "Zoning Map Amendment & Land Use Plan Amendment - Sampson-Bladen Oil Company, Inc - 2201, 2205 & a portion of 2221 Piney Grove Wilbon Road - PINs 0647825346, 0647825183, & a portion of 0647725066 - REZ-2026-12 (FIRST READING) - Ward - Item 11.J 1",
+          "pins": [
+            "0647825346",
+            "0647825183",
+            "0647725066"
+          ]
+        }
+      ],
+      "meeting_date": "2026-08-03",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_08032026-577"
+    },
+    "578": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-01",
+      "id": "578",
+      "items": [
+        {
+          "acres": null,
+          "address": "4813 Hilltop Needmore Rd",
+          "case": "SUP 2026-05",
+          "context": "Special Use Permit Petition - 4813 Hilltop Needmore Rd - Alpha Towers PropCo III, LLC - PIN 0678545736 - BOA- SUP-2026-05",
+          "pins": [
+            "0678545736"
+          ]
+        }
+      ],
+      "meeting_date": "2026-08-10",
+      "title": "Board of Adjustment Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_08102026-578"
+    },
+    "580": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "580",
+      "items": [
+        {
+          "acres": null,
+          "address": "5255 Wade Nash Road",
+          "case": "ANX 2023-13",
+          "context": "Voluntary Annexation Petition - Collin H. Grimes, Jennifer P. Grimes, David Charles Davis, Dava Davis Scott Revocable Trust, & Rebecca Shelton Davis, 5441, 0, 5301, & 5255 Wade Nash Road - PINs 0647992082, 0657080903, 0657097344, & 0657191010 - ANX-2023-13 - (ITEM TO BE TABLED) - Item 6.A",
+          "pins": [
+            "0647992082",
+            "0657080903",
+            "0657097344",
+            "0657191010"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "2221 Piney Grove Wilbon Road",
+          "case": "ANX 2026-04",
+          "context": "Voluntary Annexation Petition - Callis Properties, LLC & The Callis Family Limited Partnership, 2201, 2205, & a portion of 2221 Piney Grove Wilbon Road - PINs 0647825346, 0647825183, & 0647725066 - ANX-2026-04 - (Davison) - Item 7.A",
+          "pins": [
+            "0647825346",
+            "0647825183",
+            "0647725066"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "6823 Sunset Lake Road",
+          "case": "REZ 2025-18",
+          "context": "Zoning Map Amendment - M/I Homes of Raleigh, LLC - 0, 6921, & a portion of 6823 Sunset Lake Road - PINs 0667674582, 0667681140 & a portion of 0667589880 - REZ-2025-18 - (Davison) - Item 7.E",
+          "pins": [
+            "0667674582",
+            "0667681140",
+            "0667589880"
+          ]
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ 2026-07",
+          "context": "Zoning Map Amendment - Josh Swindell, Envision Homes, LLC - 7151 Sunset FUQUAY-VARINA BOARD MEETING BOARD MEETING AGENDA AUGUST 18, 2026 2 Lake Road - PIN 0667545940 - REZ-2026-07 - (FIRST READING) - Davison - Item 11.G",
+          "pins": [
+            "0667545940"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "210 S West Street",
+          "case": "REZ 2026-10",
+          "context": "Zoning Map Amendment - Wayne Mauldin, Mauldin Watkins Surveying, PA - 210 S West Street - PIN 0656867994 - REZ-2026-10 - (Davison) - Item 7.B FUQUAY-VARINA BOARD MEETING BOARD MEETING AGENDA AUGUST 18, 2026 1",
+          "pins": [
+            "0656867994"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "419 Raleigh Street",
+          "case": "REZ 2026-11",
+          "context": "Zoning Map Amendment - Wayne Mauldin, Mauldin-Watkins Surveying, PA - 417 & 419 Raleigh Street - PINs 0666173158 & 0666174128 - REZ-2026-11 - (Davison) - Item 7.C",
+          "pins": [
+            "0666173158",
+            "0666174128"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "2221 Piney Grove Wilbon Road",
+          "case": "REZ 2026-12",
+          "context": "Zoning Map Amendment & Land Use Plan Amendment - Sampson-Bladen Oil Company, Inc - 2201, 2205 & a portion of 2221 Piney Grove Wilbon Road - PINs 0647825346, 0647825183, & a portion of 0647725066 - REZ-2026-12 - (Davison) - Item 7.D",
+          "pins": [
+            "0647825346",
+            "0647825183",
+            "0647725066"
+          ]
+        }
+      ],
+      "meeting_date": "2026-08-18",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_08182026-580"
+    },
+    "581": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-01",
+      "id": "581",
+      "items": [
+        {
+          "acres": null,
+          "address": "7151 Sunset Lake Road",
+          "case": "REZ 2026-07",
+          "context": "Zoning Map Amendment - Josh Swindell, Envision Homes, LLC - 7151 Sunset Lake Road - PIN 0667545940 - REZ-2026-07",
+          "pins": [
+            "0667545940"
+          ]
+        }
+      ],
+      "meeting_date": "2026-08-17",
+      "title": "Planning Board Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_08172026-581"
+    },
+    "582": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "582",
+      "items": [],
+      "meeting_date": "2026-09-08",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_09082026-582"
+    },
+    "584": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-01",
+      "id": "584",
+      "items": [
+        {
+          "acres": null,
+          "address": "900 Casburn Woods Dr",
+          "case": "VAR 2026-02",
+          "context": "Variance Petition - BOA- VAR-2026-02 - 900 Casburn Woods Dr - PIN 0657829952 - GBT Realty Corporation",
+          "pins": [
+            "0657829952"
+          ]
+        }
+      ],
+      "meeting_date": "2026-09-14",
+      "title": "Board of Adjustment Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_09142026-584"
+    },
+    "585": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-01",
+      "id": "585",
+      "items": [
+        {
+          "acres": null,
+          "address": "6126 Dwight Rowland Road",
+          "case": "REZ 2026-08",
+          "context": "Zoning Map Amendment & Land Use Plan Amendment - WakeMed Health & Hospital, Inc. - 6126 Dwight Rowland Road - PIN 0677761424 - REZ-2026-08",
+          "pins": [
+            "0677761424"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "606 S Main Street",
+          "case": "REZ 2026-09",
+          "context": "Zoning Map Amendment - Gemstone Homes, LLC - 602 & 606 S Main Street - PINs 0656952194 & 0656952085 - REZ-2026-09",
+          "pins": [
+            "0656952194",
+            "0656952085"
+          ]
+        }
+      ],
+      "meeting_date": "2026-09-21",
+      "title": "Planning Board Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_09212026-585"
+    },
+    "586": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "586",
+      "items": [
+        {
+          "acres": null,
+          "address": "980 Wilbon Road",
+          "case": "ANX 2026-05",
+          "context": "Voluntary Annexation Petition - Town of Fuquay-Varina, 980 Wilbon Road - PIN 0657231047 - ANX-2026-05 - (Ward) - Item 8.C",
+          "pins": [
+            "0657231047"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "6823 Sunset Lake Road",
+          "case": "REZ 2025-18",
+          "context": "Zoning Map Amendment - M/I Homes of Raleigh, LLC - 0, 6921, & a portion of 6823 Sunset Lake Road - PINs 0667674582, 0667681140 & a portion of 0667589880 - REZ-2025-18 - (Ward) - Item 6.A - ITEM TO BE TABLED",
+          "pins": [
+            "0667674582",
+            "0667681140",
+            "0667589880"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "6126 Dwight Rowland Road",
+          "case": "REZ 2026-08",
+          "context": "Zoning Map Amendment & Land Use Plan Amendment - WakeMed Health & Hospital, Inc. - 6126 Dwight Rowland Road - PIN 0677761424 - REZ-2026-08 - (FIRST READING) - (Ward) - Item 11.F 1",
+          "pins": [
+            "0677761424"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "606 S Main Street",
+          "case": "REZ 2026-09",
+          "context": "Zoning Map Amendment - Gemstone Homes, LLC - 602 & 606 S Main Street - PINs 0656952194 & 0656952085 - REZ-2026-09 - (FIRST READING) - (Ward) - Item 11.G",
+          "pins": [
+            "0656952194",
+            "0656952085"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "419 Raleigh Street",
+          "case": "REZ 2026-11",
+          "context": "Zoning Map Amendment - Wayne Mauldin, Mauldin-Watkins Surveying, PA - 417 & 419 Raleigh Street - PINs 0666173158 & 0666174128 - REZ-2026-11 - (Ward) - Item 6.B - ITEM TO BE TABLED",
+          "pins": [
+            "0666173158",
+            "0666174128"
+          ]
+        }
+      ],
+      "meeting_date": "2026-09-22",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_09222026-586"
+    },
+    "587": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "587",
+      "items": [
+        {
+          "acres": null,
+          "address": "5255 Wade Nash Road",
+          "case": "ANX 2023-13",
+          "context": "Voluntary Annexation Petition - Collin H. Grimes, Jennifer P. Grimes, David Charles Davis, Dava Davis Scott Revocable Trust, & Rebecca Shelton Davis, 5441, 0, 5301, & 5255 Wade Nash Road - PINs 0647992082, 0657080903, 0657097344, & 0657191010 - ANX-2023-13 - (ITEM TO BE WITHDRAWN) - Item",
+          "pins": [
+            "0647992082",
+            "0657080903",
+            "0657097344",
+            "0657191010"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "980 Wilbon Road",
+          "case": "ANX 2026-05",
+          "context": "Voluntary Annexation Petition - Town of Fuquay-Varina, 980 Wilbon Road - PIN 0657231047 - ANX-2026-05 - (Davison) - Item 7.A",
+          "pins": [
+            "0657231047"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "6823 Sunset Lake Road",
+          "case": "REZ 2025-18",
+          "context": "Zoning Map Amendment - M/I Homes of Raleigh, LLC - 0, 6921, & a portion of 6823 Sunset Lake Road - PINs 0667674582, 0667681140 & a portion of 0667589880 - REZ-2025-18 - (Davison) - Item 6.C FUQUAY-VARINA BOARD MEETING BOARD MEETING AGENDA OCTOBER 5, 2026 1",
+          "pins": [
+            "0667674582",
+            "0667681140",
+            "0667589880"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "7151 Sunset Lake Road",
+          "case": "REZ 2026-07",
+          "context": "Zoning Map Amendment - Josh Swindell, Envision Homes, LLC - 7151 Sunset Lake Road - PIN 0667545940 - REZ-2026-07 - (Davison) - Item 7.B",
+          "pins": [
+            "0667545940"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "6126 Dwight Rowland Road",
+          "case": "REZ 2026-08",
+          "context": "Zoning Map Amendment & Land Use Plan Amendment - WakeMed Health & Hospital, Inc. - 6126 Dwight Rowland Road - PIN 0677761424 - REZ-2026-08 - (Davison) - Item 7.C",
+          "pins": [
+            "0677761424"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "606 S Main Street",
+          "case": "REZ 2026-09",
+          "context": "Zoning Map Amendment - Gemstone Homes, LLC - 602 & 606 S Main Street - PINs 0656952194 & 0656952085 - REZ-2026-09 - (Davison) - Item 7.D - ITEM TO BE TABLED",
+          "pins": [
+            "0656952194",
+            "0656952085"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "419 Raleigh Street",
+          "case": "REZ 2026-11",
+          "context": "Zoning Map Amendment - Wayne Mauldin, Mauldin-Watkins Surveying, PA - 417 & 419 Raleigh Street - PINs 0666173158 & 0666174128 - REZ-2026-11 - (Davison) - Item 6.B",
+          "pins": [
+            "0666173158",
+            "0666174128"
+          ]
+        }
+      ],
+      "meeting_date": "2026-10-05",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_10052026-587"
+    },
+    "589": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-01",
+      "id": "589",
+      "items": [
+        {
+          "acres": null,
+          "address": "304 E Broad Street",
+          "case": "REZ 2024-21",
+          "context": "Zoning Map Amendment - Jose Jimenez - 304 E Broad Street - PIN 0667012564 - REZ-2024-21 - (ITEM TO BE WITHDRAWN)",
+          "pins": [
+            "0667012564"
+          ]
+        }
+      ],
+      "meeting_date": "2026-10-19",
+      "title": "Planning Board Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_10192026-589"
+    },
+    "590": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "590",
+      "items": [
+        {
+          "acres": null,
+          "address": "7151 Sunset Lake Road",
+          "case": "REZ 2026-07",
+          "context": "Zoning Map Amendment - Josh Swindell, Envision Homes, LLC - 7151 Sunset Lake Road - PIN 0667545940 - REZ-2026-07 - ITEM TO BE TABLED - (Davison) - Item 6. A",
+          "pins": [
+            "0667545940"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "606 S Main Street",
+          "case": "REZ 2026-09",
+          "context": "Zoning Map Amendment - Gemstone Homes, LLC - 602 & 606 S Main Street - PINs 0656952194 & 0656952085 - REZ-2026-09 - (Davison) - Item 6.B",
+          "pins": [
+            "0656952194",
+            "0656952085"
+          ]
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP 2025-24",
+          "context": "Recreation Fee-In-Lieu - Vaughan Park Cottages - SP-2025-24 - (Davison) - Item FUQUAY-VARINA BOARD MEETING BOARD MEETING AGENDA NOVEMBER 2, 2026 1",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-02",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_11022026-590"
+    },
+    "592": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-01",
+      "id": "592",
+      "items": [
+        {
+          "acres": null,
+          "address": "5509 Hilltop Road",
+          "case": "ANX 2026-07",
+          "context": "Voluntary Annexation Petition - Ashworth Rentals LLC, 5509 Hilltop Road - PIN 0688224039 - ANX-2026-07 - (Davison) - Item 8. A",
+          "pins": [
+            "0688224039"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "2724 Piney Grove Wilbon Road",
+          "case": "REZ 2025-14",
+          "context": "Zoning Map Amendment - Bob Zumwalt, Kimley-Horn & Associates, Inc. - 2724 Piney Grove Wilbon Road - PIN 0646579321 - REZ-2025-14 - (FIRST READING) - (Davison) - Item 11.F 1",
+          "pins": [
+            "0646579321"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "7151 Sunset Lake Road",
+          "case": "REZ 2026-07",
+          "context": "Zoning Map Amendment - Josh Swindell, Envision Homes, LLC - 7151 Sunset Lake Road - PIN 0667545940 - REZ-2026-07 - (Davison) - Item 6. A",
+          "pins": [
+            "0667545940"
+          ]
+        }
+      ],
+      "meeting_date": "2026-11-17",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_11172026-592"
+    },
+    "593": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-01",
+      "id": "593",
+      "items": [
+        {
+          "acres": null,
+          "address": "2724 Piney Grove Wilbon Road",
+          "case": "REZ 2025-14",
+          "context": "Zoning Map Amendment - Bob Zumwalt, Kimley-Horn & Associates, Inc. - 2724 Piney Grove Wilbon Road - PIN 0646579321 - REZ-2025-14",
+          "pins": [
+            "0646579321"
+          ]
+        }
+      ],
+      "meeting_date": "2026-11-16",
+      "title": "Planning Board Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_11162026-593"
+    }
+  },
   "baseline": false
 }
