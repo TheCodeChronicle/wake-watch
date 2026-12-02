@@ -266,7 +266,8 @@ def collect_meetings(cfg, today, fetch_fn=None):
         for e in events:
             board = canon_board(e["title"])
             if board and e["date"] >= today.isoformat():
-                found.setdefault((e["date"], board, e["time"]), {**e, "board": board})
+                found.setdefault((e["date"], board, e["time"]),
+                                 {**e, "board": board, "canceled": bool(re.search(r"cancel", e["title"], re.I))})
                 n += 1
         print(f"{url}: {len(events)} events, {n} upcoming board meetings")
     return sorted(found.values(), key=lambda m: (m["date"], m["board"], m["time"] or ""))
