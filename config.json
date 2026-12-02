@@ -6,5 +6,9 @@
     "/AgendaCenter/Board-of-Commissioners-2",
     "/AgendaCenter/Board-of-Adjustment-4"
   ],
+  "calendar_urls": [
+    "/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+    "/calendar.aspx?CID=14"
+  ],
   "boards": ["Planning Board", "Board of Commissioners", "Board of Adjustment"]
 }

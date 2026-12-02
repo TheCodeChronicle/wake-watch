@@ -132,5 +132,81 @@ class Diffing(unittest.TestCase):
         self.assertIn("Dec 15, 2025", page)  # appearance history is kept
 
 
+
+ICS = """BEGIN:VCALENDAR
+BEGIN:VEVENT
+SUMMARY:Town Board Meeting
+DTSTART;TZID=America/New_York:20261207T190000
+LOCATION:John W. Byrne Municipal Building
+URL:https://www.fuquay-varina.org/Calendar.aspx?EID=9395
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Planning Board
+  Meeting
+DTSTART:20261222T230000Z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christmas Parade
+DTSTART:20261206T160000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Board of Adjustment Meeting
+DTSTART;VALUE=DATE:20261214
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town Board Meeting
+DTSTART:20261101T190000
+END:VEVENT
+END:VCALENDAR"""
+
+MONTH_HTML = (
+    '<td><a href="/Calendar.aspx?EID=9395&amp;month=12&amp;year=2026&amp;day=7&amp;calType=0">Town Board Meeting</a></td>'
+    '<td><a href="/Calendar.aspx?EID=9435&amp;month=12&amp;year=2026&amp;day=14&amp;calType=0"><span>Board of Adjustment</span> Meeting</a></td>'
+    '<td><a href="/Calendar.aspx?EID=9447&amp;month=12&amp;year=2026&amp;day=3&amp;calType=0">Town Tree Lighting</a></td>')
+
+
+class Calendar(unittest.TestCase):
+    def test_parse_ics(self):
+        ev = {e["title"] + e["date"]: e for e in scrape.parse_ics(ICS)}
+        tb = ev["Town Board Meeting2026-12-07"]
+        self.assertEqual((tb["time"], tb["location"]), ("19:00", "John W. Byrne Municipal Building"))
+        pb = ev["Planning Board Meeting2026-12-22"]  # folded line rejoined; 23:00Z -> 6 pm Eastern
+        self.assertEqual(pb["time"], "18:00")
+        self.assertIsNone(ev["Board of Adjustment Meeting2026-12-14"]["time"])  # all-day
+
+    def test_collect_meetings_filters_boards_and_past(self):
+        cfg = {"base": "https://x.org", "calendar_urls": ["/a.ics"]}
+        got = scrape.collect_meetings(cfg, date(2026, 12, 1), lambda u: ICS.encode())
+        self.assertEqual([(m["date"], m["board"]) for m in got],
+                         [("2026-12-07", "Town Board"), ("2026-12-14", "Board of Adjustment"),
+                          ("2026-12-22", "Planning Board")])
+
+    def test_html_fallback(self):
+        cfg = {"base": "https://x.org", "calendar_urls": ["/calendar.aspx"]}
+        got = scrape.collect_meetings(cfg, date(2026, 12, 1), lambda u: MONTH_HTML.encode())
+        self.assertEqual([(m["date"], m["board"]) for m in got],
+                         [("2026-12-07", "Town Board"), ("2026-12-14", "Board of Adjustment")])
+        self.assertTrue(got[0]["url"].startswith("https://x.org/Calendar.aspx?EID=9395"))
+
+    def test_failed_calendar_is_not_fatal(self):
+        def boom(u):
+            raise OSError("down")
+        cfg = {"base": "https://x.org", "calendar_urls": ["/a.ics"]}
+        self.assertEqual(scrape.collect_meetings(cfg, date(2026, 12, 1), boom), [])
+
+    def test_upcoming_cards(self):
+        state = {"baseline": False, "agendas": {}, "meetings": scrape.collect_meetings(
+            {"base": "https://x.org", "calendar_urls": ["/a.ics"]}, date(2026, 12, 1), lambda u: ICS.encode())}
+        scrape.update(state, [{"id": "9", "board": "Board of Commissioners", "meeting_date": "2026-12-07",
+                               "title": "t", "url": "https://x.org/a9"}], date(2026, 12, 1),
+                      lambda u: b"", lambda b: AGENDA_TEXT)
+        page = scrape.render_page(state, date(2026, 12, 1))
+        self.assertEqual(page.count('class="meeting"'), 3)
+        self.assertIn("7:00 PM", page)
+        self.assertIn("Agenda posted", page)       # Dec 7 has its agenda
+        self.assertIn("Agenda due by Fri Dec 18", page)  # Tue Dec 22 -> Friday before
+        self.assertIn("Agenda due by Fri Dec 11", page)  # Mon Dec 14
+
+
 if __name__ == "__main__":
     unittest.main()

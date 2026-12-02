@@ -19,8 +19,9 @@ from datetime import date, datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 
-from render import render_page
+from render import canon_board, render_page
 
 HERE = Path(__file__).parent
 CONFIG = HERE / "config.json"
@@ -171,6 +172,91 @@ def extract_items(text):
     return sorted(items.values(), key=lambda i: i["case"])
 
 
+# ---------------------------------------------------------------- calendar
+
+LOCAL_TZ = ZoneInfo("America/New_York")
+
+
+def _ics_unescape(v):
+    return v.replace("\\n", " ").replace("\\,", ",").replace("\\;", ";").replace("\\\\", "\\")
+
+
+def parse_ics(text):
+    """Minimal iCalendar reader: returns [{date, time, title, location, url}]."""
+    text = re.sub(r"\r?\n[ \t]", "", text)  # unfold wrapped lines
+    events = []
+    for block in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", text, re.S):
+        props = {}
+        for line in block.strip().splitlines():
+            if ":" in line:
+                key, val = line.split(":", 1)
+                props.setdefault(key.split(";")[0].upper(), (key, val.strip()))
+        if "DTSTART" not in props or "SUMMARY" not in props:
+            continue
+        key, val = props["DTSTART"]
+        m = re.match(r"(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2})(?:\d{2})?)?(Z?)", val)
+        if not m:
+            continue
+        y, mo, d, hh, mm, z = m.groups()
+        when = None
+        if hh is not None:
+            dt = datetime(int(y), int(mo), int(d), int(hh), int(mm))
+            if z:  # UTC -> Eastern
+                dt = dt.replace(tzinfo=ZoneInfo("UTC")).astimezone(LOCAL_TZ)
+            when = dt
+        day = when.date() if when else date(int(y), int(mo), int(d))
+        events.append({
+            "date": day.isoformat(),
+            "time": when.strftime("%H:%M") if when else None,
+            "title": _ics_unescape(props["SUMMARY"][1]),
+            "location": _ics_unescape(props.get("LOCATION", ("", ""))[1]),
+            "url": props.get("URL", ("", ""))[1] or None,
+        })
+    return events
+
+
+EVENT_LINK_RE = re.compile(
+    r'<a[^>]+href="([^"]*Calendar\.aspx\?EID=(\d+)&(?:amp;)?month=(\d+)&(?:amp;)?year=(\d+)'
+    r'&(?:amp;)?day=(\d+)[^"]*)"[^>]*>(.*?)</a>', re.S | re.I)
+
+
+def parse_calendar_html(body, base_url):
+    """Fallback: read event links out of a CivicPlus month-view page (no times)."""
+    events, seen = [], set()
+    for href, eid, mo, y, d, inner in EVENT_LINK_RE.findall(body):
+        title = " ".join(re.sub(r"<[^>]+>", " ", inner).split())
+        key = (eid, mo, y, d)
+        if not title or key in seen:
+            continue
+        seen.add(key)
+        events.append({"date": f"{int(y):04d}-{int(mo):02d}-{int(d):02d}", "time": None,
+                       "title": html.unescape(title), "location": "",
+                       "url": urljoin(base_url, html.unescape(href))})
+    return events
+
+
+def collect_meetings(cfg, today, fetch_fn=None):
+    """Upcoming Town Board / Planning Board / Board of Adjustment meetings."""
+    fetch_fn = fetch_fn or fetch
+    found = {}
+    for path in cfg.get("calendar_urls", []):
+        url = urljoin(cfg["base"], path)
+        try:
+            body = fetch_fn(url).decode("utf-8", "replace")
+        except Exception as e:
+            print(f"! calendar failed {url}: {e}", file=sys.stderr)
+            continue
+        events = parse_ics(body) if "BEGIN:VCALENDAR" in body else parse_calendar_html(body, url)
+        n = 0
+        for e in events:
+            board = canon_board(e["title"])
+            if board and e["date"] >= today.isoformat():
+                found.setdefault((e["date"], board, e["time"]), {**e, "board": board})
+                n += 1
+        print(f"{url}: {len(events)} events, {n} upcoming board meetings")
+    return sorted(found.values(), key=lambda m: (m["date"], m["board"], m["time"] or ""))
+
+
 # ---------------------------------------------------------------- network
 
 
@@ -255,6 +341,14 @@ def main():
 
     new = update(state, listings, today)
     state["baseline"] = False
+
+    meetings = collect_meetings(cfg, today)
+    if meetings:
+        state["meetings"] = meetings
+    else:  # calendar unreachable: keep what we had, minus meetings now in the past
+        state["meetings"] = [m for m in state.get("meetings", []) if m["date"] >= today.isoformat()]
+    for m in state["meetings"]:
+        print(f"  upcoming: {m['date']} {m['time'] or ''} {m['board']}")
 
     STATE.parent.mkdir(exist_ok=True)
     PAGE.parent.mkdir(exist_ok=True)

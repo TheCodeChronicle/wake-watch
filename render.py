@@ -54,6 +54,30 @@ def board_label(name):
     return BOARD_LABEL.get(name, name or "Meeting")
 
 
+def canon_board(text):
+    """Map a calendar title or agenda board name to one of our three boards."""
+    t = (text or "").lower()
+    if "town board" in t or "commissioner" in t:
+        return "Town Board"
+    if "planning board" in t:
+        return "Planning Board"
+    if "adjustment" in t:
+        return "Board of Adjustment"
+    return None
+
+
+def fmt_time(hhmm):
+    if not hhmm:
+        return ""
+    h, m = int(hhmm[:2]), int(hhmm[3:5])
+    return f"{(h % 12) or 12}:{m:02d} {'AM' if h < 12 else 'PM'}"
+
+
+def agenda_due(d):
+    """Friday before the meeting (the town posts agendas by 5 pm that day)."""
+    return d - timedelta(days=((d.weekday() - 4) % 7) or 7)
+
+
 def parse_context(ctx):
     """Pull a short 'what' and applicant from lines like
     'Zoning Map Amendment - Jane Doe, Acme Surveying - 210 S West Street - PIN ... -'."""
@@ -143,23 +167,42 @@ def project_card(p):
 
 
 def upcoming_html(state, today):
-    ups = sorted(
-        [a for a in state["agendas"].values() if a["meeting_date"] >= today.isoformat()],
-        key=lambda a: a["meeting_date"],
-    )
-    if not ups:
-        return ('<p class="empty">No new agendas are posted yet. The town usually posts agendas '
-                'the Friday before each meeting, and this page checks every morning.</p>')
+    items = {}
+    for m in state.get("meetings", []):
+        if m["date"] >= today.isoformat():
+            items[(m["date"], m["board"])] = {
+                "date": m["date"], "board": m["board"], "time": m.get("time"),
+                "url": m.get("url"), "agenda": None}
+    for a in state["agendas"].values():
+        if a["meeting_date"] >= today.isoformat():
+            board = canon_board(a["board"]) or board_label(a["board"])
+            it = items.setdefault((a["meeting_date"], board), {
+                "date": a["meeting_date"], "board": board, "time": None, "url": None, "agenda": None})
+            it["agenda"] = a
+    if not items:
+        return ('<p class="empty">No upcoming meetings found right now. This page checks the town '
+                'calendar every morning.</p>')
     cards = []
-    for a in ups:
-        d = date.fromisoformat(a["meeting_date"])
-        n = len(a["items"])
+    for it in sorted(items.values(), key=lambda i: (i["date"], i["board"])):
+        d = date.fromisoformat(it["date"])
+        a = it["agenda"]
+        if a:
+            n = len(a["items"])
+            status = (f'<span class="mstatus ok">Agenda posted &middot; {n} development '
+                      f'item{"s" if n != 1 else ""}</span>')
+            href = a["url"]
+        else:
+            due = agenda_due(d)
+            status = ('<span class="mstatus wait">Agenda not posted yet</span>' if today > due else
+                      f'<span class="mstatus wait">Agenda due by {due.strftime("%a %b %-d")}</span>')
+            href = it["url"] or AGENDA_CENTER
+        when = fmt_time(it["time"])
         cards.append(
-            f'<a class="meeting" href="{esc(a["url"])}" target="_blank" rel="noopener">'
+            f'<a class="meeting" href="{esc(href)}" target="_blank" rel="noopener">'
             f'<span class="day">{d.strftime("%a")}</span><span class="num">{d.strftime("%-d")}</span>'
             f'<span class="mon">{d.strftime("%b")}</span>'
-            f'<span class="mname">{esc(board_label(a["board"]))}</span>'
-            f'<span class="mcount">{n} development item{"s" if n != 1 else ""}</span></a>'
+            f'<span class="mname">{esc(it["board"])}</span>'
+            f'{f"<span class=mtime>{when}</span>" if when else ""}{status}</a>'
         )
     return f'<div class="meetings">{"".join(cards)}</div>'
 
@@ -197,7 +240,9 @@ border-radius:14px;padding:14px 10px;text-decoration:none;color:var(--ink);box-s
 .meeting:hover{border-color:var(--brand)}
 .day{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
 .num{font:700 2rem/1 Fraunces,Georgia,serif;color:var(--brand)} .mon{font-size:.85rem;color:var(--mute)}
-.mname{font-weight:600;margin-top:6px} .mcount{font-size:.82rem;color:var(--mute)}
+.mname{font-weight:600;margin-top:6px} .mtime{font-size:.85rem;color:var(--mute)}
+.mstatus{font-size:.78rem;margin-top:8px;border-radius:999px;padding:2px 10px}
+.mstatus.ok{background:var(--brand-soft);color:var(--brand);font-weight:600} .mstatus.wait{background:var(--other-bg);color:var(--other)}
 .empty{background:var(--surface);border:1px dashed var(--line);border-radius:14px;padding:16px 18px;color:var(--mute);margin:0}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 18px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2}
 .filters{display:flex;flex-wrap:wrap;gap:8px}
@@ -254,7 +299,7 @@ def render_page(state, today):
     cutoff = today - timedelta(days=RECENT_DAYS)
     recent = [p for p in projects if p["last"] >= cutoff]
     earlier = [p for p in projects if p["last"] < cutoff]
-    n_up = sum(1 for a in state["agendas"].values() if a["meeting_date"] >= today.isoformat())
+    n_up = upcoming_html(state, today).count('class="meeting"')
 
     def grid(ps):
         return f'<div class="grid">{"".join(project_card(p) for p in ps)}</div>' if ps else ""
@@ -277,7 +322,7 @@ def render_page(state, today):
 <p class="lede">New neighborhoods, businesses, and zoning changes show up on town agendas months before anything is built. This page collects them so you can see what&rsquo;s planned near you.</p>
 <div class="stats">
 <div class="stat"><b>{len(recent)}</b><span>projects on recent agendas</span></div>
-<div class="stat"><b>{n_up}</b><span>upcoming meetings posted</span></div>
+<div class="stat"><b>{n_up}</b><span>upcoming meetings</span></div>
 </div>
 <p class="checked">Last checked {fmt(today)}. Updated every morning.</p>
 <details class="how"><summary>How does a project get approved?</summary>
@@ -288,7 +333,7 @@ def render_page(state, today):
 </header>
 
 <h2>Upcoming meetings</h2>
-<p class="sub">Tap a meeting to open its full agenda.</p>
+<p class="sub">Tap a meeting to open its agenda, or the town calendar entry if the agenda isn&rsquo;t posted yet.</p>
 {upcoming_html(state, today)}
 
 <h2>Projects</h2>
