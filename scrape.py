@@ -21,11 +21,13 @@ from pathlib import Path
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
+import devmap
 from render import canon_board, render_page
 
 HERE = Path(__file__).parent
 CONFIG = HERE / "config.json"
 STATE = HERE / "data" / "state.json"
+PROJECTS = HERE / "data" / "projects.json"
 PAGE = HERE / "docs" / "index.html"
 
 UA = "wake-watch/0.1 (resident tool; contact: see repo)"
@@ -349,6 +351,22 @@ def main():
         state["meetings"] = [m for m in state.get("meetings", []) if m["date"] >= today.isoformat()]
     for m in state["meetings"]:
         print(f"  upcoming: {m['date']} {m['time'] or ''} {m['board']}")
+
+    # The town's own development map: businesses and projects with their status.
+    prev = json.loads(PROJECTS.read_text()) if PROJECTS.exists() else {}
+    try:
+        current = devmap.fetch_projects()
+        merged, events = devmap.merge(prev, current, today)
+        types, statuses = devmap.summarize(current)
+        print(f"development map: {len(current)} projects; types={dict(types)}; statuses={dict(statuses)}")
+        for e in events:
+            print(f"  change: {e}")
+    except Exception as e:
+        print(f"! development map failed: {e}", file=sys.stderr)
+        merged = prev
+    state["projects"] = merged
+    PROJECTS.parent.mkdir(exist_ok=True)
+    PROJECTS.write_text(json.dumps(merged, indent=2, sort_keys=True))
 
     STATE.parent.mkdir(exist_ok=True)
     PAGE.parent.mkdir(exist_ok=True)

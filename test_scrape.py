@@ -1,6 +1,7 @@
 import unittest
 from datetime import date
 
+import devmap
 import scrape
 
 LISTING = """
@@ -206,6 +207,41 @@ class Calendar(unittest.TestCase):
         self.assertIn("Agenda posted", page)       # Dec 7 has its agenda
         self.assertIn("Agenda due by Fri Dec 18", page)  # Tue Dec 22 -> Friday before
         self.assertIn("Agenda due by Fri Dec 11", page)  # Mon Dec 14
+
+
+class DevMap(unittest.TestCase):
+    ROW = {"objectid": 16, "project_name": "Crown Village", "development_type": "Residential",
+           "development_status": "Under Construction", "development_description": "Homes underway.",
+           "lots": "10 Single-Family", "mf_units": "-", "non_res_sq_ft": "-",
+           "lon_x_inside": -78.866, "lat_y_inside": 35.572, "date_construction_start": 1749513600000}
+
+    def test_normalize(self):
+        p = devmap.normalize(self.ROW)
+        self.assertEqual((p["name"], p["status"], p["mf_units"]), ("Crown Village", "Under Construction", None))
+        self.assertEqual(p["dates"]["construction_start"], "2025-06-10")
+        self.assertIsNone(p["dates"]["approved"])
+
+    def test_baseline_then_new_and_status_change(self):
+        a = [devmap.normalize(self.ROW)]
+        merged, ev = devmap.merge({}, a, date(2026, 12, 1))
+        self.assertEqual(ev, [])  # first pull is a baseline
+        self.assertTrue(merged["crown village"]["baseline"])
+
+        row2 = dict(self.ROW, development_status="Completed")
+        new = dict(self.ROW, objectid=17, project_name="Big Box Store", development_type="Non-Residential",
+                   development_status="Proposed")
+        merged2, ev = devmap.merge(merged, [devmap.normalize(row2), devmap.normalize(new)], date(2026, 12, 8))
+        kinds = {(e["kind"], e["name"]) for e in ev}
+        self.assertEqual(kinds, {("status", "Crown Village"), ("new", "Big Box Store")})
+        cv = merged2["crown village"]
+        self.assertEqual((cv["previous_status"], cv["status_changed"]), ("Under Construction", "2026-12-08"))
+        self.assertFalse(merged2["big box store"]["baseline"])
+
+    def test_fetch_rejects_bad_response(self):
+        with self.assertRaises(RuntimeError):
+            devmap.fetch_projects(lambda u: {"error": {"code": 400}})
+        got = devmap.fetch_projects(lambda u: {"features": [{"attributes": self.ROW}, {"attributes": {}}]})
+        self.assertEqual(len(got), 1)  # nameless rows dropped
 
 
 if __name__ == "__main__":
