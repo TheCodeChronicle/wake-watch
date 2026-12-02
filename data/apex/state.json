@@ -1,0 +1,38 @@
+{
+  "agendas": {},
+  "baseline": false,
+  "meetings": [
+    {
+      "board": "Planning Board",
+      "date": "2026-12-14",
+      "location": "- Town Hall | 73 Hunter Street 2nd Floor Council Chambers  Apex NC 27502",
+      "time": "16:30",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Board of Adjustment",
+      "date": "2026-12-15",
+      "location": "- Town Hall | 73 Hunter Street 2nd Floor Council Chambers  Apex NC 27502",
+      "time": "18:00",
+      "title": "CANCELLED: Board of Adjustment Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Council",
+      "date": "2026-12-15",
+      "location": "Town Hall - 73 Hunter Street  Apex NC 27502",
+      "time": "15:30",
+      "title": "Regular Town Council Work Session",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Council",
+      "date": "2026-12-17",
+      "location": "Town Hall - 73 Hunter Street  Apex NC 27502",
+      "time": "18:00",
+      "title": "Regular Town Council Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    }
+  ]
+}
