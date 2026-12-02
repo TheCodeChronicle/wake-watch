@@ -1197,5 +1197,319 @@
       "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_11162026-593"
     }
   },
-  "baseline": false
+  "baseline": false,
+  "meetings": [
+    {
+      "board": "Town Board",
+      "date": "2026-12-07",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Board of Adjustment",
+      "date": "2026-12-14",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Board of Adjustment Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2026-12-21",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2026-12-22",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-01-04",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-01-12",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-01-19",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-02-01",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-02-15",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-02-16",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-03-01",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-03-15",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-03-16",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-04-05",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-04-19",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-04-20",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-05-03",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-05-17",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-05-18",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-06-07",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-06-21",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-06-22",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-07-12",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-07-19",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-08-02",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-08-16",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-08-17",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-09-07",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-09-20",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-09-21",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-10-04",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-10-18",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-10-19",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-11-01",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-11-15",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-11-16",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-12-06",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Planning Board",
+      "date": "2027-12-20",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    },
+    {
+      "board": "Town Board",
+      "date": "2027-12-21",
+      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
+      "time": "19:00",
+      "title": "Town Board Meeting",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    }
+  ]
 }
