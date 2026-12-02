@@ -1,0 +1,188 @@
+{
+  "agendas": {
+    "es85829e3f-1150-49ab-a112-b5d77b93a5e8": {
+      "baseline": true,
+      "board": "Town Council Special Meeting",
+      "first_seen": "2026-12-02",
+      "id": "es85829e3f-1150-49ab-a112-b5d77b93a5e8",
+      "items": [],
+      "meeting_date": "2026-10-13",
+      "title": "Town Council Special Meeting 2026-10-13",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=85829e3f-1150-49ab-a112-b5d77b93a5e8&Agenda=Agenda&lang=English"
+    },
+    "esfc999a50-32f7-4265-b487-594995147b17": {
+      "baseline": true,
+      "board": "Planning Commission",
+      "first_seen": "2026-12-02",
+      "id": "esfc999a50-32f7-4265-b487-594995147b17",
+      "items": [
+        {
+          "acres": null,
+          "address": "7615 Ten Ten Road",
+          "case": "CZ-26-002",
+          "context": "daItem3053 \" style=\"width:100%\"><div class=\"AgendaItemTitleRow\"><h3 class=\"AgendaItemAgendaItem3053TitleHeader\" id=\"AgendaItemAgendaItem3053TitleHeader\"><div class=\"AgendaItemCounter\">1.</div><div class=\"AgendaItemNavigate indent\"><div class=\"AgendaItemTitle\" style=\"width:auto;display:inline-block\">",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-10",
+      "title": "Planning Commission 2026-08-10",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=fc999a50-32f7-4265-b487-594995147b17&Agenda=Agenda&lang=English"
+    }
+  },
+  "baseline": false,
+  "meetings": [
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "category": "Board of Adjustment",
+      "date": "2026-12-03",
+      "time": "19:00",
+      "title": "Board of Adjustment",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=f269c574-7d4c-4ca3-9e13-91519e2d8490&lang=English"
+    },
+    {
+      "board": "Planning Commission",
+      "canceled": false,
+      "category": "Planning Commission",
+      "date": "2026-12-14",
+      "time": "19:00",
+      "title": "Planning Commission",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=f32ca745-1c80-4092-863e-35610c2d06fa&lang=English"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Town Council Regular Meeting",
+      "date": "2026-12-15",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=4af6dfb4-c963-4643-985f-a2db81ed8993&lang=English"
+    },
+    {
+      "board": "Planning Commission",
+      "canceled": false,
+      "category": "Planning Commission",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "title": "Planning Commission",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=7dd7749e-c95e-4089-a2a0-af396d23ad52&lang=English"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Town Council Regular Meeting",
+      "date": "2027-01-19",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=fa0432ff-aff7-484a-bf72-f51ce02d64cf&lang=English"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Town Council Work Session",
+      "date": "2027-01-26",
+      "time": "18:00",
+      "title": "Town Council Work Session",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=9024e446-185a-41f5-8b40-d6938bebe618&lang=English"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "category": "Board of Adjustment",
+      "date": "2027-01-28",
+      "time": "19:00",
+      "title": "Board of Adjustment",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=c417ea11-d261-4c45-bf8b-6134dc79da15&lang=English"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Town Council Regular Meeting",
+      "date": "2027-02-02",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=6ca205b4-fcb9-4fa5-88b4-6750c89e7789&lang=English"
+    },
+    {
+      "board": "Planning Commission",
+      "canceled": false,
+      "category": "Planning Commission",
+      "date": "2027-02-08",
+      "time": "19:00",
+      "title": "Planning Commission",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=3c91d129-be9e-4784-a3f0-8ed4c463048a&lang=English"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Town Council Regular Meeting",
+      "date": "2027-02-16",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=31448158-751c-413d-bebf-4b50f7398c53&lang=English"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Town Council Work Session",
+      "date": "2027-02-23",
+      "time": "18:00",
+      "title": "Town Council Work Session",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=46f605a8-75c3-4027-ad29-e2d88ea0f69a&lang=English"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "category": "Board of Adjustment",
+      "date": "2027-02-25",
+      "time": "19:00",
+      "title": "Board of Adjustment",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=326d97b2-9db3-4a50-86d6-5486ba4fd491&lang=English"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Town Council Regular Meeting",
+      "date": "2027-03-02",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=3ef7e46a-2938-45ee-880b-e26e392a4dd4&lang=English"
+    },
+    {
+      "board": "Planning Commission",
+      "canceled": false,
+      "category": "Planning Commission",
+      "date": "2027-03-08",
+      "time": "19:00",
+      "title": "Planning Commission",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=7a940e05-0828-4b8a-a94e-9ae1c88974d2&lang=English"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Town Council Regular Meeting",
+      "date": "2027-03-16",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=8544ad6b-62fe-49bd-a705-08429fae7290&lang=English"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "category": "Board of Adjustment",
+      "date": "2027-03-25",
+      "time": "19:00",
+      "title": "Board of Adjustment",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=752ba3e1-0a50-4e61-ae45-2c76dc8d6e68&lang=English"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Town Council Work Session",
+      "date": "2027-03-30",
+      "time": "18:00",
+      "title": "Town Council Work Session",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=7ab6e195-df6a-4311-ac3e-03270026bc8e&lang=English"
+    }
+  ]
+}
