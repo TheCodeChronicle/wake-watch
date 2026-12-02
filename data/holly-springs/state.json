@@ -1,0 +1,150 @@
+{
+  "agendas": {
+    "cc645": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 3223,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3223,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc645",
+      "items": [
+        {
+          "acres": null,
+          "address": "2420 Avent Ferry Road",
+          "case": "25-REZ-08",
+          "context": "Rezoning 25-REZ-08 2420 Avent Ferry Road and Development Agreement",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-18",
+      "title": "August 18, 2026 Town Council Agenda",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/645/files/agenda/3223"
+    },
+    "cc646": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 3240,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3240,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc646",
+      "items": [],
+      "meeting_date": "2026-09-15",
+      "title": "September 15, 2026 Town Council Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/646/files/agenda/3240"
+    },
+    "cc655": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_id": 3227,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3227,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc655",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "25-REZ-05",
+          "context": "Rezoning 25-REZ-05 Daventry Other Business",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-25",
+      "title": "August 25, 2026 Planning Board Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/655/files/agenda/3227"
+    },
+    "cc656": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_id": 3243,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3243,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc656",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "26-DP-01",
+          "context": "Development Plan 26-DP-01 Chandler Crossing Plans and Studies",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-22",
+      "title": "September 22, 2026 Planning Board Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/656/files/agenda/3243"
+    },
+    "cc671": {
+      "baseline": true,
+      "board": "Development Review Committee",
+      "file_id": 3217,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3217,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc671",
+      "items": [],
+      "meeting_date": "2026-08-04",
+      "title": "August 4, 2026 Land Use Advisory Committee",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/671/files/agenda/3217"
+    },
+    "cc696": {
+      "baseline": true,
+      "board": "Development Review Committee",
+      "file_id": 3229,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3229,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc696",
+      "items": [],
+      "meeting_date": "2026-09-01",
+      "title": "September 1, 2026 Land Use Advisory Committee",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/696/files/agenda/3229"
+    },
+    "cc745": {
+      "baseline": true,
+      "board": "Development Review Committee",
+      "file_id": 3247,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3247,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc745",
+      "items": [],
+      "meeting_date": "2026-10-06",
+      "title": "October 6, 2026 Land Use Advisory Committee",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/745/files/agenda/3247"
+    },
+    "cc777": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 3239,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3239,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc777",
+      "items": [],
+      "meeting_date": "2026-09-08",
+      "title": "September 8, 2026 Town Council Workshop",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/777/files/agenda/3239"
+    },
+    "cc811": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 3231,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3231,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc811",
+      "items": [],
+      "meeting_date": "2026-09-01",
+      "title": "September 1, 2026 Town Council Quarterly Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/811/files/agenda/3231"
+    },
+    "cc827": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 3246,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3246,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc827",
+      "items": [],
+      "meeting_date": "2026-09-30",
+      "title": "September 30, 2026 Town Council Workshop",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/827/files/agenda/3246"
+    }
+  },
+  "baseline": false,
+  "meetings": []
+}
