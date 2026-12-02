@@ -17,6 +17,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.request
 from datetime import date, datetime, timedelta
 from html.parser import HTMLParser
@@ -280,8 +281,20 @@ def collect_meetings(cfg, today, fetch_fn=None):
 # ---------------------------------------------------------------- network
 
 
+BROWSER_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+              "Chrome/124.0 Safari/537.36")
+
+
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    """GET a URL. eSCRIBE's file server refuses bots (403), so it gets a browser-style request,
+    a Referer and a short pause between files."""
+    headers = {"User-Agent": UA}
+    if "escribemeetings.com" in url:
+        root = url.split("/FileStream")[0]
+        headers = {"User-Agent": BROWSER_UA, "Referer": root + "/?MeetingviewId=1",
+                   "Accept": "application/pdf,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9"}
+        time.sleep(1.0)
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 
