@@ -99,6 +99,15 @@ def probe(url):
                 for e in evs]
         except Exception as ex:
             rec["events_summary_error"] = str(ex)
+    if "GetCalendarMeetings" in url and text.lstrip().startswith("{"):
+        try:
+            ms = json.loads(text)["d"]
+            rec["escribe_sample"] = [{k: m.get(k) for k in ("MeetingName", "StartDate", "HasAgenda", "MeetingDocumentLink", "Url")}
+                                     for m in ms if m.get("HasAgenda") or m.get("MeetingDocumentLink")][:6]
+            rec["escribe_types"] = sorted({m["MeetingType"] for m in ms})
+            rec["escribe_total"] = len(ms)
+        except Exception as ex:
+            rec["escribe_error"] = str(ex)
     if "json" in ctype or text.lstrip().startswith(("{", "[")):
         rec["json_head"] = text[:9000 if "FeatureServer" in url else 3000]
     elif "calendar" in ctype or text.startswith("BEGIN:VCALENDAR"):
