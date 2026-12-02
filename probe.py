@@ -5,6 +5,7 @@ calendar and development map really live (links, iframes, ArcGIS service URLs).
     python3 probe.py <slug> <url> [<url> ...]   ->  data/probe/<slug>.json
 """
 import json
+import os
 import re
 import sys
 import urllib.error
@@ -51,6 +52,29 @@ def probe(url):
     rec["links"] = found[:120]
     rec["agenda_file_links"] = len(re.findall(r"ViewFile/Agenda", text))
     rec["item_ids"] = sorted(set(HEX32.findall(text)))[:20]
+    # context around vendor terms, e.g. the CivicClerk tenant name
+    snips = []
+    for term in ("civicclerk", "tenant", "arcgis", "mapbox", "leaflet", "openlayers", "esri"):
+        for m in list(re.finditer(term, text, re.I))[:3]:
+            snips.append(" ".join(text[max(0, m.start() - 160): m.end() + 240].split()))
+    rec["snippets"] = snips[:12]
+    scripts = [u.replace("&amp;", "&") for u in re.findall(r"<script[^>]+src=[\"']([^\"']+)", text, re.I)]
+    rec["scripts"] = scripts[:30]
+    if "/idm" in url or os.environ.get("DEEP"):
+        from urllib.parse import urljoin
+        endpoints = {}
+        js_key = re.compile(r"arcgis|featureserver|mapserver|rest/services|/api/|geojson|\.json|query\?|wfs|odata|graphql|sheets|airtable|supabase", re.I)
+        for s in scripts[:10]:
+            su = urljoin(final, s)
+            st, _, _, js = get(su)
+            if st != 200:
+                continue
+            jt = js.decode("utf-8", "replace")
+            hits = {u for u in URL_IN_TEXT.findall(jt) if js_key.search(u)}
+            hits |= {u for u in re.findall(r"[\"'](/[A-Za-z0-9_\-/.]*(?:api|rest|query|geojson|json)[A-Za-z0-9_\-/.?=&%]*)[\"']", jt)}
+            if hits:
+                endpoints[su] = sorted(hits)[:40]
+        rec["js_endpoints"] = endpoints
     rec["iframes"] = re.findall(r"<iframe[^>]+src=[\"']([^\"']+)", text, re.I)[:10]
     if "json" in ctype or text.lstrip().startswith(("{", "[")):
         rec["json_head"] = text[:3000]
