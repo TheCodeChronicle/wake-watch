@@ -319,12 +319,12 @@ class CivicClerk(unittest.TestCase):
                          [("2026-12-07", "18:30", True), ("2026-12-15", "19:00", False)])
 
     def test_fetch_events_pages_and_rejects_bad_response(self):
-        pages = [{"value": [{"id": i} for i in range(200)]}, {"value": [{"id": 999}]}]
+        pages = [{"value": [{"id": i} for i in range(100)]}, {"value": [{"id": 999}]}, {"value": []}]
         urls = []
         def fake(u):
             urls.append(u)
             return pages[len(urls) - 1]
-        self.assertEqual(len(civicclerk.fetch_events("t", date(2026, 1, 1), date(2026, 6, 1), fake)), 201)
+        self.assertEqual(len(civicclerk.fetch_events("t", date(2026, 1, 1), date(2026, 6, 1), fake)), 101)
         self.assertIn("%24" not in urls[0] and "$filter=", urls[0])
         with self.assertRaises(RuntimeError):
             civicclerk.fetch_events("t", date(2026, 1, 1), date(2026, 6, 1), lambda u: {"error": 1})

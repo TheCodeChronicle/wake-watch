@@ -37,9 +37,9 @@ def fetch_events(tenant, since, until, fetch_fn=fetch_json, page=200):
         if vals is None:
             raise RuntimeError(f"unexpected CivicClerk response: {str(data)[:200]}")
         out += vals
-        if len(vals) < page:
+        if not vals:          # the server may cap a page below $top, so only an empty page ends the loop
             break
-        skip += page
+        skip += len(vals)
     return out
 
 
