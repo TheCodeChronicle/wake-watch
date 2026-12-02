@@ -1,6 +1,7 @@
 import unittest
 from datetime import date
 
+import apexmap
 import civicclerk
 import devmap
 import hollymap
@@ -427,6 +428,40 @@ class TwoTowns(unittest.TestCase):
         self.assertIn('href="holly-springs/"', idx)
         self.assertIn("12 business projects", idx)
 
+
+APEX = [
+    {"attributes": {"FID": 1, "Name": "Security Self Storage", "Type": "Non-Residential", "Status": "Approved",
+                    "More_Info": "https://www.apexnc.org/DocumentCenter/View/54481", "Submittal_Date": 1460000000000,
+                    "Action_Date": 1470096000000, "Action_Taken": "Town Council Approved", "Planner": "A. Bunce"},
+     "geometry": {"rings": [[[-78.9, 35.7], [-78.8, 35.7], [-78.8, 35.8]]]}},
+    {"attributes": {"FID": 2, "Name": "Greenmoor Phase 3", "Type": "Residential", "Status": "Under Construction"}},
+    {"attributes": {"FID": 3, "Name": "Civic Lot", "Type": "Public", "Status": "Under Study"}},
+    {"attributes": {"FID": 4, "Name": "Plaza", "Type": "Mixed-Use", "Status": "Proposed"}},
+]
+
+
+class ApexMap(unittest.TestCase):
+    def test_records(self):
+        ps = {p["name"]: p for p in apexmap.fetch_projects(lambda u: {"features": APEX})}
+        s = ps["Security Self Storage"]
+        self.assertEqual((s["group"], s["status"], s["dates"]["approved"]), ("business", "Approved", "2016-08-02"))
+        self.assertIn("Town Council Approved", s["description"])
+        self.assertEqual(s["lat"], 35.75)
+        self.assertEqual(ps["Greenmoor Phase 3"]["group"], "homes")
+        self.assertEqual((ps["Civic Lot"]["group"], ps["Civic Lot"]["status"]), ("other", "Proposed"))
+        self.assertEqual(ps["Plaza"]["group"], "business")
+
+    def test_apex_meeting_card_links_to_agenda_site(self):
+        t = scrape.load_town("apex")
+        render.set_town(t["name"], t["display"])
+        try:
+            page = scrape.render_page({"agendas": {}, "projects": {}, "meetings": [
+                {"date": "2026-12-08", "time": "18:00", "board": "Town Council", "url": None}]}, date(2026, 12, 1))
+        finally:
+            render.set_town("Fuquay-Varina", None)
+        self.assertIn("Agenda on the town", page)
+        self.assertIn("meetings.municode.com", page)
+        self.assertNotIn("Fuquay", page)
 
 if __name__ == "__main__":
     unittest.main()

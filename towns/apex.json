@@ -1,0 +1,28 @@
+{
+  "slug": "apex",
+  "name": "Apex",
+  "base": "https://www.apexnc.org",
+  "agendas": { "type": "none" },
+  "meetings": {
+    "type": "ics",
+    "calendar_urls": [
+      "/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+      "/common/modules/iCalendar/iCalendar.aspx?catID=29&feed=calendar",
+      "/common/modules/iCalendar/iCalendar.aspx?catID=27&feed=calendar",
+      "/common/modules/iCalendar/iCalendar.aspx?catID=34&feed=calendar"
+    ]
+  },
+  "projects": { "type": "apex_arcgis" },
+  "display": {
+    "agenda_center": "https://meetings.municode.com/PublishPage/index?cid=APEXNC&ppid=ec03baf8-8c93-4368-a28a-e658e962cbd1&p=0",
+    "agenda_note": "Agenda on the town's site",
+    "map_page": "https://apexnc.org/217",
+    "map_label": "Interactive Development Map",
+    "contact": "the Apex Planning Department",
+    "meeting_place": "Apex Town Hall, 73 Hunter Street",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [["town council", "Town Council"], ["planning board", "Planning Board"],
+              ["board of adjustment", "Board of Adjustment"], ["technical review", "Technical Review Committee"]]
+  }
+}

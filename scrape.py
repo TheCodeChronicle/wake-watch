@@ -24,6 +24,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
+import apexmap
 import civicclerk
 import devmap
 import hollymap
@@ -403,7 +404,8 @@ def run_town(slug, today):
     prev = json.loads(proj_path.read_text()) if proj_path.exists() else {}
     try:
         pj = town["projects"]["type"]
-        current = devmap.fetch_projects() if pj == "fuquay_arcgis" else hollymap.fetch_projects(today)
+        current = {"fuquay_arcgis": lambda: devmap.fetch_projects(),
+                   "apex_arcgis": lambda: apexmap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
         merged, changes = devmap.merge(prev, current, today)
         from collections import Counter
         print(f"development map: {len(current)} projects; groups={dict(Counter(p.get('group') for p in current))}; "

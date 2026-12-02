@@ -208,6 +208,9 @@ def upcoming_html(state, today):
             status = (f'<span class="mstatus ok">Agenda posted &middot; {n} development '
                       f'item{"s" if n != 1 else ""}</span>')
             href = a["url"]
+        elif T.get("agenda_note"):
+            status = f'<span class="mstatus wait">{esc(T["agenda_note"])}</span>'
+            href = T["agenda_center"]
         elif T.get("agenda_due") != "friday_before":
             status = '<span class="mstatus wait">Agenda not posted yet</span>'
             href = it["url"] or T["agenda_center"]
