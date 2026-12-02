@@ -1,0 +1,140 @@
+[
+  {
+    "url": "https://hollyspringsnc.gov/2128/Agendas-Minutes-Videos",
+    "status": 200,
+    "final_url": "https://hollyspringsnc.gov/2128/Agendas-Minutes-Videos",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 253927,
+    "title": "Agendas, Minutes &amp; Videos | Holly Springs, NC - Official Website",
+    "links": [
+      "https://civicclerkcdn.azureedge.net/publicportal-live/embed.js",
+      "/364/Types-of-Council-Meetings",
+      "/2128/Agendas-Minutes-Videos",
+      "https://library.municode.com/nc/holly_springs/codes/code_of_ordinances",
+      "/2468/Pre-Submittal-Meetings",
+      "/portal",
+      "https://cityview.hollyspringsnc.us/portal",
+      "/2653/Development-Portal-FAQs",
+      "/669/Permit-Tracker",
+      "/849/Political-Signs",
+      "/CivicAlerts.aspx?CID=24",
+      "/2263/WaterSmart-Portal",
+      "https://hollyspringsnc.sharepoint.com/sites/Intranet",
+      "https://esuite.hollyspringsnc.us/websites.hr.portal/Default.aspx",
+      "/2465/Amplified-Sound-Permit-Application",
+      "/2962/Precious-Metals-Permit-Application",
+      "/266/Historical-Marker-Program",
+      "/658/Street-Use-Permits",
+      "http://library.municode.com/index.aspx?clientId=13360",
+      "/2610/Utility-Permitting",
+      "/1064/Permits",
+      "/1888/Transparency-Portal"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "f7de5ae33ecd2008f808a46b06da947c"
+    ],
+    "snippets": [
+      "4ae8-afdd-c47f2581d2d0\"><div><div id=\"clerk-embed-simple\"></div> <script>window.clerkEmbedProps = {\"tenant\": \"hollyspringsnc\"};</script> <script src=\"https://civicclerkcdn.azureedge.net/publicportal-live/embed.js\"></script></div></div> </div> </div> </div> <!-- inner column --> </div> <!-- inner row --> </div><!-- outer column --><!-- --></div> <!-- outer row --> <div class=\"row out",
+      "e8-afdd-c47f2581d2d0\"> <div id=\"customHtmlc7421159-5963-4ae8-afdd-c47f2581d2d0\"><div><div id=\"clerk-embed-simple\"></div> <script>window.clerkEmbedProps = {\"tenant\": \"hollyspringsnc\"};</script> <script src=\"https://civicclerkcdn.azureedge.net/publicportal-live/embed.js\"></script></div></div> </div> </div> </div> <!-- inner column --> </div> <!-- inner row --> </div><!-- outer colu"
+    ],
+    "scripts": [
+      "https://docaccess.com/docbox.js",
+      "https://www.googletagmanager.com/gtag/js?id=G-GQBG4B7JDD",
+      "/Assets/Scripts/jQuery/jquery-3.7.1.min.js",
+      "/Assets/Scripts/jQuery/jquery-migrate-3.6.0.min.js",
+      "/739942322.js",
+      "/Scripts/html5.js",
+      "/Assets/Scripts/AlpineJS/3.14.1/alpine.min.js",
+      "/Common/Controls/jquery-ui-1.14.2/jquery-ui.min.js",
+      "/Areas/Layout/Assets/Scripts/Search.js",
+      "https://civicclerkcdn.azureedge.net/publicportal-live/embed.js",
+      "/Assets/Scripts/APIClient.js",
+      "/Assets/Mystique/Shared/Scripts/Moment/Moment.min.js",
+      "/Assets/Scripts/SplashModal/SplashModalRender.js",
+      "/-1442400649.js",
+      "https://www.googletagmanager.com/gtag/js?id=G-GQBG4B7JDD",
+      "//static.ctctcdn.com/js/signup-form-widget/current/signup-form-widget.min.js"
+    ],
+    "iframes": [],
+    "text_head": "Agendas, Minutes &amp; Videos | Holly Springs, NC - Official Website Skip to Main Content Services Projects &amp; Initiatives Government Explore Businesses Search Click to edit... Click to edit... Click to edit... 311 Home Government Agendas, Minutes & Videos Agendas, Minutes &amp; Videos Town Council Workshop Location Update:&nbsp; Holly Springs Town Council Workshops are being held at the new Holly Springs Operations Campus, 425 Innovate Ave., in the Business Park. To view a meeting agenda, agenda packet, or minutes, scroll to a meeting and click the download button to select the material you wish to view. If the download button is not showing, the material has not yet been uploaded. To view a meeting livestream or footage from past meetings, scroll to the meeting and click the camera ic"
+  },
+  {
+    "url": "https://gis.hollyspringsnc.us/idm/",
+    "status": 200,
+    "final_url": "https://gis.hollyspringsnc.us/idm/",
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 2141,
+    "title": "Development Activity",
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "js_endpoints": {},
+    "iframes": [],
+    "text_head": "Development Activity Loading..."
+  },
+  {
+    "url": "https://hollyspringsnc.api.civicclerk.com/v1/Events?$top=3",
+    "status": 200,
+    "final_url": "https://hollyspringsnc.api.civicclerk.com/v1/Events?$top=3",
+    "content_type": "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
+    "bytes": 11703,
+    "title": null,
+    "links": [
+      "https://hollyspringsnc.api.civicclerk.com/v1/$metadata#Events"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [
+      "{\"@odata.context\":\"https://hollyspringsnc.api.civicclerk.com/v1/$metadata#Events\",\"value\":[{\"id\":24,\"eventName\":\"Town Council Business Meeting\",\"eventDescription\":\"Meets 1st Tuesday of month at 7:00 PM\",\"eventTemplateId\":23,\"eventDate\":\"2020-04-07T19:00:00Z\",\"startDateTime\":\"2020-04-07T19:00:00Z"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "json_head": "{\"@odata.context\":\"https://hollyspringsnc.api.civicclerk.com/v1/$metadata#Events\",\"value\":[{\"id\":24,\"eventName\":\"Town Council Business Meeting\",\"eventDescription\":\"Meets 1st Tuesday of month at 7:00 PM\",\"eventTemplateId\":23,\"eventDate\":\"2020-04-07T19:00:00Z\",\"startDateTime\":\"2020-04-07T19:00:00Z\",\"secondaryIanaTimeZone\":\"\",\"secondaryAbbreviatedTimeZone\":\"\",\"createdOn\":\"2020-03-10T14:27:32.533Z\",\"createdByUserId\":\"e1e35878-4ecd-40d5-a336-53c901e7bae1\",\"isPublished\":\"Published\",\"agendaId\":33,\"agendaName\":\"April 7, 2020 Town Council Meeting\",\"cutOffDateTime\":\"2020-03-25T17:00:00Z\",\"categoryName\":\"Town Council\",\"keywords\":\"\",\"visibilityId\":2,\"showInUpcomingEvents\":false,\"isOnDemandEvent\":true,\"isLiveEvent\":false,\"automaticallyStart\":false,\"durationHrs\":0,\"durationMin\":0,\"mediaSourcePath\":\"\",\"mediaStreamPath\":\"\",\"mediaOrigFileName\":\"\",\"publishStart\":\"0001-01-01T00:00:00Z\",\"mediaTypeId\":1,\"liveStartTime\":\"0001-01-01T00:00:00Z\",\"liveEndTime\":\"1900-01-01T00:00:00Z\",\"liveIsCurrentlyStreaming\":false,\"livePublishingPointId\":-1,\"automaticallyStop\":false,\"pauseMsgId\":-1,\"streamingStatus\":0,\"youtubeVideoId\":\"\",\"youtubeVideoThumbnailPath\":\"\",\"youtubeVideoUploaded\":0,\"youtubeVideoProcessing\":0,\"mobileMediaSourcePath\":\"\",\"mobileMediaStreamPath\":\"\",\"mobileMediaOrigFileName\":\"\",\"externalMediaUrl\":\"\",\"mediaSourcePathMp4\":\"\",\"mediaOrigFileNameMp4\":\"\",\"mediaAwsKeyName\":\"\",\"bookmarksAdded\":0,\"displayMessage\":\"\",\"mediaUploadedBy\":\"00000000-0000-0000-0000-000000000000\",\"mediaUploadedOn\":\"1900-01-01T00:00:00Z\",\"mediaFileSize\":0,\"mediaTotalPlay\":0,\"closedCaptionFileName\":null,\"closedCaptionFileType\":null,\"closedCaptionUploadedBy\":\"00000000-0000-0000-0000-000000000000\",\"closedCaptionUploadedOn\":\"1900-01-01T00:00:00Z\",\"closedCaptionSourcePath\":null,\"closedCaptionBlobPath\":null,\"eventAutoStartEndTime\":\"0001-01-01T00:00:00Z\",\"showPauseMessage\":false,\"pauseMessage\":\"\",\"closedCaptionServiceType\":0,\"closedCaptionStatus\":null,\"closedCaptionOrderId\":null,\"closedCaptionSeconds\":0,\"closedCaptionCost\":0,\"startEventAutomatically\":false,\"actualStartTime\":\"0001-01-01T00:00:00Z\",\"meetingEndTime\":\"1900-01-01T00:00:00Z\",\"categoryId\":26,\"eventCategoryId\":26,\"eventCategoryName\":\"Town Council\",\"eventTemplateName\":\"Town Council Quarterly Business Meeting\",\"hasAgenda\":true,\"hasMedia\":false,\"isLive\":false,\"meetingIn\":0,\"isDeleted\":false,\"finalDeletedDate\":null,\"canAccessEventTemplate\":false,\"mediaUploadedByName\":\" \",\"jwPlayerCode\":null,\"closedCaptionUploadedByName\":null,\"streamId\":-1,\"zoomMeetingId\":null,\"eventNotice\":\"Meets 1st Tuesday of month at 7:00 PM\",\"showEventNoticePreview\":false,\"cpMediaOnly\":false,\"defaultPublicPortalPage\":1,\"updateEvent\":false,\"meetingTypeId\":0,\"meetingTypeName\":null,\"organizationId\":null,\"publishedAgendaTimeStamp\":\"Agenda Posted on July 14, 2020 10:36 AM\",\"publicCommentsEnabled\":false,\"uploadMediaOnly\":false,\"isArchived\":false,\"eventLocation\":{\"id\":0,\"eventId\":0,\"address1\":null,\"address2\":null,\"city\":null,\"state\":null,\"zipCode\":null},\"agendaFile\":{\"agendaId\":0,\"fileNa"
+  },
+  {
+    "url": "https://hollyspringsnc.portal.civicclerk.com/",
+    "status": 200,
+    "final_url": "https://hollyspringsnc.portal.civicclerk.com/",
+    "content_type": "text/html",
+    "bytes": 2808,
+    "title": "Public Portal \u2022 CivicClerk",
+    "links": [
+      "/assets/ButtonBase-PecjLaJ8.js"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [
+      "fit=cover, width=device-width, initial-scale=1\" /> <meta name=\"theme-color\" content=\"currentColor\" /> <meta name=\"description\" content=\"CivicClerk events and agendas for citizens\" /> <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\" /> <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\" /> <link rel=\"icon\" type=\"image/png\"",
+      "<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\" /> <link rel=\"manifest\" href=\"/site.webmanifest\" /> <title>Public Portal \u2022 CivicClerk</title> <script async src=\"https://docaccess.com/docbox.js\"></script> <script type=\"module\" crossorigin src=\"/assets/index-Cf9Ink4-.js\"></script> <link rel=\"modulepreload\" crossorigin href=\"/assets/rolldown-runtime-B0Z9INg1.js\""
+    ],
+    "scripts": [
+      "https://docaccess.com/docbox.js",
+      "/assets/index-Cf9Ink4-.js"
+    ],
+    "iframes": [],
+    "text_head": "Public Portal \u2022 CivicClerk You need to enable JavaScript to run this app."
+  },
+  {
+    "url": "https://hollyspringsnc.gov/common/modules/iCalendar/iCalendar.aspx?catID=29&feed=calendar",
+    "status": 200,
+    "final_url": "https://hollyspringsnc.gov/common/modules/iCalendar/iCalendar.aspx?catID=29&feed=calendar",
+    "content_type": "text/calendar; charset=utf-8",
+    "bytes": 3111,
+    "title": null,
+    "links": [
+      "https://hollyspringsnc.gov/calendar.aspx?EID=16512",
+      "https://hollyspringsnc.gov/calendar.aspx?EID=12246",
+      "https://hollyspringsnc.gov/calendar.aspx?EID=16566",
+      "https://hollyspringsnc.gov/calendar.aspx?EID=12244"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "ics_head": "BEGIN:VCALENDAR\r\nPRODID:iCalendar-Ruby\r\nVERSION:2.0\r\nX-WR-TIMEZONE:America/New_York\r\nBEGIN:VTIMEZONE\r\nTZID:America/New_York\r\nX-LIC-LOCATION:America/New_York\r\nBEGIN:STANDARD\r\nDTSTART:20241103T020000\r\nRRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11\r\nTZNAME:EST\r\nTZOFFSETFROM:-0400\r\nTZOFFSETTO:-0500\r\nEND:STANDARD\r\nBEGIN:DAYLIGHT\r\nDTSTART:20250309T020000\r\nRRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3\r\nTZNAME:EDT\r\nTZOFFSETFROM:-0500\r\nTZOFFSETTO:-0400\r\nEND:DAYLIGHT\r\nEND:VTIMEZONE\r\nBEGIN:VEVENT\r\nDESCRIPTION:Santa Claus is coming to Town! Thanks to the Holly Springs Fire\r\n  Department\\, the annual Holly Day Express returns from Dec. 6\u201311. Fire \r\n engines will join Santa\u2019s tour through Town\\, so if you hear a siren or \r\n see flashing lights\\, you\u2019ll know he is getting close! Families can line\r\n  their neighborhood streets to wave and cheer as Santa passes through. San\r\n ta's journey begins at 5:30 p.m. each night and is expected to wrap up by \r\n 8:30 p.m. https://hollyspringsnc.gov/calendar.aspx?EID=16512\r\nDTEND;TZID=America/New_York:20261211T203000\r\nDTSTAMP;TZID=America/New_York:20261119T092326\r\nDTSTART;TZID=America/New_York:20261206T173000\r\nLAST-MODIFIED;TZID=America/New_York:20261119T092326\r\nLOCATION: -   Holly Springs NC 27540\r\nSEQUENCE:0\r\nSUMMARY:Holly Day Express \r\nUID:16512\r\nURL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=29\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nDESCRIPTION: https://hollyspringsnc.gov/calendar.aspx?EID=12246\r\nDTEND;TZID=America/New_York:20261205T200000\r\nDTSTAMP;TZID=Americ"
+  }
+]
