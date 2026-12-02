@@ -96,7 +96,7 @@ def probe(url):
         except Exception as ex:
             rec["events_summary_error"] = str(ex)
     if "json" in ctype or text.lstrip().startswith(("{", "[")):
-        rec["json_head"] = text[:3000]
+        rec["json_head"] = text[:9000 if "FeatureServer" in url else 3000]
     elif "calendar" in ctype or text.startswith("BEGIN:VCALENDAR"):
         rec["ics_head"] = text[:1500]
     else:
