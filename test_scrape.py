@@ -244,5 +244,44 @@ class DevMap(unittest.TestCase):
         self.assertEqual(len(got), 1)  # nameless rows dropped
 
 
+class DevRender(unittest.TestCase):
+    def proj(self, **kw):
+        base = {"name": "Test Store", "type": "Non-Residential", "status": "Proposed", "link": None,
+                "description": "A site plan is in review.", "lots": None, "mf_units": None,
+                "non_res_sq_ft": "13614", "lat": 35.5, "lon": -78.8, "master_plan": None,
+                "dates": {"proposed": "2026-05-12", "approved": None, "construction_start": None, "completed": None},
+                "first_seen": "2026-12-01", "baseline": True, "status_changed": None, "previous_status": None}
+        base.update(kw)
+        return base
+
+    def test_effective_status_and_placeholder_dates(self):
+        import render
+        p = self.proj(status="Approved", dates={"proposed": "2025-06-10", "approved": "2026-05-14",
+                                                "construction_start": None, "completed": "2026-11-18"})
+        self.assertEqual(render.effective_status(p), "completed")
+        self.assertEqual(render.effective_status(self.proj()), "proposed")
+        self.assertIsNone(render.real_date("2025-06-10"))  # the town's placeholder
+        self.assertEqual(render.fmt_area("1,431,817.2 SF"), "1,431,817 sq ft")
+        self.assertEqual(render.fmt_area("13614"), "13,614 sq ft")
+        self.assertIsNone(render.fmt_area("-"))
+
+    def test_business_section_renders_stepper_and_badges(self):
+        state = {"agendas": {}, "meetings": [], "projects": {
+            "a": self.proj(),
+            "b": self.proj(name="Moved Store", status="Under Construction", baseline=False,
+                           status_changed="2026-11-28", previous_status="Approved"),
+            "c": self.proj(name="New Homes", type="Residential")}}
+        page = scrape.render_page(state, date(2026, 12, 1))
+        self.assertIn("Businesses &amp; commercial projects", page)
+        self.assertIn("Homes &amp; neighborhoods", page)
+        self.assertEqual(page.count('<ol class="stages">'), 3)
+        self.assertIn("Moved to Building now", page)
+        self.assertIn("moved from Approved to Under Construction", page)  # recent-changes box
+        self.assertIn("13,614 sq ft", page)
+        self.assertIn("All (2)", page)           # two business projects, homes excluded
+        self.assertIn("In review (1)", page)
+        self.assertIn("Building now (1)", page)
+
+
 if __name__ == "__main__":
     unittest.main()

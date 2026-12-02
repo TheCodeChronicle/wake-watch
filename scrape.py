@@ -370,7 +370,7 @@ def main():
 
     STATE.parent.mkdir(exist_ok=True)
     PAGE.parent.mkdir(exist_ok=True)
-    STATE.write_text(json.dumps(state, indent=2, sort_keys=True))
+    STATE.write_text(json.dumps({k: v for k, v in state.items() if k != "projects"}, indent=2, sort_keys=True))
     PAGE.write_text(render_page(state, today))
 
     print(f"{len(new)} new agenda(s)")
