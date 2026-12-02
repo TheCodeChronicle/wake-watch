@@ -24,7 +24,11 @@ HEX32 = re.compile(r"\b[0-9a-f]{32}\b")
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    body = os.environ.get("POST_BODY")
+    headers = {"User-Agent": UA, "Accept": "*/*"}
+    if body:
+        headers["Content-Type"] = "application/json; charset=utf-8"
+    req = urllib.request.Request(url, headers=headers, data=body.encode() if body else None)
     try:
         with urllib.request.urlopen(req, timeout=45) as r:
             return r.status, r.geturl(), r.headers.get("Content-Type", ""), r.read(2_000_000)
