@@ -20,6 +20,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin
 
+from render import render_page
+
 HERE = Path(__file__).parent
 CONFIG = HERE / "config.json"
 STATE = HERE / "data" / "state.json"
@@ -230,67 +232,6 @@ def update(state, listings, today, fetch_fn=fetch, text_fn=pdf_text):
 
 
 # ---------------------------------------------------------------- output
-
-
-def render_page(state, today):
-    def is_new(a):
-        if a.get("baseline"):
-            return False
-        return today - date.fromisoformat(a["first_seen"]) <= timedelta(days=NEW_BADGE_DAYS)
-
-    agendas = list(state["agendas"].values())
-    upcoming = sorted(
-        [a for a in agendas if a["meeting_date"] >= today.isoformat()],
-        key=lambda a: a["meeting_date"],
-    )
-    recent = sorted(
-        [a for a in agendas if a["meeting_date"] < today.isoformat()],
-        key=lambda a: a["meeting_date"],
-        reverse=True,
-    )[:12]
-
-    def card(a):
-        badge = '<span class="badge">NEW</span>' if is_new(a) else ""
-        rows = "".join(
-            "<li><strong>{case}</strong>{addr}{acres}<div class='ctx'>{ctx}</div></li>".format(
-                case=html.escape(i["case"]),
-                addr=f" &middot; {html.escape(i['address'])}" if i["address"] else "",
-                acres=f" &middot; {html.escape(i['acres'])} acres" if i["acres"] else "",
-                ctx=html.escape(i["context"]),
-            )
-            for i in a["items"]
-        ) or "<li class='none'>No rezoning/site-plan case numbers found in this agenda.</li>"
-        d = date.fromisoformat(a["meeting_date"]).strftime("%a %b %-d, %Y")
-        return (
-            f"<article><h3>{html.escape(a['board'] or 'Meeting')} &mdash; {d} {badge}</h3>"
-            f"<p><a href='{html.escape(a['url'])}'>Agenda PDF</a></p><ul>{rows}</ul></article>"
-        )
-
-    def section(title, rows):
-        body = "".join(card(a) for a in rows) or "<p class='none'>Nothing here yet.</p>"
-        return f"<section><h2>{title}</h2>{body}</section>"
-
-    return f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fuquay-Varina: What's Coming</title>
-<style>
-:root{{--bg:#fafaf7;--fg:#1d1d1b;--mute:#6b6b66;--card:#fff;--line:#e3e2dc;--accent:#b4410f}}
-@media (prefers-color-scheme:dark){{:root{{--bg:#161614;--fg:#ececE6;--mute:#9a9a92;--card:#1f1f1c;--line:#34342f;--accent:#f08a54}}}}
-body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}}
-main{{max-width:760px;margin:0 auto;padding:24px 16px}}
-h1{{margin:0 0 4px}} .sub{{color:var(--mute);margin:0 0 24px}}
-article{{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:12px 0}}
-h3{{margin:0 0 4px;font-size:1.05rem}} ul{{padding-left:18px;margin:8px 0}}
-.ctx{{color:var(--mute);font-size:.88rem}} .none{{color:var(--mute)}}
-.badge{{background:var(--accent);color:#fff;border-radius:6px;padding:1px 7px;font-size:.72rem;vertical-align:middle}}
-a{{color:var(--accent)}}
-</style></head><body><main>
-<h1>Fuquay-Varina: What's Coming</h1>
-<p class="sub">Built from town agenda PDFs. Last checked {today.isoformat()}. Always confirm details in the agenda itself.</p>
-{section("Upcoming meetings", upcoming)}
-{section("Recent meetings", recent)}
-</main></body></html>"""
 
 
 def main():

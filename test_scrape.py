@@ -117,15 +117,19 @@ class Diffing(unittest.TestCase):
         new = scrape.update(state, self.listings, date(2026, 12, 1), self.fetch, self.text)
         self.assertEqual(len(new), 4)
 
-    def test_page_badges_and_sections(self):
+    def test_page_groups_by_project_and_flags_new(self):
         state = {"baseline": True, "agendas": {}}
         scrape.update(state, self.listings[:1], date(2026, 11, 1), self.fetch, self.text)  # baseline
         scrape.update(state, self.listings[2:], date(2026, 12, 1), self.fetch, self.text)  # new
         page = scrape.render_page(state, date(2026, 12, 1))
-        self.assertEqual(page.count("NEW</span>"), 2)  # only the two non-baseline agendas
+        # same case appears on 3 agendas but is shown as ONE card
+        self.assertEqual(page.count('<article class="card"'), 3)
+        self.assertEqual(page.count("7151 Sunset Lake Road</h3>"), 1)
         self.assertIn("Upcoming meetings", page)
-        self.assertIn("7151 Sunset Lake Road", page)
-        self.assertLess(page.index("Dec 7, 2026"), page.index("Dec 15, 2025"))
+        self.assertIn("Rezoning", page)
+        self.assertIn("google.com/maps", page)
+        self.assertIn(">New</span>", page)  # seen for the first time this week
+        self.assertIn("Dec 15, 2025", page)  # appearance history is kept
 
 
 if __name__ == "__main__":
