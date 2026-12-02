@@ -75,9 +75,11 @@ def probe(url):
             if hits:
                 endpoints[su] = sorted(hits)[:40]
         rec["js_endpoints"] = endpoints
+    if len(body) < 8000 and "html" in ctype:
+        rec["raw"] = text
     rec["iframes"] = re.findall(r"<iframe[^>]+src=[\"']([^\"']+)", text, re.I)[:10]
     if "json" in ctype or text.lstrip().startswith(("{", "[")):
-        rec["json_head"] = text[:3000]
+        rec["json_head"] = text[:16000 if "civicclerk" in url else 3000]
     elif "calendar" in ctype or text.startswith("BEGIN:VCALENDAR"):
         rec["ics_head"] = text[:1500]
     else:
