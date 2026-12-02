@@ -32,6 +32,60 @@
       "title": "September 15, 2026 Town Council Meeting",
       "url": "https://hollyspringsnc.portal.civicclerk.com/event/646/files/agenda/3240"
     },
+    "cc647": {
+      "baseline": false,
+      "board": "Town Council",
+      "file_id": 3255,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3255,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc647",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "25-REZ-05",
+          "context": "Rezoning 25-REZ-05 Daventry and Development Agreement",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "26-DP-01",
+          "context": "Development Plan 26-DP-01 Chandler Crossing - Quasi-Judicial Public Hearing NEW BUSINESS",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-20",
+      "title": "October 20, 2026 Town Council Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/647/files/agenda/3255"
+    },
+    "cc648": {
+      "baseline": false,
+      "board": "Town Council",
+      "file_id": 3277,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3277,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc648",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "22-DP-12-A01",
+          "context": "Holly Springs Road (Central) Colonial Pipeline Gas Enhancement Contract PUBLIC HEARINGS 22-DP-12-A01 Carolina Springs Town Center Development Plan Major Amendment - Quasi-Judicial",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "25-REZ-12",
+          "context": "25-REZ-12 4917 Friendship Rezoning and Development Plan - Legislative Public Hearing OTHER BUSINESS MANAGER'S REPORT CLOSED SESSION ADJOURNMENT In accordance with ADA regulations please contact the Town",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-17",
+      "title": "November 17, 2026 Town Council Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/648/files/agenda/3277"
+    },
     "cc655": {
       "baseline": true,
       "board": "Planning Board",
@@ -72,6 +126,46 @@
       "title": "September 22, 2026 Planning Board Meeting",
       "url": "https://hollyspringsnc.portal.civicclerk.com/event/656/files/agenda/3243"
     },
+    "cc657": {
+      "baseline": false,
+      "board": "Planning Board",
+      "file_id": 3263,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3263,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc657",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "22-DP-12-A01",
+          "context": "22-DP-12-A01 Carolina Springs Town Center Major Amendment UDO Text Amendments Other Business",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-27",
+      "title": "October 27, 2026 Planning Board Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/657/files/agenda/3263"
+    },
+    "cc658": {
+      "baseline": false,
+      "board": "Planning Board",
+      "file_id": 3274,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3274,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc658",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "25-REZ-12",
+          "context": "25-REZ-12 4917 Friendship Rezoning and Development Plan Other Business",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-18",
+      "title": "November 18, 2026 Planning Board Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/658/files/agenda/3274"
+    },
     "cc671": {
       "baseline": true,
       "board": "Development Review Committee",
@@ -108,6 +202,45 @@
       "title": "October 6, 2026 Land Use Advisory Committee",
       "url": "https://hollyspringsnc.portal.civicclerk.com/event/745/files/agenda/3247"
     },
+    "cc746": {
+      "baseline": false,
+      "board": "Development Review Committee",
+      "file_id": 3266,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3266,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc746",
+      "items": [],
+      "meeting_date": "2026-11-03",
+      "title": "November 3, 2026 Land Use Advisory Committee",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/746/files/agenda/3266"
+    },
+    "cc747": {
+      "baseline": false,
+      "board": "Development Review Committee",
+      "file_id": 3285,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3285,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc747",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "26-UDO-02",
+          "context": "Unified Development Ordinance Amendments 26-UDO-02 Semi-annual Amendments Unified Development Ordinance Text Amendments",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "26-UDO-03",
+          "context": "Semi-annual Amendments Unified Development Ordinance Text Amendments 26-UDO-03 Quasi-Judicial and Administrative",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-01",
+      "title": "December 1, 2026 Land Use Advisory Committee",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/747/files/agenda/3285"
+    },
     "cc777": {
       "baseline": true,
       "board": "Town Council",
@@ -120,6 +253,50 @@
       "title": "September 8, 2026 Town Council Workshop",
       "url": "https://hollyspringsnc.portal.civicclerk.com/event/777/files/agenda/3239"
     },
+    "cc778": {
+      "baseline": false,
+      "board": "Town Council",
+      "file_id": 3254,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3254,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc778",
+      "items": [],
+      "meeting_date": "2026-10-13",
+      "title": "October 13, 2026 Town Council Workshop Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/778/files/agenda/3254"
+    },
+    "cc779": {
+      "baseline": false,
+      "board": "Town Council",
+      "file_id": 3270,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3270,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc779",
+      "items": [],
+      "meeting_date": "2026-11-10",
+      "title": "November 10, 2026 Town Council Workshop Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/779/files/agenda/3270"
+    },
+    "cc799": {
+      "baseline": false,
+      "board": "Board of Adjustment",
+      "file_id": 3264,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3264,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc799",
+      "items": [
+        {
+          "acres": null,
+          "address": "255 Norwalk Drive",
+          "case": "26-VAR-02",
+          "context": "Variance 26-VAR-02 255 Norwalk Drive Adjournment In accordance with ADA regulations please contact the Town Clerk\u2019s office at least 48 hours before the meeting to request an auxiliary aid",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-02",
+      "title": "November 2, 2026 Board of Adjustment Meeting ",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/799/files/agenda/3264"
+    },
     "cc811": {
       "baseline": true,
       "board": "Town Council",
@@ -131,6 +308,18 @@
       "meeting_date": "2026-09-01",
       "title": "September 1, 2026 Town Council Quarterly Meeting",
       "url": "https://hollyspringsnc.portal.civicclerk.com/event/811/files/agenda/3231"
+    },
+    "cc814": {
+      "baseline": false,
+      "board": "Town Council",
+      "file_id": 3288,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3288,plainText=false)",
+      "first_seen": "2026-12-02",
+      "id": "cc814",
+      "items": [],
+      "meeting_date": "2026-12-01",
+      "title": "December 1, 2026 Town Council Quarterly Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/814/files/agenda/3288"
     },
     "cc827": {
       "baseline": true,
@@ -146,5 +335,86 @@
     }
   },
   "baseline": false,
-  "meetings": []
+  "meetings": [
+    {
+      "board": "Board of Adjustment",
+      "canceled": true,
+      "date": "2026-12-07",
+      "time": "18:30",
+      "title": "Board of Adjustment",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/800/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2026-12-08",
+      "time": "18:00",
+      "title": "Town Council Workshop Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/780/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2026-12-15",
+      "time": "19:00",
+      "title": "Town Council Business Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/649/files"
+    },
+    {
+      "board": "Planning Board",
+      "canceled": false,
+      "date": "2026-12-16",
+      "time": "19:00",
+      "title": "Planning Board",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/659/files"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2027-01-04",
+      "time": "18:30",
+      "title": "Board of Adjustment",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/801/files"
+    },
+    {
+      "board": "Planning Board",
+      "canceled": false,
+      "date": "2027-01-26",
+      "time": "19:00",
+      "title": "Planning Board",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/660/files"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2027-02-01",
+      "time": "18:30",
+      "title": "Board of Adjustment",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/802/files"
+    },
+    {
+      "board": "Planning Board",
+      "canceled": false,
+      "date": "2027-02-23",
+      "time": "19:00",
+      "title": "Planning Board",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/661/files"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2027-03-01",
+      "time": "18:30",
+      "title": "Board of Adjustment",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/803/files"
+    },
+    {
+      "board": "Planning Board",
+      "canceled": false,
+      "date": "2027-03-23",
+      "time": "19:00",
+      "title": "Planning Board",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/662/files"
+    }
+  ]
 }
