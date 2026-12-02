@@ -63,23 +63,40 @@ def probe(url):
     if "/idm" in url or os.environ.get("DEEP"):
         from urllib.parse import urljoin
         endpoints = {}
-        js_key = re.compile(r"arcgis|featureserver|mapserver|rest/services|/api/|geojson|\.json|query\?|wfs|odata|graphql|sheets|airtable|supabase", re.I)
-        for s in scripts[:10]:
+        js_urls = list(scripts)
+        js_urls += re.findall(r"(?:href|src)=[\"']([^\"']+\.js)[\"']", text, re.I)
+        js_urls += re.findall(r"import\([\"']([^\"']+\.js)[\"']\)", text)
+        seen_js = []
+        for s in js_urls:
             su = urljoin(final, s)
+            if su not in seen_js:
+                seen_js.append(su)
+        skip = re.compile(r"w3\.org|github\.com|reactjs|svelte\.dev|mozilla|google\.com/|schema\.org|apache\.org|npmjs|json-schema", re.I)
+        for su in seen_js[:14]:
             st, _, _, js = get(su)
             if st != 200:
                 continue
             jt = js.decode("utf-8", "replace")
-            hits = {u for u in URL_IN_TEXT.findall(jt) if js_key.search(u)}
-            hits |= {u for u in re.findall(r"[\"'](/[A-Za-z0-9_\-/.]*(?:api|rest|query|geojson|json)[A-Za-z0-9_\-/.?=&%]*)[\"']", jt)}
-            if hits:
-                endpoints[su] = sorted(hits)[:40]
+            hits = {u for u in URL_IN_TEXT.findall(jt) if not skip.search(u)}
+            hits |= {u for u in re.findall(r"[\"'](/[A-Za-z0-9_\-/.]*(?:api|rest|query|geojson|json|data)[A-Za-z0-9_\-/.?=&%]*)[\"']", jt)}
+            fetches = [" ".join(jt[max(0, m.start() - 80): m.end() + 220].split()) for m in list(re.finditer(r"fetch\(", jt))[:6]]
+            if hits or fetches:
+                endpoints[su] = {"urls": sorted(hits)[:60], "fetch": fetches}
         rec["js_endpoints"] = endpoints
     if len(body) < 8000 and "html" in ctype:
         rec["raw"] = text
     rec["iframes"] = re.findall(r"<iframe[^>]+src=[\"']([^\"']+)", text, re.I)[:10]
+    if "civicclerk" in url and text.lstrip().startswith("{"):
+        try:
+            evs = json.loads(text).get("value", [])
+            rec["events_summary"] = [
+                {k: e.get(k) for k in ("id", "eventName", "categoryName", "startDateTime", "agendaId",
+                                        "agendaName", "hasAgenda", "isPublished", "publishedFiles", "eventLocation")}
+                for e in evs]
+        except Exception as ex:
+            rec["events_summary_error"] = str(ex)
     if "json" in ctype or text.lstrip().startswith(("{", "[")):
-        rec["json_head"] = text[:16000 if "civicclerk" in url else 3000]
+        rec["json_head"] = text[:3000]
     elif "calendar" in ctype or text.startswith("BEGIN:VCALENDAR"):
         rec["ics_head"] = text[:1500]
     else:
