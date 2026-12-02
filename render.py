@@ -179,11 +179,13 @@ def upcoming_html(state, today):
             it = items.setdefault((a["meeting_date"], board), {
                 "date": a["meeting_date"], "board": board, "time": None, "url": None, "agenda": None})
             it["agenda"] = a
+    horizon = (today + timedelta(days=45)).isoformat()
+    items = {k: v for k, v in items.items() if v["date"] <= horizon or v["agenda"]}
     if not items:
         return ('<p class="empty">No upcoming meetings found right now. This page checks the town '
                 'calendar every morning.</p>')
     cards = []
-    for it in sorted(items.values(), key=lambda i: (i["date"], i["board"])):
+    for it in sorted(items.values(), key=lambda i: (i["date"], i["board"]))[:8]:
         d = date.fromisoformat(it["date"])
         a = it["agenda"]
         if a:

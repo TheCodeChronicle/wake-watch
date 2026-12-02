@@ -54,16 +54,25 @@ def walk(obj, ids, urls, key=""):
 
 
 def probe_layer(url):
+    try:
+        return _probe_layer(url)
+    except Exception as e:
+        return {"url": url, "probe_error": f"{type(e).__name__}: {e}"[:300]}
+
+
+def _probe_layer(url):
     info = {"url": url}
     meta = safe(get_json, url + "?f=json")
+    if not isinstance(meta, dict):
+        return {"url": url, "meta_error": str(meta)[:200]}
     if "error" in meta and isinstance(meta["error"], str):
         info["meta_error"] = meta["error"]
         return info
     info["name"] = meta.get("name")
     info["geometryType"] = meta.get("geometryType")
-    info["fields"] = [f.get("name") for f in meta.get("fields", [])]
-    info["layers"] = [(l.get("id"), l.get("name")) for l in meta.get("layers", [])]
-    if meta.get("fields"):
+    info["fields"] = [f.get("name") for f in (meta.get("fields") or [])]
+    info["layers"] = [(l.get("id"), l.get("name")) for l in (meta.get("layers") or [])]
+    if meta.get("fields") or meta.get("type") == "Feature Layer":
         q = urllib.parse.urlencode({"where": "1=1", "returnCountOnly": "true", "f": "json"})
         info["count"] = safe(get_json, f"{url}/query?{q}")
         q = urllib.parse.urlencode({"where": "1=1", "outFields": "*", "returnGeometry": "false",
