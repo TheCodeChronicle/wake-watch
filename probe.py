@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""One-off discovery: fetch a town's key pages and record where its agendas,
+calendar and development map really live (links, iframes, ArcGIS service URLs).
+
+    python3 probe.py <slug> <url> [<url> ...]   ->  data/probe/<slug>.json
+"""
+import json
+import re
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+UA = "Mozilla/5.0 (compatible; wake-watch-probe/0.1)"
+KEYWORDS = re.compile(
+    r"agenda|minutes|packet|meeting|calendar|ical|rss|arcgis|featureserver|mapserver|portal|/idm|"
+    r"civicclerk|legistar|granicus|municode|destiny|iqm2|novus|boarddocs|swagit|cityview|permit|"
+    r"webmap|experience|webappviewer|govqa|opengov|laserfiche|onbase|hosted|sharepoint|\.json|\.csv|\.xlsx",
+    re.I)
+URL_IN_TEXT = re.compile(r"https?://[^\s\"'<>\\)]+")
+ATTR = re.compile(r"""(?:href|src|data-src|action|data-url)\s*=\s*["']([^"']+)["']""", re.I)
+HEX32 = re.compile(r"\b[0-9a-f]{32}\b")
+
+
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    try:
+        with urllib.request.urlopen(req, timeout=45) as r:
+            return r.status, r.geturl(), r.headers.get("Content-Type", ""), r.read(2_000_000)
+    except urllib.error.HTTPError as e:
+        return e.code, url, e.headers.get("Content-Type", "") if e.headers else "", (e.read() or b"")[:50000]
+    except Exception as e:
+        return None, url, "", f"{type(e).__name__}: {e}".encode()
+
+
+def probe(url):
+    status, final, ctype, body = get(url)
+    text = body.decode("utf-8", "replace")
+    rec = {"url": url, "status": status, "final_url": final, "content_type": ctype, "bytes": len(body)}
+    if status is None:
+        rec["error"] = text[:300]
+        return rec
+    m = re.search(r"<title[^>]*>(.*?)</title>", text, re.S | re.I)
+    rec["title"] = " ".join(m.group(1).split())[:120] if m else None
+    found, seen = [], set()
+    for u in ATTR.findall(text) + URL_IN_TEXT.findall(text):
+        u = u.replace("&amp;", "&")
+        if KEYWORDS.search(u) and u not in seen:
+            seen.add(u)
+            found.append(u)
+    rec["links"] = found[:120]
+    rec["agenda_file_links"] = len(re.findall(r"ViewFile/Agenda", text))
+    rec["item_ids"] = sorted(set(HEX32.findall(text)))[:20]
+    rec["iframes"] = re.findall(r"<iframe[^>]+src=[\"']([^\"']+)", text, re.I)[:10]
+    if "json" in ctype or text.lstrip().startswith(("{", "[")):
+        rec["json_head"] = text[:3000]
+    elif "calendar" in ctype or text.startswith("BEGIN:VCALENDAR"):
+        rec["ics_head"] = text[:1500]
+    else:
+        rec["text_head"] = " ".join(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", text)).split())[:800]
+    return rec
+
+
+def main():
+    slug, urls = sys.argv[1], sys.argv[2:]
+    out = [probe(u) for u in urls]
+    p = Path(__file__).parent / "data" / "probe"
+    p.mkdir(parents=True, exist_ok=True)
+    (p / f"{slug}.json").write_text(json.dumps(out, indent=2)[:600000])
+    for r in out:
+        print(r["status"], r["url"], "->", r.get("final_url") if r.get("final_url") != r["url"] else "", f"links={len(r.get('links', []))}")
+
+
+if __name__ == "__main__":
+    main()
