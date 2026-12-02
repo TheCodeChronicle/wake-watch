@@ -3,6 +3,8 @@ from datetime import date
 
 import apexmap
 import civicclerk
+import escribe
+import garnermap
 import devmap
 import hollymap
 import render
@@ -462,6 +464,62 @@ class ApexMap(unittest.TestCase):
         self.assertIn("Agenda on the town", page)
         self.assertIn("meetings.municode.com", page)
         self.assertNotIn("Fuquay", page)
+
+ES = [
+    {"ID": "a1", "MeetingType": "Planning Commission", "MeetingName": "Planning Commission", "StartDate": "2026/12/14 19:00:19",
+     "HasAgenda": True, "MeetingDocumentLink": [
+         {"Type": "AgendaCover", "Title": "Agenda (PDF)", "Url": "/FileStream.ashx?DocumentId=5206"},
+         {"Type": "Minutes", "Title": "Minutes", "Url": "/FileStream.ashx?DocumentId=9"}]},
+    {"ID": "a2", "MeetingType": "Board of Adjustment - CANCELED", "MeetingName": "Board of Adjustment", "StartDate": "2026/12/17 19:00:00",
+     "MeetingDocumentLink": []},
+    {"ID": "a3", "MeetingType": "Town Council Regular Meeting", "MeetingName": "Town Council Regular Meeting",
+     "StartDate": "2026/11/03 18:00:56", "MeetingDocumentLink": [{"Type": "AgendaCover", "Title": "Agenda (PDF)", "Url": "/FileStream.ashx?DocumentId=4682"}]},
+    {"ID": "a4", "MeetingType": "Parks, Recreation &amp; Cultural Resources Advisory Committee", "StartDate": "2026/12/20 18:00:00",
+     "MeetingDocumentLink": []},
+]
+GARNER = ["Town Council", "Planning Commission", "Board of Adjustment"]
+B = "https://p.example.com"
+
+
+class Escribe(unittest.TestCase):
+    def test_listings_and_upcoming(self):
+        ls = escribe.listings(ES, B, GARNER)
+        self.assertEqual([(a["id"], a["board"], a["meeting_date"], a["url"]) for a in ls],
+                         [("esa1", "Planning Commission", "2026-12-14", B + "/FileStream.ashx?DocumentId=5206"),
+                          ("esa3", "Town Council Regular Meeting", "2026-11-03", B + "/FileStream.ashx?DocumentId=4682")])
+        up = escribe.upcoming(ES, B, GARNER, date(2026, 12, 1))
+        self.assertEqual([(m["date"], m["time"], m["board"] if "board" in m else m["title"], m["canceled"]) for m in up],
+                         [("2026-12-14", "19:00", "Planning Commission", False),
+                          ("2026-12-17", "19:00", "Board of Adjustment", True)])
+
+    def test_fetch_meetings_rejects_bad_response(self):
+        self.assertEqual(escribe.fetch_meetings(B, date(2026, 1, 1), date(2026, 2, 1), lambda u, b: {"d": [1]}), [1])
+        with self.assertRaises(RuntimeError):
+            escribe.fetch_meetings(B, date(2026, 1, 1), date(2026, 2, 1), lambda u, b: {"x": 1})
+
+
+class GarnerMap(unittest.TestCase):
+    def test_records(self):
+        feats = [
+            {"attributes": {"OBJECTID": 9, "Proj_Name": "Georgia's Landing", "Phase": "Under Construction", "Type": "Residential",
+                            "Use_": "Single-family subdivision", "TotalUnits": 120, "COs": 30, "CaseNumber": "SD-22-05",
+                            "FirstAdded": 1600000000000, "LastUpdated": "2026-10-02"},
+             "geometry": {"rings": [[[-78.6, 35.7], [-78.5, 35.7], [-78.5, 35.8]]]}},
+            {"attributes": {"OBJECTID": 10, "Proj_Name": "Shops", "Phase": "Application in Progress", "Type": "Commercial"}},
+            {"attributes": {"OBJECTID": 11, "Proj_Name": "Church", "Phase": "Recently Approved", "Type": "Institutional",
+                            "LastUpdated": "2026-11-15"}},
+        ]
+        ps = {p["name"]: p for p in garnermap.fetch_projects(lambda u: {"features": feats})}
+        g = ps["Georgia's Landing"]
+        self.assertEqual((g["group"], g["status"], g["number"], g["lots"]), ("homes", "Under Construction", "SD-22-05", 120))
+        self.assertEqual(g["dates"]["construction_start"], "2026-10-02")
+        self.assertIn("30 of 120 homes finished", g["description"])
+        self.assertEqual((ps["Shops"]["group"], ps["Shops"]["status"]), ("business", "Proposed"))
+        self.assertEqual((ps["Church"]["status"], ps["Church"]["dates"]["approved"]), ("Approved", "2026-11-15"))
+
+    def test_garner_case_numbers_in_agenda_text(self):
+        text = "5. Public Hearings\n  a. CZ-MP-25-03 Rezoning of 12.4 acres at 1200 Vandora Springs Road\n  b. SUP-26-01 Cell tower\n"
+        self.assertEqual(sorted(i["case"] for i in scrape.extract_items(text)), ["CZ-MP-25-03", "SUP-26-01"])
 
 if __name__ == "__main__":
     unittest.main()

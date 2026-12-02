@@ -26,6 +26,8 @@ from zoneinfo import ZoneInfo
 
 import apexmap
 import civicclerk
+import escribe
+import garnermap
 import devmap
 import hollymap
 import render
@@ -51,6 +53,8 @@ CASE_RE = re.compile(
 HS_CASE_RE = re.compile(
     r"\b\d{2}-(?:REZ|SUP|DP|DO|MAS|SP|SD|VAR|CZ|MPA|UDO|DEV|CU|TC)-\d{2,3}(?:-A\d{1,2})?\b", re.I)
 HS_ANNEX_RE = re.compile(r"\bA\d{2}-\d{2}\b")
+# Garner: CZ-25-03, CZ-MP-25-01, SUP-25-02, SP-25-12 ...
+GARNER_CASE_RE = re.compile(r"\b(?:CZ(?:-MP)?|SUP|REZ|SD|SP|VAR|ANX|TA|MP)-\d{2}-\d{2,3}\b", re.I)
 PIN_RE = re.compile(r"\b\d{10}\b")
 # Agenda item markers at line start: "4.A:", "a.", "7."
 ITEM_RE = re.compile(r"(?m)^\s*(?:\d{1,2}\.[A-Za-z]?|[A-Za-z]\.)[.:]?\s")
@@ -148,7 +152,7 @@ def extract_items(text):
     found = []
     for m in CASE_RE.finditer(text):
         found.append((m, f"{m.group(1).upper()} {m.group(2)}-{int(m.group(3)):02d}"))
-    for rx in (HS_CASE_RE, HS_ANNEX_RE):
+    for rx in (HS_CASE_RE, HS_ANNEX_RE, GARNER_CASE_RE):
         found += [(m, m.group(0).upper()) for m in rx.finditer(text)]
     found.sort(key=lambda mc: mc[0].start())
     matches = [m for m, _ in found]
@@ -381,6 +385,17 @@ def run_town(slug, today):
             print(f"  {len(listings)} posted agendas")
         except Exception as e:
             print(f"! civicclerk failed: {e}", file=sys.stderr)
+    elif ag["type"] == "escribe":
+        try:
+            events = escribe.fetch_meetings(
+                ag["portal"], today - timedelta(days=ag.get("lookback_days", 120)),
+                today + timedelta(days=ag.get("lookahead_days", 120)))
+            from collections import Counter
+            print(f"escribe: {len(events)} meetings; types: {dict(Counter(escribe.board(e) for e in events))}")
+            listings = escribe.listings(events, ag["portal"], ag["categories"])
+            print(f"  {len(listings)} posted agendas")
+        except Exception as e:
+            print(f"! escribe failed: {e}", file=sys.stderr)
     new = update(state, listings, today)
     state["baseline"] = False
 
@@ -394,6 +409,10 @@ def run_town(slug, today):
             meetings.append({"date": m["date"], "time": m["time"], "title": m["title"], "board": board,
                              "url": m["url"], "canceled": m["canceled"]})
         meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
+    elif mt["type"] == "escribe" and events is not None:
+        for m in escribe.upcoming(events, ag["portal"], ag["categories"], today):
+            board = canon_board(m["title"]) or m["title"]
+            meetings.append({**m, "board": board})
     if meetings:
         state["meetings"] = meetings
     else:  # source unreachable: keep what we had, minus meetings now in the past
@@ -406,7 +425,8 @@ def run_town(slug, today):
     try:
         pj = town["projects"]["type"]
         current = {"fuquay_arcgis": lambda: devmap.fetch_projects(),
-                   "apex_arcgis": lambda: apexmap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
+                   "apex_arcgis": lambda: apexmap.fetch_projects(),
+                   "garner_arcgis": lambda: garnermap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
         merged, changes = devmap.merge(prev, current, today)
         from collections import Counter
         print(f"development map: {len(current)} projects; groups={dict(Counter(p.get('group') for p in current))}; "
