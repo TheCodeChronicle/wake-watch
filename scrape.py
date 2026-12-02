@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Watch a CivicPlus Agenda Center for new agendas, pull development cases
-(rezonings, site plans, special use permits) out of the PDFs, and build a
-static "what's coming" page.
+"""Watch a town's agendas, meeting calendar and development map; pull development
+cases (rezonings, site plans, special use permits) out of agenda PDFs; build a
+static "what's coming" page per town plus a landing page.
 
 Standard library only; PDF text comes from the `pdftotext` command (poppler).
+Each town is a JSON file in towns/ choosing its adapters (CivicPlus Agenda Center
+or CivicClerk for agendas, iCalendar or CivicClerk for meetings, an ArcGIS map).
 
 Usage:
-    python3 scrape.py            # fetch, diff, write data/ and docs/
+    python3 scrape.py                  # every town in towns/
+    python3 scrape.py holly-springs    # one town
 """
 import html
 import json
@@ -21,14 +24,14 @@ from pathlib import Path
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
+import civicclerk
 import devmap
-from render import canon_board, render_page
+import hollymap
+import render
+from render import canon_board, render_index, render_page
 
 HERE = Path(__file__).parent
-CONFIG = HERE / "config.json"
-STATE = HERE / "data" / "state.json"
-PROJECTS = HERE / "data" / "projects.json"
-PAGE = HERE / "docs" / "index.html"
+TOWNS = HERE / "towns"
 
 UA = "wake-watch/0.1 (resident tool; contact: see repo)"
 MAX_PDFS_PER_RUN = 80
@@ -43,6 +46,10 @@ CASE_RE = re.compile(
     r"\b(REZ|SUP|SD|SP|SUB|PUD|CUP|VAR|ANX|TCA|MSP)[\s-]?(\d{4})\s?-\s?(\d{1,3})\b",
     re.I,
 )
+# Holly Springs: project numbers like 25-REZ-08, 05-DP-05-A07; annexations like A25-06
+HS_CASE_RE = re.compile(
+    r"\b\d{2}-(?:REZ|SUP|DP|DO|MAS|SP|SD|VAR|CZ|MPA|UDO|DEV|CU|TC)-\d{2,3}(?:-A\d{1,2})?\b", re.I)
+HS_ANNEX_RE = re.compile(r"\bA\d{2}-\d{2}\b")
 PIN_RE = re.compile(r"\b\d{10}\b")
 # Agenda item markers at line start: "4.A:", "a.", "7."
 ITEM_RE = re.compile(r"(?m)^\s*(?:\d{1,2}\.[A-Za-z]?|[A-Za-z]\.)[.:]?\s")
@@ -137,11 +144,16 @@ def extract_items(text):
     """Find case numbers in agenda text, with address/acreage when nearby."""
     text = norm(text)
     items = {}
-    matches = list(CASE_RE.finditer(text))
+    found = []
+    for m in CASE_RE.finditer(text):
+        found.append((m, f"{m.group(1).upper()} {m.group(2)}-{int(m.group(3)):02d}"))
+    for rx in (HS_CASE_RE, HS_ANNEX_RE):
+        found += [(m, m.group(0).upper()) for m in rx.finditer(text)]
+    found.sort(key=lambda mc: mc[0].start())
+    matches = [m for m, _ in found]
     starts = [m.end() for m in ITEM_RE.finditer(text)]  # where agenda items begin
     prev_end = 0
-    for n, m in enumerate(matches):
-        case = f"{m.group(1).upper()} {m.group(2)}-{int(m.group(3)):02d}"
+    for n, (m, case) in enumerate(found):
         # Fuquay-Varina writes "<type> - <applicant> - <address> - <PINs> - REZ-2026-10",
         # so the details sit BEFORE the case number. Older formats put them after.
         # Bound both sides by the item markers and neighbouring case numbers so a
@@ -269,6 +281,8 @@ def fetch(url):
 
 
 def pdf_text(pdf_bytes):
+    if not pdf_bytes.lstrip()[:5] == b"%PDF-":  # some feeds hand back plain text
+        return pdf_bytes.decode("utf-8", "replace")
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / "a.pdf"
         f.write_bytes(pdf_bytes)
@@ -284,9 +298,9 @@ def pdf_text(pdf_bytes):
 # ---------------------------------------------------------------- state
 
 
-def load_state():
-    if STATE.exists():
-        return json.loads(STATE.read_text())
+def load_state(path):
+    if path.exists():
+        return json.loads(path.read_text())
     return {"baseline": True, "agendas": {}}
 
 
@@ -306,9 +320,9 @@ def update(state, listings, today, fetch_fn=fetch, text_fn=pdf_text):
         if len(new) >= MAX_PDFS_PER_RUN:
             break
         try:
-            text = text_fn(fetch_fn(a["url"]))
+            text = text_fn(fetch_fn(a.get("file_url") or a["url"]))
         except Exception as e:  # keep going; retry next run
-            print(f"  ! could not read {a['url']}: {e}", file=sys.stderr)
+            print(f"  ! could not read {a.get('file_url') or a['url']}: {e}", file=sys.stderr)
             continue
         a = dict(a)
         a["items"] = extract_items(text)
@@ -322,63 +336,125 @@ def update(state, listings, today, fetch_fn=fetch, text_fn=pdf_text):
 # ---------------------------------------------------------------- output
 
 
-def main():
-    cfg = json.loads(CONFIG.read_text())
-    today = date.today()
-    state = load_state()
+def load_town(slug):
+    return json.loads((TOWNS / f"{slug}.json").read_text())
 
-    listings = []
-    for path in cfg["listing_urls"]:
-        url = urljoin(cfg["base"], path)
+
+def civicplus_listings(town, fetch_fn=fetch):
+    from collections import Counter
+    ag, out = town["agendas"], []
+    for path in ag["listing_urls"]:
+        url = urljoin(town["base"], path)
         try:
-            found = parse_listing(fetch(url).decode("utf-8", "replace"), url)
+            found = parse_listing(fetch_fn(url).decode("utf-8", "replace"), url)
         except Exception as e:
             print(f"! listing failed {url}: {e}", file=sys.stderr)
             continue
-        print(f"{url}: {len(found)} agendas")
-        from collections import Counter
-        print("  boards seen:", dict(Counter(a["board"] for a in found)))
-        print("  sample titles:", [a["title"][:60] for a in found[:3]])
-        listings += [a for a in found if board_wanted(a["board"] or a["title"], cfg.get("boards"))]
+        print(f"{url}: {len(found)} agendas; boards: {dict(Counter(a['board'] for a in found))}")
+        out += [a for a in found if board_wanted(a["board"] or a["title"], ag.get("boards"))]
+    return out
 
+
+def run_town(slug, today):
+    town = load_town(slug)
+    render.set_town(town["name"], town.get("display"))
+    data_dir = HERE / "data" / slug
+    state_path, proj_path = data_dir / "state.json", data_dir / "projects.json"
+    page_path = HERE / "docs" / slug / "index.html"
+    state = load_state(state_path)
+    print(f"=== {town['name']} ===")
+
+    # --- agendas (and, for CivicClerk, the meeting list too: one API call serves both)
+    ag, events, listings = town["agendas"], None, []
+    if ag["type"] == "civicplus":
+        listings = civicplus_listings(town)
+    elif ag["type"] == "civicclerk":
+        try:
+            events = civicclerk.fetch_events(
+                ag["tenant"], today - timedelta(days=ag.get("lookback_days", 120)),
+                today + timedelta(days=ag.get("lookahead_days", 120)))
+            from collections import Counter
+            print(f"civicclerk: {len(events)} events; categories: {dict(Counter(civicclerk.category(e) for e in events))}")
+            listings = civicclerk.listings(events, ag["tenant"], ag["categories"])
+            print(f"  {len(listings)} posted agendas")
+        except Exception as e:
+            print(f"! civicclerk failed: {e}", file=sys.stderr)
     new = update(state, listings, today)
     state["baseline"] = False
 
-    meetings = collect_meetings(cfg, today)
+    # --- upcoming meetings
+    mt, meetings = town["meetings"], []
+    if mt["type"] == "ics":
+        meetings = collect_meetings({"base": town["base"], "calendar_urls": mt["calendar_urls"]}, today)
+    elif mt["type"] == "civicclerk" and events is not None:
+        for m in civicclerk.meetings(events, ag["tenant"], ag["categories"], today):
+            board = canon_board(m["title"]) or canon_board(m["category"]) or m["category"]
+            meetings.append({"date": m["date"], "time": m["time"], "title": m["title"], "board": board,
+                             "url": m["url"], "canceled": m["canceled"]})
+        meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
     if meetings:
         state["meetings"] = meetings
-    else:  # calendar unreachable: keep what we had, minus meetings now in the past
+    else:  # source unreachable: keep what we had, minus meetings now in the past
         state["meetings"] = [m for m in state.get("meetings", []) if m["date"] >= today.isoformat()]
     for m in state["meetings"]:
-        print(f"  upcoming: {m['date']} {m['time'] or ''} {m['board']}")
+        print(f"  upcoming: {m['date']} {m['time'] or ''} {m['board']}{' (canceled)' if m.get('canceled') else ''}")
 
-    # The town's own development map: businesses and projects with their status.
-    prev = json.loads(PROJECTS.read_text()) if PROJECTS.exists() else {}
+    # --- the town's development map: projects with their status
+    prev = json.loads(proj_path.read_text()) if proj_path.exists() else {}
     try:
-        current = devmap.fetch_projects()
-        merged, events = devmap.merge(prev, current, today)
-        types, statuses = devmap.summarize(current)
-        print(f"development map: {len(current)} projects; types={dict(types)}; statuses={dict(statuses)}")
-        for e in events:
+        pj = town["projects"]["type"]
+        current = devmap.fetch_projects() if pj == "fuquay_arcgis" else hollymap.fetch_projects(today)
+        merged, changes = devmap.merge(prev, current, today)
+        from collections import Counter
+        print(f"development map: {len(current)} projects; groups={dict(Counter(p.get('group') for p in current))}; "
+              f"statuses={dict(Counter(p['status'] for p in current))}")
+        for e in changes:
             print(f"  change: {e}")
     except Exception as e:
         print(f"! development map failed: {e}", file=sys.stderr)
         merged = prev
     state["projects"] = merged
-    PROJECTS.parent.mkdir(exist_ok=True)
-    PROJECTS.write_text(json.dumps(merged, indent=2, sort_keys=True))
 
-    STATE.parent.mkdir(exist_ok=True)
-    PAGE.parent.mkdir(exist_ok=True)
-    STATE.write_text(json.dumps({k: v for k, v in state.items() if k != "projects"}, indent=2, sort_keys=True))
-    PAGE.write_text(render_page(state, today))
+    data_dir.mkdir(parents=True, exist_ok=True)
+    page_path.parent.mkdir(parents=True, exist_ok=True)
+    proj_path.write_text(json.dumps(merged, indent=2, sort_keys=True))
+    state_path.write_text(json.dumps({k: v for k, v in state.items() if k != "projects"}, indent=2, sort_keys=True))
+    page_path.write_text(render_page(state, today))
 
     print(f"{len(new)} new agenda(s)")
     for a in new:
         print(f"  {a['meeting_date']} {a['board']}: {len(a['items'])} case(s)")
         for i in a["items"]:
             print(f"    {i['case']} {i['address'] or ''} {i['acres'] or ''}")
-    return 0
+
+    biz = [p for p in merged.values() if render.project_group(p) == "business"]
+    summary = {"slug": slug, "name": town["name"], "business": len(biz),
+               "building": sum(1 for p in biz if render.effective_status(p) == "under construction"),
+               "meetings": render.upcoming_html(state, today).count('class="meeting"'),
+               "agenda_items": len(render.build_projects(state, today))}
+    (data_dir / "summary.json").write_text(json.dumps(summary, indent=2))
+    return summary
+
+
+def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    slugs = argv or sorted(p.stem for p in TOWNS.glob("*.json"))
+    today = date.today()
+    summaries = []
+    for slug in slugs:
+        try:
+            summaries.append(run_town(slug, today))
+        except Exception as e:  # one town failing must not block the others
+            print(f"!! {slug} failed: {type(e).__name__}: {e}", file=sys.stderr)
+    # the landing page lists every town that has been built (this run or an earlier one)
+    built = []
+    for p in sorted(TOWNS.glob("*.json")):
+        f = HERE / "data" / p.stem / "summary.json"
+        if f.exists():
+            built.append(json.loads(f.read_text()))
+    (HERE / "docs").mkdir(exist_ok=True)
+    (HERE / "docs" / "index.html").write_text(render_index(built, today))
+    return 0 if len(summaries) == len(slugs) else 1
 
 
 if __name__ == "__main__":

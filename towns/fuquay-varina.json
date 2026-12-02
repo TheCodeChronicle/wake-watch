@@ -1,0 +1,34 @@
+{
+  "slug": "fuquay-varina",
+  "name": "Fuquay-Varina",
+  "base": "https://www.fuquay-varina.org",
+  "agendas": {
+    "type": "civicplus",
+    "listing_urls": [
+      "/AgendaCenter",
+      "/AgendaCenter/Planning-Board-3",
+      "/AgendaCenter/Board-of-Commissioners-2",
+      "/AgendaCenter/Board-of-Adjustment-4"
+    ],
+    "boards": ["Planning Board", "Board of Commissioners", "Board of Adjustment"]
+  },
+  "meetings": {
+    "type": "ics",
+    "calendar_urls": [
+      "/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+      "/calendar.aspx?CID=14"
+    ]
+  },
+  "projects": { "type": "fuquay_arcgis" },
+  "display": {
+    "agenda_center": "https://www.fuquay-varina.org/AgendaCenter",
+    "map_page": "https://www.fuquay-varina.org/304/Whats-Coming-to-Fuquay-Varina",
+    "map_label": "What's Coming map",
+    "contact": "the town Planning Department (919-552-1429)",
+    "meeting_place": "John W. Byrne Municipal Building, 134 N. Main Street",
+    "governing": "Town Board",
+    "agenda_due": "friday_before",
+    "canon": [["town board", "Town Board"], ["commissioner", "Town Board"],
+              ["planning board", "Planning Board"], ["adjustment", "Board of Adjustment"]]
+  }
+}

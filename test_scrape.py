@@ -1,7 +1,10 @@
 import unittest
 from datetime import date
 
+import civicclerk
 import devmap
+import hollymap
+import render
 import scrape
 
 LISTING = """
@@ -281,6 +284,148 @@ class DevRender(unittest.TestCase):
         self.assertIn("All (2)", page)           # two business projects, homes excluded
         self.assertIn("In review (1)", page)
         self.assertIn("Building now (1)", page)
+
+
+# Shapes copied from Holly Springs' real CivicClerk and ArcGIS responses.
+CC_EVENTS = [
+    {"id": 1, "eventName": "Town Council Business Meeting", "categoryName": "Town Council", "isPublished": "Published",
+     "startDateTime": "2026-12-15T19:00:00Z", "agendaName": "December 15, 2026 Town Council Meeting", "publishedFiles": []},
+    {"id": 2, "eventName": "Planning Board", "categoryName": "Planning Board", "isPublished": "Published",
+     "startDateTime": "2026-11-18T19:00:00Z", "agendaName": "November 18, 2026 Planning Board Meeting",
+     "publishedFiles": [{"fileId": 3274, "type": "Agenda", "name": "Agenda"},
+                        {"fileId": 3275, "type": "Agenda Packet", "name": "Packet"}]},
+    {"id": 3, "eventName": "Board of Adjustment", "categoryName": "Board of Adjustment", "isPublished": "Published",
+     "startDateTime": "2026-12-07T18:30:00Z", "agendaName": "December 7, 2026 Board of Adjustment Meeting | Canceled",
+     "publishedFiles": []},
+    {"id": 4, "eventName": "One Time Event", "categoryName": "Tree Advisory Committee", "isPublished": "Published",
+     "startDateTime": "2026-12-20T18:00:00Z", "publishedFiles": [{"fileId": 9, "type": "Agenda"}]},
+]
+
+
+class CivicClerk(unittest.TestCase):
+    cats = ["Town Council", "Planning Board", "Board of Adjustment"]
+
+    def test_listings_only_posted_agendas_of_wanted_boards(self):
+        got = civicclerk.listings(CC_EVENTS, "hollyspringsnc", self.cats)
+        self.assertEqual([a["id"] for a in got], ["cc2"])
+        a = got[0]
+        self.assertEqual((a["board"], a["meeting_date"]), ("Planning Board", "2026-11-18"))
+        self.assertIn("fileId=3274", a["file_url"])        # the Agenda, not the packet
+        self.assertEqual(a["url"], "https://hollyspringsnc.portal.civicclerk.com/event/2/files/agenda/3274")
+
+    def test_meetings_keep_wall_clock_time_and_flag_canceled(self):
+        got = civicclerk.meetings(CC_EVENTS, "hollyspringsnc", self.cats, date(2026, 12, 1))
+        self.assertEqual([(m["date"], m["time"], m["canceled"]) for m in got],
+                         [("2026-12-07", "18:30", True), ("2026-12-15", "19:00", False)])
+
+    def test_fetch_events_pages_and_rejects_bad_response(self):
+        pages = [{"value": [{"id": i} for i in range(200)]}, {"value": [{"id": 999}]}]
+        urls = []
+        def fake(u):
+            urls.append(u)
+            return pages[len(urls) - 1]
+        self.assertEqual(len(civicclerk.fetch_events("t", date(2026, 1, 1), date(2026, 6, 1), fake)), 201)
+        self.assertIn("%24" not in urls[0] and "$filter=", urls[0])
+        with self.assertRaises(RuntimeError):
+            civicclerk.fetch_events("t", date(2026, 1, 1), date(2026, 6, 1), lambda u: {"error": 1})
+
+
+L0 = [
+    {"attributes": {"OBJECTID": 1, "Project_Number": "17-DO-01", "Name": "Bridgeberry III",
+                    "Description": "Development Options Subdivision for 158 lots.", "Status": "Under Construction",
+                    "Status_Date": 1493769600000, "Documentation": "https://x.gov/DocumentCenter/View/1"},
+     "geometry": {"rings": [[[-78.8, 35.6], [-78.7, 35.6], [-78.7, 35.7], [-78.8, 35.7]]]}},
+    {"attributes": {"OBJECTID": 7, "Project_Number": "15-MAS-04-A04", "Name": "Collins Park",
+                    "Description": "Commercial Subdivision.", "Status": "Under Construction", "Status_Date": None}},
+    {"attributes": {"OBJECTID": 9, "Project_Number": "25-DP-02", "Name": "Odd One", "Description": "Cell tower.",
+                    "Status": "On Hold"}},
+]
+L4 = [{"attributes": {"OBJECTID": 431, "Location": "Courtyards at Holly Grove", "Public_Hea": "Public Hearing Pending",
+                      "Status": "Proposed", "Annexation": "A25-06", "Acreage": "39.9"},
+       "geometry": {"x": -78.75, "y": 35.65}}]
+L5 = [{"attributes": {"Project_Number": "25-REZ-05", "Name": "Daventry", "Public_Hearing_Date": 1797465600000}},   # 2026-12-17
+      {"attributes": {"Project_Number": "17-DO-01", "Name": "Bridgeberry III", "Public_Hearing_Date": 1797465600000}},
+      {"attributes": {"Project_Number": "25-REZ-01", "Name": "Old Hearing", "Public_Hearing_Date": 1700000000000}}]  # 2023
+
+
+class HollyMap(unittest.TestCase):
+    def fetch(self, url):
+        layer = url.split("FeatureServer/")[1][0]
+        return {"features": {"0": L0, "4": L4, "5": L5}[layer]}
+
+    def test_classify_and_status(self):
+        self.assertEqual(hollymap.classify("Commercial Subdivision.")[0], "business")
+        self.assertEqual(hollymap.classify("Single Family subdivisions 221 lots.")[0], "homes")
+        self.assertEqual(hollymap.classify("Cell tower.")[0], "other")
+        self.assertEqual(hollymap.canon_status("under construction"), "Under Construction")
+        self.assertEqual(hollymap.canon_status("Under Review"), "Proposed")
+
+    def test_projects(self):
+        ps = {p["number"]: p for p in hollymap.fetch_projects(date(2026, 12, 1), self.fetch)}
+        b = ps["17-DO-01"]
+        self.assertEqual((b["group"], b["status"], b["hearing_date"]), ("homes", "Under Construction", "2026-12-17"))
+        self.assertEqual(b["dates"]["construction_start"], "2017-05-03")   # Status_Date lands on the matching stage
+        self.assertEqual((b["lat"], b["lon"]), (35.65, -78.75))            # bbox center of the polygon
+        self.assertEqual(ps["15-MAS-04-A04"]["group"], "business")
+        self.assertEqual(ps["25-DP-02"]["status"], "On Hold")              # unknown statuses pass through
+        # a hearing for a project not on layer 0 becomes its own card; stale hearings are dropped
+        self.assertEqual((ps["25-REZ-05"]["kind"], ps["25-REZ-05"]["hearing_date"]), ("Rezoning", "2026-12-17"))
+        self.assertNotIn("25-REZ-01", ps)
+        self.assertEqual(ps["A25-06"]["group"], "other")
+        self.assertIn("39.9 acres", ps["A25-06"]["description"])
+
+    def test_merge_keys_by_project_number(self):
+        a = hollymap.fetch_projects(date(2026, 12, 1), self.fetch)
+        merged, ev = devmap.merge({}, a, date(2026, 12, 1))
+        self.assertIn("pn:17-do-01", merged)
+        self.assertEqual(ev, [])
+
+
+class HollyAgendaText(unittest.TestCase):
+    def test_extract_holly_springs_case_numbers(self):
+        text = """
+4. Public Hearings
+   a. 25-REZ-08  2420 Avent Ferry Road - request to rezone 12.5 acres from R-10 to Commercial.
+   b. Annexation A25-06 Courtyards at Holly Grove, 39.9 acres at 5100 Piney Grove Wilbon Road.
+5. Adjourn
+"""
+        items = {i["case"]: i for i in scrape.extract_items(text)}
+        self.assertEqual(sorted(items), ["25-REZ-08", "A25-06"])
+        self.assertEqual(items["25-REZ-08"]["address"], "2420 Avent Ferry Road")
+        self.assertEqual(items["25-REZ-08"]["acres"], "12.5")
+        self.assertEqual(items["A25-06"]["address"], "5100 Piney Grove Wilbon Road")
+
+    def test_plain_text_files_are_not_sent_to_pdftotext(self):
+        self.assertEqual(scrape.pdf_text(b"25-REZ-08 hello"), "25-REZ-08 hello")
+
+
+class TwoTowns(unittest.TestCase):
+    def setUp(self):
+        self.t = scrape.load_town("holly-springs")
+        render.set_town(self.t["name"], self.t["display"])
+
+    def tearDown(self):
+        render.set_town("Fuquay-Varina", None)
+
+    def test_holly_page_uses_its_own_names_and_sections(self):
+        a = hollymap.fetch_projects(date(2026, 12, 1), HollyMap().fetch)
+        merged, _ = devmap.merge({}, a, date(2026, 12, 1))
+        meetings = [{"date": "2026-12-07", "time": "18:30", "board": "Board of Adjustment", "canceled": True, "url": "u"},
+                    {"date": "2026-12-15", "time": "19:00", "board": "Town Council", "canceled": False, "url": "u2"}]
+        page = scrape.render_page({"agendas": {}, "meetings": meetings, "projects": merged}, date(2026, 12, 1))
+        for needle in ("Holly Springs", "Town Council", "Annexations &amp; other requests", "Canceled",
+                       "6:30 PM", "Agenda not posted yet", "Interactive Development Map", "15-MAS-04-A04",
+                       "Public hearing Dec 17, 2026", "Project documents"):
+            self.assertIn(needle, page)
+        self.assertNotIn("Fuquay", page)
+        self.assertNotIn("Agenda due by", page)   # Holly Springs has no fixed posting day
+        self.assertEqual(self.t["agendas"]["type"], "civicclerk")
+
+    def test_landing_page(self):
+        idx = render.render_index([{"slug": "holly-springs", "name": "Holly Springs", "business": 12, "building": 5,
+                                   "meetings": 3, "agenda_items": 9}], date(2026, 12, 1))
+        self.assertIn('href="holly-springs/"', idx)
+        self.assertIn("12 business projects", idx)
 
 
 if __name__ == "__main__":

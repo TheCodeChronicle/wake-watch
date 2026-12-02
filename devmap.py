@@ -39,8 +39,11 @@ def _day(ms):
 
 
 def normalize(a):
+    typ = _clean(a.get("development_type"))
     return {
         "id": a.get("objectid"),
+        "group": "business" if typ in ("Non-Residential", "Business & Expansion") else "homes",
+        "link_label": "Town project page",
         "name": _clean(a.get("project_name")),
         "link": _clean(a.get("project_link")),
         "type": _clean(a.get("development_type")),
@@ -73,7 +76,7 @@ def fetch_projects(fetch_fn=fetch_json):
 
 
 def key_of(p):
-    return " ".join((p["name"] or "").lower().split())
+    return p.get("key") or " ".join((p["name"] or "").lower().split())
 
 
 def merge(prev, current, today):

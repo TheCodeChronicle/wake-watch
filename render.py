@@ -8,8 +8,27 @@ import re
 from datetime import date, timedelta
 from urllib.parse import quote
 
-TOWN = "Fuquay-Varina"
-AGENDA_CENTER = "https://www.fuquay-varina.org/AgendaCenter"
+# Per-town settings; scrape.py calls set_town() with the town's "display" block.
+DEFAULT_TOWN = {
+    "name": "Fuquay-Varina",
+    "agenda_center": "https://www.fuquay-varina.org/AgendaCenter",
+    "map_page": "https://www.fuquay-varina.org/304/Whats-Coming-to-Fuquay-Varina",
+    "map_label": "What's Coming map",
+    "contact": "the town Planning Department (919-552-1429)",
+    "meeting_place": "John W. Byrne Municipal Building, 134 N. Main Street",
+    "governing": "Town Board",
+    "agenda_due": "friday_before",
+    "canon": [["town board", "Town Board"], ["commissioner", "Town Board"],
+              ["planning board", "Planning Board"], ["adjustment", "Board of Adjustment"]],
+}
+T = dict(DEFAULT_TOWN)
+
+
+def set_town(name, display):
+    T.clear()
+    T.update(DEFAULT_TOWN)
+    T.update(display or {})
+    T["name"] = name
 NEW_BADGE_DAYS = 7
 RECENT_DAYS = 60
 
@@ -34,11 +53,6 @@ GROUPS = [
     ("building", "New development"),
     ("permit", "Permits & exceptions"),
 ]
-BOARD_LABEL = {
-    "Board of Commissioners": "Town Board",
-    "Planning Board": "Planning Board",
-    "Board of Adjustment": "Board of Adjustment",
-}
 ADDR_START = re.compile(r"^\d")
 
 
@@ -51,18 +65,15 @@ def fmt(d):
 
 
 def board_label(name):
-    return BOARD_LABEL.get(name, name or "Meeting")
+    return canon_board(name) or (name or "Meeting")
 
 
 def canon_board(text):
-    """Map a calendar title or agenda board name to one of our three boards."""
+    """Map a calendar title or agenda board name to one of the town's boards."""
     t = (text or "").lower()
-    if "town board" in t or "commissioner" in t:
-        return "Town Board"
-    if "planning board" in t:
-        return "Planning Board"
-    if "adjustment" in t:
-        return "Board of Adjustment"
+    for keyword, label in T["canon"]:
+        if keyword in t:
+            return label
     return None
 
 
@@ -131,7 +142,7 @@ def project_card(p):
     what, applicant = parse_context(p["context"])
     new = '<span class="new">New</span>' if p["new"] else ""
     if p["address"]:
-        q = quote(f"{p['address']}, {TOWN}, NC")
+        q = quote(f"{p['address']}, {T['name']}, NC")
         title = esc(p["address"])
         maplink = (f'<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query={q}" '
                    f'target="_blank" rel="noopener">View on map &#8599;</a>')
@@ -172,12 +183,13 @@ def upcoming_html(state, today):
         if m["date"] >= today.isoformat():
             items[(m["date"], m["board"])] = {
                 "date": m["date"], "board": m["board"], "time": m.get("time"),
-                "url": m.get("url"), "agenda": None}
+                "url": m.get("url"), "agenda": None, "canceled": m.get("canceled", False)}
     for a in state["agendas"].values():
         if a["meeting_date"] >= today.isoformat():
             board = canon_board(a["board"]) or board_label(a["board"])
             it = items.setdefault((a["meeting_date"], board), {
-                "date": a["meeting_date"], "board": board, "time": None, "url": None, "agenda": None})
+                "date": a["meeting_date"], "board": board, "time": None, "url": None, "agenda": None,
+                "canceled": False})
             it["agenda"] = a
     horizon = (today + timedelta(days=45)).isoformat()
     items = {k: v for k, v in items.items() if v["date"] <= horizon or v["agenda"]}
@@ -188,16 +200,22 @@ def upcoming_html(state, today):
     for it in sorted(items.values(), key=lambda i: (i["date"], i["board"]))[:8]:
         d = date.fromisoformat(it["date"])
         a = it["agenda"]
-        if a:
+        if it.get("canceled") and not a:
+            status = '<span class="mstatus wait">Canceled</span>'
+            href = it["url"] or T["agenda_center"]
+        elif a:
             n = len(a["items"])
             status = (f'<span class="mstatus ok">Agenda posted &middot; {n} development '
                       f'item{"s" if n != 1 else ""}</span>')
             href = a["url"]
+        elif T.get("agenda_due") != "friday_before":
+            status = '<span class="mstatus wait">Agenda not posted yet</span>'
+            href = it["url"] or T["agenda_center"]
         else:
             due = agenda_due(d)
             status = ('<span class="mstatus wait">Agenda not posted yet</span>' if today > due else
                       f'<span class="mstatus wait">Agenda due by {due.strftime("%a %b %-d")}</span>')
-            href = it["url"] or AGENDA_CENTER
+            href = it["url"] or T["agenda_center"]
         when = fmt_time(it["time"])
         cards.append(
             f'<a class="meeting" href="{esc(href)}" target="_blank" rel="noopener">'
@@ -219,6 +237,13 @@ STATUS_LABEL = {"proposed": "In review", "approved": "Approved",
                 "under construction": "Building now", "completed": "Completed"}
 KIND_LABEL = {"Non-Residential": "New commercial", "Business & Expansion": "Expansion",
               "Residential": "Homes"}
+
+
+CHIP = {"business": "rezoning", "homes": "building", "other": "annexation"}
+
+
+def project_group(p):
+    return p.get("group") or ("business" if p.get("type") in BUSINESS_TYPES else "homes")
 
 
 def real_date(s):
@@ -252,10 +277,14 @@ def effective_status(p):
 
 def dev_card(p, today):
     st = effective_status(p)
-    stage = STATUS_STAGE.get(st, 0)
+    stage = STATUS_STAGE.get(st, -1)
     label = STATUS_LABEL.get(st, p["status"] or "Status unknown")
-    kind = KIND_LABEL.get(p["type"], p["type"] or "Project")
+    kind = p.get("kind") or KIND_LABEL.get(p["type"], p["type"] or "Project")
+    grp = project_group(p)
     badges = ""
+    hd = p.get("hearing_date")
+    if hd and hd >= today.isoformat():
+        badges += f'<span class="new">Public hearing {fmt(date.fromisoformat(hd))}</span>'
     if p.get("status_changed"):
         d = date.fromisoformat(p["status_changed"])
         if (today - d).days <= 30:
@@ -283,14 +312,15 @@ def dev_card(p, today):
         links.append(f'<a href="https://www.google.com/maps/search/?api=1&amp;query={p["lat"]},{p["lon"]}" '
                      f'target="_blank" rel="noopener">View on map &#8599;</a>')
     if p.get("link"):
-        links.append(f'<a href="{esc(p["link"])}" target="_blank" rel="noopener">Town project page &#8599;</a>')
+        links.append(f'<a href="{esc(p["link"])}" target="_blank" rel="noopener">{esc(p.get("link_label") or "Town project page")} &#8599;</a>')
     desc = esc(p["description"]) if p.get("description") else "No description posted by the town."
     group = st.replace(" ", "-") or "unknown"
+    number = f'<span class="case">{esc(p["number"])}</span>' if p.get("number") else ""
     search = esc(f'{p["name"]} {p.get("description") or ""}'.lower())
     return (
         f'<article class="card" data-group="{group}" data-search="{search}">'
-        f'<div class="row"><span class="chip t-{"rezoning" if p["type"] != "Residential" else "building"}">{esc(kind)}</span>'
-        f'<span class="status s-{group}">{esc(label)}</span>{badges}</div>'
+        f'<div class="row"><span class="chip t-{CHIP[grp]}">{esc(kind)}</span>'
+        f'<span class="status s-{group}">{esc(label)}</span>{badges}{number}</div>'
         f'<h3>{esc(p["name"])}</h3>'
         f'<ol class="stages">{"".join(steps)}</ol>'
         f'<p class="desc">{desc}</p><button type="button" class="more">Read more</button>'
@@ -459,8 +489,9 @@ def render_page(state, today):
     earlier = [p for p in projects if p["last"] < cutoff]
     n_up = upcoming_html(state, today).count('class="meeting"')
     dev = list((state.get("projects") or {}).values())
-    biz = [p for p in dev if p["type"] in BUSINESS_TYPES]
-    homes = [p for p in dev if p["type"] not in BUSINESS_TYPES]
+    biz = [p for p in dev if project_group(p) == "business"]
+    homes = [p for p in dev if project_group(p) == "homes"]
+    other = [p for p in dev if project_group(p) == "other"]
     n_building = sum(1 for p in biz if effective_status(p) == "under construction")
     n_review = sum(1 for p in biz if (p["status"] or "").lower() in ("proposed", "approved"))
 
@@ -478,6 +509,10 @@ def render_page(state, today):
     homes_html = dev_section(
         "homes", "Homes & neighborhoods",
         "New subdivisions and housing developments, with the same progress tracker.", homes, today) if homes else ""
+    other_html = dev_section(
+        "other", "Annexations & other requests",
+        "Requests to join the town, rezoning hearings, and other projects that don&rsquo;t fit above.",
+        other, today) if other else ""
     stats = (f'<div class="stat"><b>{len(biz)}</b><span>business projects tracked</span></div>'
              f'<div class="stat"><b>{n_building}</b><span>being built now</span></div>') if biz else (
              f'<div class="stat"><b>{len(recent)}</b><span>projects on recent agendas</span></div>'
@@ -485,18 +520,19 @@ def render_page(state, today):
     nav = ('<nav class="nav" aria-label="Sections">'
            + ('<a href="#businesses">Businesses</a>' if biz else '')
            + ('<a href="#homes">Homes</a>' if homes else '')
+           + ('<a href="#other">Annexations &amp; more</a>' if other else '')
            + '<a href="#meetings">Meetings</a><a href="#agendas">Rezonings &amp; agenda items</a></nav>')
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>What's Coming to {TOWN}</title>
-<meta name="description" content="New businesses, homes, rezonings and developments headed to {TOWN}, and where each one stands in the approval process.">
+<title>What's Coming to {T['name']}</title>
+<meta name="description" content="New businesses, homes, rezonings and developments headed to {T['name']}, and where each one stands in the approval process.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body><div class="wrap">
 <header>
-<p class="kicker">{TOWN}, North Carolina</p>
-<h1>What&rsquo;s coming to {TOWN}</h1>
+<p class="kicker"><a href="../" style="text-decoration:none">&larr; All towns</a> &nbsp;&middot;&nbsp; {T['name']}, North Carolina</p>
+<h1>What&rsquo;s coming to {T['name']}</h1>
 <p class="lede">New businesses, neighborhoods, and zoning changes show up in town records long before anything opens. This page gathers them in one place and shows how far along each one is.</p>
 <div class="stats">{stats}</div>
 <p class="checked">Last checked {fmt(today)}. Updated every morning.</p>
@@ -504,21 +540,22 @@ def render_page(state, today):
 {recent_changes(dev, today)}
 <details class="how"><summary>How does a project get approved?</summary>
 <ol><li><b>In review.</b> A property owner or business applies to the town with a site plan, rezoning, or development plan.</li>
-<li><b>Approved.</b> Planning staff, the Planning Board, or the Town Board approves it. Larger changes like rezonings get a public hearing.</li>
+<li><b>Approved.</b> Planning staff, the Planning Board, or the {T['governing']} approves it. Larger changes like rezonings get a public hearing.</li>
 <li><b>Building.</b> Construction starts after permits are issued.</li>
 <li><b>Done.</b> The project is finished and open.</li></ol>
-<p>Meetings are at the John W. Byrne Municipal Building, 134 N. Main Street. Residents can speak at public hearings.</p></details>
+<p>Meetings are at {T['meeting_place']}. Residents can speak at public hearings.</p></details>
 </header>
 
 {biz_html}
 {homes_html}
+{other_html}
 
 <section id="meetings"><h2>Upcoming meetings</h2>
 <p class="sub">Tap a meeting to open its agenda, or the town calendar entry if the agenda isn&rsquo;t posted yet.</p>
 {upcoming_html(state, today)}</section>
 
 <section class="fsec" id="agendas"><h2>Rezonings &amp; agenda items</h2>
-<p class="sub">Requests heading to the Planning Board and Town Board, one card each. The list on each card shows every meeting where it has appeared, newest first.</p>
+<p class="sub">Requests heading to the Planning Board and {T['governing']}, one card each. The list on each card shows every meeting where it has appeared, newest first.</p>
 <div class="tools"><div class="filters">{buttons}</div>
 <input class="search" type="search" placeholder="Search by street or name" aria-label="Search agenda items"></div>
 <h3 class="sub" style="font-weight:700;margin-top:8px">On agendas in the last {RECENT_DAYS} days</h3>
@@ -527,6 +564,36 @@ def render_page(state, today):
 <p class="none">No projects match. Try a different filter or search.</p></section>
 
 <footer>
-<p>Built automatically from public records: the town&rsquo;s <a href="https://www.fuquay-varina.org/304/Whats-Coming-to-Fuquay-Varina">What&rsquo;s Coming map</a>, its calendar, and agendas on the <a href="{AGENDA_CENTER}">Agenda Center</a>. Unofficial, and the town&rsquo;s data can lag or contain mistakes, so confirm details with the town Planning Department (919-552-1429).</p>
+<p>Built automatically from public records: the town&rsquo;s <a href="{T['map_page']}">{esc(T['map_label'])}</a>, its meeting calendar, and agendas on its <a href="{T['agenda_center']}">agenda site</a>. Unofficial, and the town&rsquo;s data can lag or contain mistakes, so confirm details with {T['contact']}.</p>
 </footer>
 </div><script>{JS}</script></body></html>"""
+
+
+def render_index(towns, today):
+    """Landing page: one card per town with a few headline numbers."""
+    cards = "".join(
+        f'<a class="town" href="{esc(t["slug"])}/"><h3>{esc(t["name"])}</h3>'
+        f'<p>{t["business"]} business projects &middot; {t["building"]} being built now</p>'
+        f'<p class="sub">{t["meetings"]} upcoming meetings &middot; {t["agenda_items"]} agenda items tracked</p>'
+        f'<span class="go">See what&rsquo;s coming &rarr;</span></a>'
+        for t in towns)
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What's Coming to Wake County</title>
+<meta name="description" content="New businesses, homes and rezonings headed to towns in Wake County, NC, and where each one stands in the approval process.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>{CSS}
+.towns{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:28px}}
+.town{{display:block;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}}
+.town:hover{{border-color:var(--brand)}} .town h3{{font:700 1.5rem/1.2 Fraunces,Georgia,serif;margin:0 0 8px}}
+.town p{{margin:0 0 4px}} .go{{display:inline-block;margin-top:12px;color:var(--brand);font-weight:600}}
+</style></head><body><div class="wrap">
+<header><p class="kicker">Wake County, North Carolina</p>
+<h1>What&rsquo;s coming to your town</h1>
+<p class="lede">New businesses, neighborhoods, and zoning changes show up in public records long before anything opens. Pick a town to see what&rsquo;s planned and how far along each project is.</p>
+<p class="checked">Last checked {fmt(today)}. Updated every morning.</p></header>
+<div class="towns">{cards}</div>
+<footer><p>Built automatically from public town records. Unofficial: always confirm details with the town.</p></footer>
+</div></body></html>"""
