@@ -1,0 +1,689 @@
+[
+  {
+    "url": "https://hollyspringsnc.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-10-01T00:00:00Z%20and%20startDateTime%20lt%202027-03-01T00:00:00Z&$orderby=startDateTime&$top=200",
+    "status": 200,
+    "final_url": "https://hollyspringsnc.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-10-01T00:00:00Z%20and%20startDateTime%20lt%202027-03-01T00:00:00Z&$orderby=startDateTime&$top=200",
+    "content_type": "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
+    "bytes": 56969,
+    "title": null,
+    "links": [
+      "https://hollyspringsnc.api.civicclerk.com/v1/$metadata#Events",
+      "https://hollyspringsnc.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-10-01T00%3A00%3A00Z%20and%20startDateTime%20lt%202027-03-01T00%3A00%3A00Z&$orderby=startDateTime&$top=185&$skiptoken=startDateTime-2026-12-07T18%3A30%3A00Z,id-800"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [
+      "{\"@odata.context\":\"https://hollyspringsnc.api.civicclerk.com/v1/$metadata#Events\",\"value\":[{\"id\":798,\"eventName\":\"Board of Adjustment\",\"eventDescription\":\"Meets 1st Monday of month at 6:30 PM as needed\",\"eventTemplateId\":29,\"eventDate\":\"2026-10-05T18:30:00Z\",\"startDateTime\":\"2026-10-05T18:30:00Z",
+      "ialMediaModel\":{\"id\":0,\"eventId\":0,\"sendToFacebookLive\":false,\"facebookLiveEmbedCode\":null},\"publishedFiles\":[]}],\"@odata.nextLink\":\"https://hollyspringsnc.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-10-01T00%3A00%3A00Z%20and%20startDateTime%20lt%202027-03-01T00%3A00%3A00Z&$orderby=startDateTime&$top=185&$skiptoken=startDateTime-2026-12-07T18%3A30%3A00Z,id-800\"}"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "events_summary": [
+      {
+        "id": 798,
+        "eventName": "Board of Adjustment",
+        "categoryName": "Board of Adjustment",
+        "startDateTime": "2026-10-05T18:30:00Z",
+        "agendaId": 547,
+        "agendaName": "October 5, 2026 Board of Adjustment Meeting - Canceled ",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [],
+        "eventLocation": {
+          "id": 713,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 745,
+        "eventName": "Land Use Advisory Committee",
+        "categoryName": "Development Review Committee ",
+        "startDateTime": "2026-10-06T15:00:00Z",
+        "agendaId": 511,
+        "agendaName": "October 6, 2026 Land Use Advisory Committee",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3247,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-02T10:20:40.85Z",
+            "publishBy": null,
+            "name": "October 6, 2026 Land Use Advisory Committee Agenda",
+            "url": "stream/HOLLYSPRINGSNC/9cfbe54e-96ca-460b-a42b-11dc24de591c.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3248,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-10-02T10:20:40.85Z",
+            "publishBy": null,
+            "name": "October 6, 2026 Land Use Advisory Committee Agenda Packet",
+            "url": "stream/HOLLYSPRINGSNC/1b3551ce-8376-48dc-8c38-37728f0d106f.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3271,
+            "publishTo": null,
+            "type": "Minutes",
+            "publishOn": "2026-11-09T14:14:35.103Z",
+            "publishBy": null,
+            "name": "October 6, 2026 LUAC Minutes",
+            "url": "stream/HOLLYSPRINGSNC/1c944901-561d-4ef7-9534-364093d7be70.pdf",
+            "sort": 3,
+            "fileType": 4,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 660,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 791,
+        "eventName": "Parks & Recreation Advisory Committee",
+        "categoryName": "Parks & Recreation Advisory Committee",
+        "startDateTime": "2026-10-08T19:00:00Z",
+        "agendaId": 563,
+        "agendaName": "Oct 8, 2026 PRAC Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3249,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-02T11:08:29.257Z",
+            "publishBy": null,
+            "name": "Oct 8, 2026 Agenda",
+            "url": "stream/HOLLYSPRINGSNC/3d060523-6cb6-440b-9273-ba1f39f07a36.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3250,
+            "publishTo": null,
+            "type": "Minutes",
+            "publishOn": "2026-10-02T11:08:29.257Z",
+            "publishBy": null,
+            "name": "DRAFT Sept 10, 2026 meeting minutes  ",
+            "url": "stream/HOLLYSPRINGSNC/00f89ddc-f604-4a7d-8f81-cd7993c2930b.pdf",
+            "sort": 3,
+            "fileType": 4,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 706,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 778,
+        "eventName": "Town Council Workshop Meeting",
+        "categoryName": "Town Council",
+        "startDateTime": "2026-10-13T18:00:00Z",
+        "agendaId": 564,
+        "agendaName": "October 13, 2026 Town Council Workshop Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3254,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-14T09:37:40.533Z",
+            "publishBy": null,
+            "name": "October 13, 2026 Town Council Workshop Agenda",
+            "url": "stream/HOLLYSPRINGSNC/5f165f52-076f-4888-9f67-fbbb05058f4f.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3281,
+            "publishTo": null,
+            "type": "Minutes",
+            "publishOn": "2026-11-18T10:11:16.363Z",
+            "publishBy": null,
+            "name": "October 13, 2026 Town Council Workshop Minutes",
+            "url": "stream/HOLLYSPRINGSNC/277618e6-9be9-49c0-9e4d-3ea1ce3f0523.pdf",
+            "sort": 3,
+            "fileType": 4,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 693,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 647,
+        "eventName": "Town Council Business Meeting",
+        "categoryName": "Town Council",
+        "startDateTime": "2026-10-20T19:00:00Z",
+        "agendaId": 556,
+        "agendaName": "October 20, 2026 Town Council Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3255,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-15T15:48:47.583Z",
+            "publishBy": null,
+            "name": "October 20, 2026 Town Council Agenda",
+            "url": "stream/HOLLYSPRINGSNC/b6e9179f-4992-401b-b6e4-f635b5cb6e6e.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3257,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-10-16T10:11:38.15Z",
+            "publishBy": null,
+            "name": "October 20, 2026 Town Council Agenda Packet",
+            "url": "stream/HOLLYSPRINGSNC/f045984b-13fc-4d1a-ae8f-ed52d572aeba.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3282,
+            "publishTo": null,
+            "type": "Minutes",
+            "publishOn": "2026-11-18T10:13:15.287Z",
+            "publishBy": null,
+            "name": "October 20, 2026 Town Council MInutes",
+            "url": "stream/HOLLYSPRINGSNC/ffdef58a-3fe5-4a5c-8984-937ac3643936.pdf",
+            "sort": 3,
+            "fileType": 4,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 562,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 657,
+        "eventName": "Planning Board",
+        "categoryName": "Planning Board",
+        "startDateTime": "2026-10-27T19:00:00Z",
+        "agendaId": 548,
+        "agendaName": "October 27, 2026 Planning Board Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3263,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-22T14:05:31.14Z",
+            "publishBy": null,
+            "name": "October 27, 2026 Planning Board Agenda",
+            "url": "stream/HOLLYSPRINGSNC/935fd3a5-8917-4b31-a926-bb6efae8ce45.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3262,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-10-22T14:05:31.14Z",
+            "publishBy": null,
+            "name": "October 27, 2026 Planning Board Packet",
+            "url": "stream/HOLLYSPRINGSNC/1aeb5bf5-8a9c-414e-abc4-d40831b630da.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 572,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 799,
+        "eventName": "Board of Adjustment",
+        "categoryName": "Board of Adjustment",
+        "startDateTime": "2026-11-02T18:30:00Z",
+        "agendaId": 549,
+        "agendaName": "November 2, 2026 Board of Adjustment Meeting ",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3264,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-28T17:01:42.037Z",
+            "publishBy": null,
+            "name": "November 2, 2026 BOA Agenda",
+            "url": "stream/HOLLYSPRINGSNC/73acd5c5-9cc5-4fed-ada2-ea4b2282f3c9.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3265,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-10-28T17:01:42.037Z",
+            "publishBy": null,
+            "name": "November 2, 2026 BOA Packet",
+            "url": "stream/HOLLYSPRINGSNC/e716ad95-1a27-4628-9b31-083381f3355c.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 714,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 746,
+        "eventName": "Land Use Advisory Committee",
+        "categoryName": "Development Review Committee ",
+        "startDateTime": "2026-11-03T15:00:00Z",
+        "agendaId": 512,
+        "agendaName": "November 3, 2026 Land Use Advisory Committee",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3266,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-30T14:14:07.32Z",
+            "publishBy": null,
+            "name": "November 3, 2026 Land Use Advisory Committee Agenda",
+            "url": "stream/HOLLYSPRINGSNC/b1e9597c-4d5c-40fc-baca-ea04d241a7e9.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3267,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-10-30T14:14:07.32Z",
+            "publishBy": null,
+            "name": "November 3, 2026 Land Use Advisory Committee Agenda Packet",
+            "url": "stream/HOLLYSPRINGSNC/b43b771f-7dbe-450d-8a4b-3d1f533becf2.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 661,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 779,
+        "eventName": "Town Council Workshop Meeting",
+        "categoryName": "Town Council",
+        "startDateTime": "2026-11-10T18:00:00Z",
+        "agendaId": 570,
+        "agendaName": "November 10, 2026 Town Council Workshop Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3270,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-11-06T15:00:56.007Z",
+            "publishBy": null,
+            "name": "November 10, 2026 Town Council Workshop Agenda",
+            "url": "stream/HOLLYSPRINGSNC/a42e99ee-3b47-4294-b7ca-b478a99b8142.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 694,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 792,
+        "eventName": "Parks & Recreation Advisory Committee",
+        "categoryName": "Parks & Recreation Advisory Committee",
+        "startDateTime": "2026-11-12T19:00:00Z",
+        "agendaId": 569,
+        "agendaName": "November 12, 2026 PRAC Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3268,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-11-03T09:50:47.283Z",
+            "publishBy": null,
+            "name": "Nov 12, 2026 Agenda",
+            "url": "stream/HOLLYSPRINGSNC/fb431877-1044-4c00-a2a6-b9ae1f4bb471.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3269,
+            "publishTo": null,
+            "type": "Minutes",
+            "publishOn": "2026-11-03T09:50:47.283Z",
+            "publishBy": null,
+            "name": "DRAFT Oct  2026 meeting minutes  ",
+            "url": "stream/HOLLYSPRINGSNC/d985d6f6-8501-4009-90fe-a6f946b674dd.pdf",
+            "sort": 3,
+            "fileType": 4,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 707,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 648,
+        "eventName": "Town Council Business Meeting",
+        "categoryName": "Town Council",
+        "startDateTime": "2026-11-17T19:00:00Z",
+        "agendaId": 558,
+        "agendaName": "November 17, 2026 Town Council Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3277,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-11-16T10:41:59.2Z",
+            "publishBy": null,
+            "name": "November 17, 2026 Town Council Agenda",
+            "url": "stream/HOLLYSPRINGSNC/7f61a5ec-c5c8-4591-aa38-32c2ff92e723.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3278,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-11-16T10:41:59.2Z",
+            "publishBy": null,
+            "name": "November 17, 2026 Town Council Agenda Packet - amended",
+            "url": "stream/HOLLYSPRINGSNC/709e59b0-1dfc-4bad-9e5c-803f111491d0.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 563,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 658,
+        "eventName": "Planning Board",
+        "categoryName": "Planning Board",
+        "startDateTime": "2026-11-18T19:00:00Z",
+        "agendaId": 550,
+        "agendaName": "November 18, 2026 Planning Board Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3274,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-11-13T09:54:23.877Z",
+            "publishBy": null,
+            "name": "November 18, 2026 Planning Board Agenda",
+            "url": "stream/HOLLYSPRINGSNC/02d3da6a-7f38-4776-a4ea-78455a78be6f.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3275,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-11-13T09:54:23.877Z",
+            "publishBy": null,
+            "name": "November 18, 2026 Planning Board Packet",
+            "url": "stream/HOLLYSPRINGSNC/9b6958d9-8987-4b48-9119-dbe42eb06903.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 573,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 747,
+        "eventName": "Land Use Advisory Committee",
+        "categoryName": "Development Review Committee ",
+        "startDateTime": "2026-12-01T15:00:00Z",
+        "agendaId": 513,
+        "agendaName": "December 1, 2026 Land Use Advisory Committee",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3285,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-11-25T10:08:28.27Z",
+            "publishBy": null,
+            "name": "December 1, 2026 LUAC Agenda",
+            "url": "stream/HOLLYSPRINGSNC/74318452-01e6-4ffa-9d2e-b5ab56c3538b.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3287,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-11-25T10:08:28.27Z",
+            "publishBy": null,
+            "name": "December 1, 2026 LUAC Agenda Packet",
+            "url": "stream/HOLLYSPRINGSNC/6c541d69-a652-49a9-9543-e9fd97adb837.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 662,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 814,
+        "eventName": "Town Council Quarterly Business Meeting",
+        "categoryName": "Town Council",
+        "startDateTime": "2026-12-01T19:00:00Z",
+        "agendaId": 561,
+        "agendaName": "December 1, 2026 Town Council Quarterly Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3288,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-11-25T10:18:02.863Z",
+            "publishBy": null,
+            "name": "December 1, 2026 Town Council Agenda",
+            "url": "stream/HOLLYSPRINGSNC/b5de0d67-79c2-4663-83ee-4561629739d1.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3290,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-11-25T10:18:02.863Z",
+            "publishBy": null,
+            "name": "December 1, 2026 Town Council Agenda Packet",
+            "url": "stream/HOLLYSPRINGSNC/b95c5685-0123-44e6-8e21-6142856efbee.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 729,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      },
+      {
+        "id": 800,
+        "eventName": "Board of Adjustment",
+        "categoryName": "Board of Adjustment",
+        "startDateTime": "2026-12-07T18:30:00Z",
+        "agendaId": 551,
+        "agendaName": "December 7, 2026 Board of Adjustment Meeting | Canceled",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [],
+        "eventLocation": {
+          "id": 715,
+          "eventId": 0,
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "state": null,
+          "zipCode": null
+        }
+      }
+    ],
+    "json_head": "{\"@odata.context\":\"https://hollyspringsnc.api.civicclerk.com/v1/$metadata#Events\",\"value\":[{\"id\":798,\"eventName\":\"Board of Adjustment\",\"eventDescription\":\"Meets 1st Monday of month at 6:30 PM as needed\",\"eventTemplateId\":29,\"eventDate\":\"2026-10-05T18:30:00Z\",\"startDateTime\":\"2026-10-05T18:30:00Z\",\"secondaryIanaTimeZone\":\"\",\"secondaryAbbreviatedTimeZone\":\"\",\"createdOn\":\"2026-03-24T18:11:42.023Z\",\"createdByUserId\":\"c4192809-e716-4cab-a6be-41e962387749\",\"isPublished\":\"Published\",\"agendaId\":547,\"agendaName\":\"October 5, 2026 Board of Adjustment Meeting - Canceled \",\"cutOffDateTime\":\"2026-10-05T00:00:00Z\",\"categoryName\":\"Board of Adjustment\",\"keywords\":\"\",\"visibilityId\":2,\"showInUpcomingEvents\":false,\"isOnDemandEvent\":true,\"isLiveEvent\":false,\"automaticallyStart\":false,\"durationHrs\":0,\"durationMin\":0,\"mediaSourcePath\":\"\",\"mediaStreamPath\":\"\",\"mediaOrigFileName\":\"\",\"publishStart\":\"1900-01-01T00:00:00Z\",\"mediaTypeId\":1,\"liveStartTime\":\"1900-01-01T00:00:00Z\",\"liveEndTime\":\"1900-01-01T00:00:00Z\",\"liveIsCurrentlyStreaming\":false,\"livePublishingPointId\":-1,\"automaticallyStop\":false,\"pauseMsgId\":-1,\"streamingStatus\":0,\"youtubeVideoId\":\"\",\"youtubeVideoThumbnailPath\":\"\",\"youtubeVideoUploaded\":0,\"youtubeVideoProcessing\":0,\"mobileMediaSourcePath\":\"\",\"mobileMediaStreamPath\":\"\",\"mobileMediaOrigFileName\":\"\",\"externalMediaUrl\":\"\",\"mediaSourcePathMp4\":\"\",\"mediaOrigFileNameMp4\":\"\",\"mediaAwsKeyName\":\"\",\"bookmarksAdded\":0,\"displayMessage\":\"\",\"mediaUploadedBy\":\"00000000-0000-0000-0000-000000000000\",\"mediaUploadedOn\":\"1900-01-01T00:00:00Z\",\"mediaFileSize\":0,\"mediaTotalPlay\":0,\"closedCaptionFileName\":null,\"closedCaptionFileType\":null,\"closedCaptionUploadedBy\":\"00000000-0000-0000-0000-000000000000\",\"closedCaptionUploadedOn\":\"1900-01-01T00:00:00Z\",\"closedCaptionSourcePath\":null,\"closedCaptionBlobPath\":null,\"eventAutoStartEndTime\":\"1900-01-01T00:00:00Z\",\"showPauseMessage\":false,\"pauseMessage\":\"\",\"closedCaptionServiceType\":0,\"closedCaptionStatus\":null,\"closedCaptionOrderId\":null,\"closedCaptionSeconds\":0,\"closedCaptionCost\":0,\"startEventAutomatically\":false,\"actualStartTime\":\"1900-01-01T00:00:00Z\",\"meetingEndTime\":\"1900-01-01T00:00:00Z\",\"categoryId\":29,\"eventCategoryId\":29,\"eventCategoryName\":\"Board of Adjustment\",\"eventTemplateName\":\"Board of Adjustment\",\"hasAgenda\":true,\"hasMedia\":false,\"isLive\":false,\"meetingIn\":0,\"isDeleted\":false,\"finalDeletedDate\":null,\"canAccessEventTemplate\":false,\"mediaUploadedByName\":\" \",\"jwPlayerCode\":null,\"closedCaptionUploadedByName\":null,\"streamId\":-1,\"zoomMeetingId\":null,\"eventNotice\":\"Meets 1st Monday of month at 6:30 PM as needed\",\"showEventNoticePreview\":false,\"cpMediaOnly\":false,\"defaultPublicPortalPage\":1,\"updateEvent\":false,\"meetingTypeId\":0,\"meetingTypeName\":null,\"organizationId\":null,\"publishedAgendaTimeStamp\":\"\",\"publicCommentsEnabled\":false,\"uploadMediaOnly\":false,\"isArchived\":false,\"eventLocation\":{\"id\":713,\"eventId\":0,\"address1\":null,\"address2\":null,\"city\":null,\"state\":null,\"zipCode\":null},\"agendaFile\":{\"agendaId\":0,\"fileName\":null,\"da"
+  }
+]
