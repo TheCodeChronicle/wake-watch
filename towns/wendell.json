@@ -1,0 +1,44 @@
+{
+  "slug": "wendell",
+  "name": "Wendell",
+  "base": "https://townofwendell.com",
+  "agendas": {
+    "type": "wendell",
+    "feed_url": "https://townofwendellnc.granicus.com/ViewPublisherRSS.php?view_id=2&mode=agendas",
+    "lookback_days": 150
+  },
+  "meetings": {
+    "type": "wendell"
+  },
+  "projects": {
+    "type": "wendell_arcgis"
+  },
+  "display": {
+    "agenda_center": "https://townofwendellnc.granicus.com/ViewPublisher.php?view_id=2",
+    "agenda_note": "Agenda on the town's site",
+    "map_page": "https://townofwendell.com/departments/planning/maps.php",
+    "map_label": "Development Map",
+    "contact": "the Wendell Planning Department",
+    "meeting_place": "Wendell Town Hall, 15 E. Fourth Street",
+    "governing": "Board of Commissioners",
+    "agenda_due": null,
+    "canon": [
+      [
+        "work session",
+        "Work Session"
+      ],
+      [
+        "commissioners",
+        "Board of Commissioners"
+      ],
+      [
+        "planning board",
+        "Planning Board"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ]
+    ]
+  }
+}

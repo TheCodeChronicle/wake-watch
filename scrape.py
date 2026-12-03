@@ -33,6 +33,7 @@ import garnermap
 import devmap
 import hollymap
 import wakeforest
+import wendellmap
 import opencities
 import raleighmap
 import iqm2
@@ -491,6 +492,13 @@ def run_town(slug, today):
             print(f"wakeforest: {len(listings)} agendas")
         except Exception as e:
             print(f"! wakeforest failed: {e}", file=sys.stderr)
+    elif ag["type"] == "wendell":
+        try:
+            feed = fetch(ag["feed_url"]).decode("utf-8", "replace")
+            listings = wendellmap.packets(feed, (today - timedelta(days=ag.get("lookback_days", 150))).isoformat())
+            print(f"wendell: {len(listings)} agendas")
+        except Exception as e:
+            print(f"! wendell failed: {e}", file=sys.stderr)
     elif ag["type"] == "opencities":
         try:
             page = fetch(ag["listing_url"]).decode("utf-8", "replace")
@@ -514,6 +522,8 @@ def run_town(slug, today):
         meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
     elif mt["type"] == "wakeforest":
         meetings += wakeforest.upcoming(listings, today)
+    elif mt["type"] == "wendell":
+        meetings += wendellmap.upcoming(listings, today)
     elif mt["type"] == "opencities":
         for board, url in mt["events_urls"]:
             try:
@@ -545,7 +555,8 @@ def run_town(slug, today):
                    "garner_arcgis": lambda: garnermap.fetch_projects(),
                    "cary_open_data": lambda: carymap.fetch_projects(today),
                    "raleigh_arcgis": lambda: raleighmap.fetch_projects(today),
-                   "wakeforest_arcgis": lambda: wakeforest.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
+                   "wakeforest_arcgis": lambda: wakeforest.fetch_projects(),
+                   "wendell_arcgis": lambda: wendellmap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
         merged, changes = devmap.merge(prev, current, today)
         from collections import Counter
         print(f"development map: {len(current)} projects; groups={dict(Counter(p.get('group') for p in current))}; "

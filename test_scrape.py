@@ -4,6 +4,7 @@ from datetime import date
 import apexmap
 import carymap
 import wakeforest
+import wendellmap
 import opencities
 import raleighmap
 import civicclerk
@@ -695,6 +696,27 @@ class WakeForest(unittest.TestCase):
     def test_wake_forest_case_numbers(self):
         text = "5. Public Hearings\n  a. RZ-24-03 amend amenity area at 123 Main St\n  b. AN-26-03 South Forest annexation\n"
         self.assertEqual(sorted(i["case"] for i in scrape.extract_items(text)), ["AN-26-03", "RZ-24-03"])
+
+class Wendell(unittest.TestCase):
+    def test_feed(self):
+        feed = ('<rss><channel><item><title>Town Board of Commissioners - Dec 14, 2026</title>'
+                '<link>https://x.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=192</link></item>'
+                '<item><title>Town Board of Commissioners - Nov 25, 2026</title>'
+                '<link>https://x.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=189</link></item></channel></rss>')
+        ls = wendellmap.packets(feed)
+        self.assertEqual([(a["id"], a["meeting_date"], a["board"]) for a in ls],
+                         [("wd192", "2026-12-14", "Board of Commissioners"), ("wd189", "2026-11-25", "Board of Commissioners")])
+        self.assertEqual([m["date"] for m in wendellmap.upcoming(ls, date(2026, 12, 3))], ["2026-12-14"])
+
+    def test_projects(self):
+        feats = [{"attributes": {"OBJECTID": 1, "PROJECT_NAME": "Oak Farm", "DEV_TYPE": "Residential", "DEV_STATUS": "Under Construction",
+                                 "Visible": "Y", "UNIT_NO": 120, "UPDATED": "3/4/2026", "LINK_PLANS": "http://p"}},
+                 {"attributes": {"OBJECTID": 2, "PROJECT_NAME": "Hidden", "DEV_TYPE": "Commercial", "DEV_STATUS": "Proposed", "Visible": "N"}},
+                 {"attributes": {"OBJECTID": 3, "PROJECT_NAME": "Shops", "DEV_TYPE": "Commercial", "DEV_STATUS": "Proposed", "Visible": "Y", "UPDATED": "1/2/2026"}}]
+        ps = {p["name"]: p for p in wendellmap.fetch_projects(lambda u: {"features": feats})}
+        self.assertEqual(sorted(ps), ["Oak Farm", "Shops"])
+        self.assertEqual((ps["Oak Farm"]["group"], ps["Oak Farm"]["lots"], ps["Oak Farm"]["dates"]["construction_start"]), ("homes", 120, "2026-03-04"))
+        self.assertEqual((ps["Shops"]["group"], ps["Shops"]["status"], ps["Shops"]["dates"]["proposed"]), ("business", "Proposed", "2026-01-02"))
 
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):
