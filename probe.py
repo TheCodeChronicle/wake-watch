@@ -115,6 +115,7 @@ def probe(url):
             rec["escribe_sample"] = [{k: m.get(k) for k in ("MeetingName", "StartDate", "HasAgenda", "MeetingDocumentLink", "Url")}
                                      for m in ms if m.get("HasAgenda") or m.get("MeetingDocumentLink")][:6]
             rec["escribe_types"] = sorted({m["MeetingType"] for m in ms})
+            rec["escribe_dates"] = sorted(f"{m['StartDate'][:10]} {m['MeetingType'][:40]}" for m in ms)
             rec["escribe_total"] = len(ms)
         except Exception as ex:
             rec["escribe_error"] = str(ex)
