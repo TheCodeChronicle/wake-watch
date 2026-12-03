@@ -31,6 +31,8 @@ import escribe
 import garnermap
 import devmap
 import hollymap
+import iqm2
+import carymap
 import render
 from render import canon_board, render_index, render_page
 
@@ -304,6 +306,10 @@ def _session(root):
 def fetch(url):
     """GET a URL. eSCRIBE's file server refuses bots (403), so it gets a browser-style request
     with a session cookie, a Referer and a short pause between files."""
+    if "iqm2.com" in url:
+        req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            return r.read()
     if "escribemeetings.com" in url:
         root = "/".join(url.split("/")[:3])
         headers = {"User-Agent": BROWSER_UA, "Referer": root + "/?MeetingviewId=1",
@@ -438,6 +444,17 @@ def run_town(slug, today):
             print(f"  {len(listings)} posted agendas")
         except Exception as e:
             print(f"! escribe failed: {e}", file=sys.stderr)
+    elif ag["type"] == "iqm2":
+        try:
+            events = iqm2.parse_calendar(iqm2.fetch_calendar(
+                ag["portal"], today - timedelta(days=ag.get("lookback_days", 120)),
+                today + timedelta(days=ag.get("lookahead_days", 120))))
+            from collections import Counter
+            print(f"iqm2: {len(events)} meetings; boards: {dict(Counter(e['board'] for e in events))}")
+            listings = iqm2.listings(events, ag["portal"], ag["boards"])
+            print(f"  {len(listings)} posted agendas")
+        except Exception as e:
+            print(f"! iqm2 failed: {e}", file=sys.stderr)
     new = update(state, listings, today)
     state["baseline"] = False
 
@@ -451,6 +468,9 @@ def run_town(slug, today):
             meetings.append({"date": m["date"], "time": m["time"], "title": m["title"], "board": board,
                              "url": m["url"], "canceled": m["canceled"]})
         meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
+    elif mt["type"] == "iqm2" and events is not None:
+        for m in iqm2.upcoming(events, ag["portal"], ag["boards"], today):
+            meetings.append({**m, "board": canon_board(m["title"]) or m["title"]})
     elif mt["type"] == "escribe" and events is not None:
         for m in escribe.upcoming(events, ag["portal"], ag["categories"], today):
             board = canon_board(m["title"]) or m["title"]
@@ -468,7 +488,8 @@ def run_town(slug, today):
         pj = town["projects"]["type"]
         current = {"fuquay_arcgis": lambda: devmap.fetch_projects(),
                    "apex_arcgis": lambda: apexmap.fetch_projects(),
-                   "garner_arcgis": lambda: garnermap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
+                   "garner_arcgis": lambda: garnermap.fetch_projects(),
+                   "cary_open_data": lambda: carymap.fetch_projects(today)}.get(pj, lambda: hollymap.fetch_projects(today))()
         merged, changes = devmap.merge(prev, current, today)
         from collections import Counter
         print(f"development map: {len(current)} projects; groups={dict(Counter(p.get('group') for p in current))}; "

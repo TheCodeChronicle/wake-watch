@@ -2,7 +2,9 @@ import unittest
 from datetime import date
 
 import apexmap
+import carymap
 import civicclerk
+import iqm2
 import escribe
 import garnermap
 import devmap
@@ -520,6 +522,66 @@ class GarnerMap(unittest.TestCase):
     def test_garner_case_numbers_in_agenda_text(self):
         text = "5. Public Hearings\n  a. CZ-MP-25-03 Rezoning of 12.4 acres at 1200 Vandora Springs Road\n  b. SUP-26-01 Cell tower\n"
         self.assertEqual(sorted(i["case"] for i in scrape.extract_items(text)), ["CZ-MP-25-03", "SUP-26-01"])
+
+IQ = """<div class="Row MonthHeader">December, 2026</div>
+<div class="Row MeetingRow" id="divRow"><div class="RowTop"><div class="RowIcon"><a href="javascript:void(0);"><img title="TUESDAY, DECEMBER 1, 2026 6:00 PM&#13;&#13;Board:&#09;Planning and Zoning Board&#13;Type:&#09;Board Meeting&#13;Status:&#09;Scheduled&#13;&#13;&#09;Virtual" /></a></div>
+<div class="RowLink"><a href="/Citizens/Detail_Meeting.aspx?ID=6087" title="x">Dec 1, 2026 6:00 PM </a></div>
+<div class="RowRight MeetingLinks"><div>&nbsp;<a href='FileOpen.aspx?Type=14&ID=2901&Inline=True' class='' target='_blank'>Agenda</a>&nbsp;</div>
+<div>&nbsp;<a href='FileOpen.aspx?Type=1&ID=2901&Inline=True' class='' target='_blank'>Agenda Packet</a>&nbsp;</div>
+<div>&nbsp;<a href='' class='HiddenDocumentLink' target=''>Action Agenda</a>&nbsp;</div></div></div></div>
+<div class="Row MeetingRow Alt" ><div class="RowTop"><div class="RowIcon"><img title="THURSDAY, DECEMBER 10, 2026 6:30 PM&#13;&#13;Board:&#09;Town Council&#13;Type:&#09;Regular Meeting&#13;Status:&#09;Scheduled" /></div>
+<div class="RowLink"><a href="/Citizens/Detail_Meeting.aspx?ID=6100" title="x">Dec 10, 2026 6:30 PM </a></div>
+<div class="RowRight MeetingLinks"><div>&nbsp;<a href='' class='HiddenDocumentLink' target=''>Agenda</a>&nbsp;</div></div></div></div>
+<div class="Row MeetingRow" ><div class="RowTop"><div class="RowIcon"><img title="MONDAY, DECEMBER 7, 2026 6:30 PM&#13;&#13;Board:&#09;Zoning Board of Adjustment&#13;Type:&#09;Meeting&#13;Status:&#09;Cancelled" /></div>
+<div class="RowLink"><a href="/Citizens/Detail_Meeting.aspx?ID=6111" title="x">Dec 7, 2026 6:30 PM </a></div></div></div>
+"""
+IQB = ["Town Council", "Planning and Zoning Board", "Zoning Board of Adjustment"]
+
+
+class Iqm2(unittest.TestCase):
+    def test_parse_listings_upcoming(self):
+        ms = iqm2.parse_calendar(IQ)
+        self.assertEqual([(m["id"], m["date"], m["time"], m["board"], m["canceled"], m["agenda_id"]) for m in ms],
+                         [("6087", "2026-12-01", "18:00", "Planning and Zoning Board", False, "2901"),
+                          ("6100", "2026-12-10", "18:30", "Town Council", False, None),
+                          ("6111", "2026-12-07", "18:30", "Zoning Board of Adjustment", True, None)])
+        ls = iqm2.listings(ms, "https://c.iqm2.com", IQB)
+        self.assertEqual([(a["id"], a["file_url"]) for a in ls],
+                         [("iq6087", "https://c.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2901")])
+        up = iqm2.upcoming(ms, "https://c.iqm2.com", IQB, date(2026, 12, 2))
+        self.assertEqual([(m["date"], m["canceled"]) for m in up], [("2026-12-07", True), ("2026-12-10", False)])
+
+
+CARY = [
+    {"applicationname": "Wellingborough Townhomes", "applicationnumber": "27-DP-4667", "applicationdate": "2026-11-19",
+     "actiondate": None, "status": "In Review", "usegroup": "Residential", "totalunits": 40.0, "totalsqft": 0.0,
+     "geo_point_2d": {"lat": 35.78, "lon": -78.8}, "idtapplicationurl": "https://x/p"},
+    {"applicationname": "Bombay Grocery - Increase Height", "applicationnumber": "23-DP-6149-A", "status": "In Review"},
+    {"applicationname": "Wendys - Tree Work Permit", "applicationnumber": "27-TP-4821", "status": "In Review"},
+    {"applicationname": "RDU Business Park", "applicationnumber": "21-DP-4384", "applicationdate": "2025-03-01",
+     "actiondate": "2025-06-01", "status": "Active", "usegroup": "Industrial", "totalsqft": 250000.0},
+    {"applicationname": "Corner Cafe", "applicationnumber": "26-SP-1000", "status": "Approved", "usegroup": None,
+     "summarydescription": "New restaurant with drive-thru", "actiondate": "2026-10-01"},
+    {"applicationname": "Old Plan", "applicationnumber": "20-SP-1", "status": "Complete"},
+]
+CARY_REZ = [{"applicationname": "Ten Ten Rezoning", "applicationnumber": "26-REZ-04", "status": "In Review",
+             "summarydescription": "Rezone to R-8", "totalacreage": 12.34, "applicationdate": "2026-09-01"}]
+
+
+class CaryMap(unittest.TestCase):
+    def fetch(self, url):
+        return {"results": CARY_REZ if "/rezonings/" in url else CARY}
+
+    def test_projects(self):
+        ps = {p["number"]: p for p in carymap.fetch_projects(date(2026, 12, 2), self.fetch)}
+        self.assertEqual(sorted(ps), ["21-DP-4384", "26-REZ-04", "26-SP-1000", "27-DP-4667"])
+        w = ps["27-DP-4667"]
+        self.assertEqual((w["group"], w["status"], w["lots"], w["dates"]["proposed"]), ("homes", "Proposed", 40, "2026-11-19"))
+        r = ps["21-DP-4384"]
+        self.assertEqual((r["group"], r["status"], r["non_res_sq_ft"]), ("business", "Under Construction", 250000))
+        self.assertEqual(ps["26-SP-1000"]["group"], "business")   # classified from its description
+        self.assertEqual((ps["26-REZ-04"]["group"], ps["26-REZ-04"]["kind"]), ("other", "Rezoning"))
+        self.assertIn("12.3 acres", ps["26-REZ-04"]["description"])
 
 if __name__ == "__main__":
     unittest.main()
