@@ -99,6 +99,9 @@ def probe(url):
                 for e in evs]
         except Exception as ex:
             rec["events_summary_error"] = str(ex)
+    if "iqm2" in url.lower() and "Calendar.aspx" in url:
+        rec["row_sample"] = [text[max(0, m.start() - 700): m.end() + 900] for m in list(re.finditer(r"Detail_Meeting\.aspx\?ID=", text))[:3]]
+        rec["cancel_sample"] = [text[max(0, m.start() - 900): m.end() + 300] for m in list(re.finditer(r"Cancel", text))[:2]]
     if "GetCalendarMeetings" in url and text.lstrip().startswith("{"):
         try:
             ms = json.loads(text)["d"]
