@@ -1,0 +1,273 @@
+[
+  {
+    "url": "https://data.townofcary.org/api/explore/v2.1/catalog/datasets/developments/records?limit=3",
+    "status": 200,
+    "final_url": "https://data.townofcary.org/api/explore/v2.1/catalog/datasets/developments/records?limit=3",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 15087,
+    "title": null,
+    "links": [
+      "https://cnet/main/laserfiche/searchlaserfiche.cfm?projectnumber=13-SP-041",
+      "https://cnet/main/laserfiche/searchlaserfiche.cfm?projectnumber=13-SP-065-A",
+      "https://cnet/main/laserfiche/searchlaserfiche.cfm?projectnumber=12-SP-027"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "json_head": "{\"total_count\": 11345, \"results\": [{\"applicationname\": \"Green Level Baptist Church\", \"applicationnumber\": \"13-SP-041\", \"applicationdate\": \"2013-08-08\", \"actiondate\": \"2014-01-13\", \"status\": \"Complete\", \"summarydescription\": \"sanitary sewer extension\", \"finalactiondocumenturl\": \"https://carync.box.com/s/9bmc1zd0yqq8vf7ebxqccdcx397l2auw\", \"usegroup\": \"Public/Institutional\", \"usecategory\": \"Religious Assembly\", \"usetype\": \"Religious assembly (all)\", \"reviewtype\": \"New plan\", \"plantier\": null, \"totalunits\": 0.0, \"totalsqft\": 0.0, \"totalacreage\": null, \"geo_point_2d\": {\"lon\": -78.90539911406526, \"lat\": 35.78287221594571}, \"geo_shape\": {\"type\": \"Feature\", \"geometry\": {\"coordinates\": [[[-78.90377847859006, 35.78458309438378], [-78.90378362294378, 35.78397812794795], [-78.90378475575612, 35.78376974195532], [-78.90378476261765, 35.78376397336556], [-78.90379742890968, 35.78204280804517], [-78.90454346230356, 35.78199436178135], [-78.90453070334974, 35.78155810960529], [-78.90470062033444, 35.781545263291804], [-78.90470159869298, 35.781465947618294], [-78.90522722354387, 35.78147140427035], [-78.90741378841122, 35.781493275721566], [-78.90742424100021, 35.78318417501037], [-78.90658712448793, 35.783169114543405], [-78.90636235822778, 35.7831667787747], [-78.90613758250726, 35.78317165332911], [-78.90591368441264, 35.7831837388919], [-78.90572783731132, 35.783195853492735], [-78.90572508586621, 35.7832787731292], [-78.90569944186242, 35.78402144730482], [-78.90580386068741, 35.78402441237967], [-78.90578368813387, 35.78462864618486], [-78.90377847859006, 35.78458309438378]]], \"type\": \"Polygon\"}, \"properties\": {}}, \"idtapplicationurl\": \"https://townofcary.geocivix.com/secure/project/?projectid=74557\", \"salesforceid\": \"a0j3600000DpbcSAAR\", \"salesforceurl\": \"https://carync.lightning.force.com/lightning/r/Development_Review_Activity__c/a0j3600000DpbcSAAR/view\", \"laserficheurl\": \"https://cnet/main/laserfiche/searchlaserfiche.cfm?projectnumber=13-SP-041\", \"globalid\": \"{E9F667A6-7451-4B12-9CA6-0DA6C601D5C5}\", \"created_date\": null, \"last_edited_date\": null}, {\"applicationname\": \"Green Level High School Off-site Road Improvements\", \"applicationnumber\": \"13-SP-065-A\", \"applicationdate\": \"2014-09-11\", \"actiondate\": \"2016-07-22\", \"status\": \"Complete\", \"summarydescription\": \"off-site road improvements\", \"finalactiondocumenturl\": \"https://carync.box.com/s/jygcitj0qum48jxeqwapsllgg92ufxrd\", \"usegroup\": \"Public/Institutional\", \"usecategory\": \"Educational\", \"usetype\": \"School\", \"reviewtype\": \"Revision to previously-approved plan\", \"plantier\": null, \"totalunits\": 0.0, \"totalsqft\": 0.0, \"totalacreage\": null, \"geo_point_2d\": {\"lon\": -78.89830129135625, \"lat\": 35.773467887126216}, \"geo_shape\": {\"type\": \"Feature\", \"geometry\": {\"coordinates\": [[[-78.90247836372446, 35.775895416877574], [-78.90240493695546, 35.77588382085402], [-78.90220234965786, 35.77584976870041], [-78.90208555292568, 35.775848232726474], [-78.90198116575915, 35.775827958642985], [-78.90195197806199, 35.77581"
+  },
+  {
+    "url": "https://data.townofcary.org/api/explore/v2.1/catalog/datasets/rezonings/records?limit=3",
+    "status": 200,
+    "final_url": "https://data.townofcary.org/api/explore/v2.1/catalog/datasets/rezonings/records?limit=3",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 5322,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "json_head": "{\"total_count\": 1659, \"results\": [{\"applicationname\": \"3012 Holly Springs Road Rezoning\", \"applicationnumber\": \"19-REZ-33\", \"applicationdate\": \"2019-12-18\", \"actiondate\": \"2021-12-16\", \"status\": \"Approved\", \"summarydescription\": \"Rezone from Wake County Residential 80 Watershed (R-80W) to Resource Recreation (RR)\", \"finalactiondocumenturl\": \"https://carync.box.com/s/bdyk6vrckmiwoi5bpg4xun5pdg42y618\", \"existingzoning\": null, \"proposedzoning\": \"RR\", \"totalacreage\": 28.09, \"totalunits\": 0, \"totalsqft\": 0, \"geo_shape\": {\"type\": \"Feature\", \"geometry\": {\"coordinates\": [[[-78.75144626003276, 35.72012268433441], [-78.75161301156136, 35.71986868869946], [-78.751679244368, 35.71989766566304], [-78.75234657275334, 35.71886340761157], [-78.7530626379018, 35.71894302948892], [-78.75353205125698, 35.71911633512402], [-78.75371036462504, 35.71882846507212], [-78.75420810679203, 35.71881739733864], [-78.75451404412566, 35.71870212001186], [-78.75458380530418, 35.718677068452806], [-78.75460821046613, 35.71868278362715], [-78.75487122367294, 35.71874427098865], [-78.75510309448184, 35.71879848331838], [-78.7552032527244, 35.71882186425165], [-78.75533941811757, 35.71849451652424], [-78.7553610504925, 35.71844304704504], [-78.75540548096049, 35.7183723918683], [-78.75562889806649, 35.718018256555574], [-78.75574133466722, 35.71801762592478], [-78.75640841642097, 35.71801414035279], [-78.75673897020792, 35.71801241185937], [-78.75695879398124, 35.718011305114175], [-78.75704202159385, 35.71807723838898], [-78.75673485121096, 35.72123700342244], [-78.75671512220897, 35.7214286442936], [-78.75598706436378, 35.721438068352626], [-78.75559109645381, 35.721455934923064], [-78.75554105029794, 35.72062585817561], [-78.7512341227384, 35.7204678635688], [-78.7512765519444, 35.720395356245945], [-78.75137728412959, 35.72023106405912], [-78.75144626003276, 35.72012268433441]]], \"type\": \"Polygon\"}, \"properties\": {}}, \"geo_point_2d\": {\"lon\": -78.7547637378501, \"lat\": 35.719693474815045}, \"salesforceid\": \"a6U0h000000EaOWEA0\", \"salesforceurl\": \"https://carync.lightning.force.com/lightning/r/Rezoning_Submittal__c/a6U0h000000EaOWEA0/view\", \"shape_length\": 5528.1566302874735, \"shape_area\": 1194167.446727463}, {\"applicationname\": \"Lewey Drive Rezoning\", \"applicationnumber\": \"20-REZ-08\", \"applicationdate\": \"2020-07-23\", \"actiondate\": \"2021-11-09\", \"status\": \"Approved\", \"summarydescription\": \"Proposal to rezone to TR-CU to allow a maximum of 32 dwelling units, and limiting uses to detached dwellings, townhouses and neighborhood recreation.\", \"finalactiondocumenturl\": \"https://carync.box.com/s/40ob6rkm7x0inbgvai3qreutjacw78tj\", \"existingzoning\": \"R-40\", \"proposedzoning\": \"TR-CU\", \"totalacreage\": 6.72, \"totalunits\": 40, \"totalsqft\": 0, \"geo_shape\": {\"type\": \"Feature\", \"geometry\": {\"coordinates\": [[[-78.86996303018307, 35.77227802762686], [-78.86995525109597, 35.77208358801106], [-78.86994752104358, 35.77189031748165], [-78.86993981008857, 35.771697574247916], [-78.86992854245572, 35.7714"
+  },
+  {
+    "url": "https://www.carync.gov/mayor-council/agenda-and-minutes-backup-site",
+    "status": 200,
+    "final_url": "https://www.carync.gov/mayor-council/agenda-and-minutes-backup-site",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 94612,
+    "title": "Agenda and Minutes Backup Site | Town of Cary",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "https://carync.maps.arcgis.com/home/index.html",
+      "/connect-engage/calendar",
+      "/services-publications/inspections-permits-6156",
+      "/business-development/neighborhood-meetings",
+      "/mayor-council/agendas-minutes",
+      "/mayor-council/meeting-calendar",
+      "/mayor-council/request-a-meeting-with-a-council-member",
+      "/mayor-council/town-hall-learning-experience",
+      "https://www.carync.gov/mayor-council/agendas-minutes",
+      "https://www.carync.gov/mayor-council/meeting-calendar",
+      "https://www.carync.gov/mayor-council/request-a-meeting-with-a-council-member",
+      "https://www.carync.gov/mayor-council/town-council/district-meetings",
+      "https://www.carync.gov/mayor-council/town-council/watch-meetings-online",
+      "/recreation-enjoyment/advanced-components/misc-pages/list-all-rss-feed"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "2ffb39cfa4a54aceae25df4d36bf7743"
+    ],
+    "snippets": [
+      "-navid=\"6691\" target=\"_self\" >Click2Gov Portal</a></li><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-pay",
+      "ortal</a></li><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-payment\" aria-label=\"Make a Payment\" data-na",
+      "vel1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-payment\" aria-label=\"Make a Payment\" data-navid=\"563\" target=\"_self\" >Make a Payment</a></li><li class=\"meg",
+      "=\"/home/showpublishedimage/15521/636857916968070000\" alt=\"phone@2x\" /> <span>Contact</span> </a> <a href=\"https://carync.maps.arcgis.com/home/index.html\" target=\"_self\" title=\"Maps\"> <img src=\"/home/showpublishedimage/15523/636857916972270000\" alt=\"pin@2x\" /> <span>Maps</span> </a> <a href=\"http://www.facebook.com/caryncgov\""
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-SNYE59256E",
+      "//js.hs-scripts.com/46235791.js",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41",
+      "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
+      "/Project/Contents/Main/mobile_nav_scripts.js",
+      "/Scripts/ScriptBundleVisionFrontend.jsbnd?v=kOLvJxvaRqW88i7Euh3j82_cGDlZ7Nxl6nFvJUmoiz41",
+      "/Scripts/Components/ScriptsFEBundle.jsbnd?v=l8UTOcxy3OwKH7GrKOWKTbkwf3LhHKKLotfyojMtSYk1"
+    ],
+    "iframes": [
+      "//www.googletagmanager.com/ns.html?id=GTM-5T5D4CV4"
+    ],
+    "text_head": "Agenda and Minutes Backup Site | Town of Cary Please enable JavaScript in your browser for a better user experience. Town of Cary Home Menu Search Go Contact & Follow Contact Maps Facebook X YouTube Instagram Home Calendar Shop Home Recreation &amp; Enjoyment About Cary Arts &amp; Culture Bike Cary Downtown Events Facilities Parks, Greenways &amp; Environment Programs &amp; Classes Special Populations Sports Services &amp; Publications All Services 311 911 Budget Fire Garbage, Recycling &amp; Yard Waste Historic Preservation Housing Inspections &amp; Permits Conditional Power Requests Click2Gov Portal Commercial Change of Tenant Make a Payment New to Cary? Parking People with Disabilities Pet Services Plans, Publications &amp; Reports Police Aging Resources Street Maintenance Traffic Engin"
+  },
+  {
+    "url": "https://www.carync.gov/projects-initiatives/project-updates/development-projects",
+    "status": 200,
+    "final_url": "https://www.carync.gov/projects-initiatives/project-updates/development-projects",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 120653,
+    "title": "Development Projects | Town of Cary",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "https://carync.maps.arcgis.com/home/index.html",
+      "/connect-engage/calendar",
+      "/services-publications/inspections-permits-6156",
+      "/business-development/neighborhood-meetings",
+      "/mayor-council/agendas-minutes",
+      "/mayor-council/meeting-calendar",
+      "/mayor-council/request-a-meeting-with-a-council-member",
+      "/mayor-council/town-hall-learning-experience",
+      "/recreation-enjoyment/advanced-components/misc-pages/list-all-rss-feed"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "2ffb39cfa4a54aceae25df4d36bf7743"
+    ],
+    "snippets": [
+      "-navid=\"6691\" target=\"_self\" >Click2Gov Portal</a></li><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-pay",
+      "ortal</a></li><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-payment\" aria-label=\"Make a Payment\" data-na",
+      "vel1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-payment\" aria-label=\"Make a Payment\" data-navid=\"563\" target=\"_self\" >Make a Payment</a></li><li class=\"meg",
+      "=\"/home/showpublishedimage/15521/636857916968070000\" alt=\"phone@2x\" /> <span>Contact</span> </a> <a href=\"https://carync.maps.arcgis.com/home/index.html\" target=\"_self\" title=\"Maps\"> <img src=\"/home/showpublishedimage/15523/636857916972270000\" alt=\"pin@2x\" /> <span>Maps</span> </a> <a href=\"http://www.facebook.com/caryncgov\""
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-SNYE59256E",
+      "//js.hs-scripts.com/46235791.js",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41",
+      "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
+      "/Project/Contents/Main/mobile_nav_scripts.js",
+      "/Scripts/ScriptBundleVisionFrontend.jsbnd?v=kOLvJxvaRqW88i7Euh3j82_cGDlZ7Nxl6nFvJUmoiz41",
+      "/Scripts/Components/ScriptsFEBundle.jsbnd?v=l8UTOcxy3OwKH7GrKOWKTbkwf3LhHKKLotfyojMtSYk1"
+    ],
+    "iframes": [
+      "//www.googletagmanager.com/ns.html?id=GTM-5T5D4CV4"
+    ],
+    "text_head": "Development Projects | Town of Cary Please enable JavaScript in your browser for a better user experience. Town of Cary Home Menu Search Go Contact & Follow Contact Maps Facebook X YouTube Instagram Home Calendar Shop Home Recreation &amp; Enjoyment About Cary Arts &amp; Culture Bike Cary Downtown Events Facilities Parks, Greenways &amp; Environment Programs &amp; Classes Special Populations Sports Services &amp; Publications All Services 311 911 Budget Fire Garbage, Recycling &amp; Yard Waste Historic Preservation Housing Inspections &amp; Permits Conditional Power Requests Click2Gov Portal Commercial Change of Tenant Make a Payment New to Cary? Parking People with Disabilities Pet Services Plans, Publications &amp; Reports Police Aging Resources Street Maintenance Traffic Engineering &am"
+  },
+  {
+    "url": "https://www.carync.gov/connect-engage/transparency/public-hearings/public-hearing-cases",
+    "status": 200,
+    "final_url": "https://www.carync.gov/connect-engage/transparency/public-hearings/public-hearing-cases",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 118497,
+    "title": "Public Hearing Cases | Town of Cary",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "https://carync.maps.arcgis.com/home/index.html",
+      "/connect-engage/calendar",
+      "/services-publications/inspections-permits-6156",
+      "/business-development/neighborhood-meetings",
+      "/mayor-council/agendas-minutes",
+      "/mayor-council/meeting-calendar",
+      "/mayor-council/request-a-meeting-with-a-council-member",
+      "/mayor-council/town-hall-learning-experience",
+      "https://www.carync.gov/connect-engage/calendar",
+      "https://www.carync.gov/connect-engage/town-departments-offices/inspections-permits",
+      "https://www.carync.gov/connect-engage/town-departments-offices/inspections-permits/staff-contacts",
+      "https://www.carync.gov/connect-engage/town-departments-offices/planning-and-development-services/faq/home-occupation/food-truck-permits",
+      "https://www.carync.gov/connect-engage/town-departments-offices/planning-department/political-signs",
+      "https://www.carync.gov/connect-engage/town-departments-offices/planning-and-development-services/faq/temporary-use-permits",
+      "https://www.carync.gov/mayor-council/town-hall-learning-experience",
+      "https://www.carync.gov/connect-engage/transparency/public-hearings/public-hearing-notices/meetings-public-notices-calendar",
+      "/recreation-enjoyment/advanced-components/misc-pages/list-all-rss-feed",
+      "https://carync.maps.arcgis.com/apps/instant/basic/index.html?appid=6b817ebafd304e6bbbbcc8b74f18c398"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "2ffb39cfa4a54aceae25df4d36bf7743",
+      "6b817ebafd304e6bbbbcc8b74f18c398"
+    ],
+    "snippets": [
+      "-navid=\"6691\" target=\"_self\" >Click2Gov Portal</a></li><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-pay",
+      "ortal</a></li><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-payment\" aria-label=\"Make a Payment\" data-na",
+      "vel1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-payment\" aria-label=\"Make a Payment\" data-navid=\"563\" target=\"_self\" >Make a Payment</a></li><li class=\"meg",
+      "=\"/home/showpublishedimage/15521/636857916968070000\" alt=\"phone@2x\" /> <span>Contact</span> </a> <a href=\"https://carync.maps.arcgis.com/home/index.html\" target=\"_self\" title=\"Maps\"> <img src=\"/home/showpublishedimage/15523/636857916972270000\" alt=\"pin@2x\" /> <span>Maps</span> </a> <a href=\"http://www.facebook.com/caryncgov\"",
+      "www.carync.gov/connect-engage/transparency/public-hearings\">public hearing process</a>.&nbsp;</p> <p>&nbsp;</p> <p> <center><iframe src=\"https://carync.maps.arcgis.com/apps/instant/basic/index.html?appid=6b817ebafd304e6bbbbcc8b74f18c398\" width=\"90%\" height=\"450\" frameborder=\"0\" style=\"border:0\" allowfullscreen=\"\">Map iFrames are not supported on this page.</iframe></center> <em><strong></strong></em"
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-SNYE59256E",
+      "//js.hs-scripts.com/46235791.js",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41",
+      "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
+      "/Project/Contents/Main/mobile_nav_scripts.js",
+      "/Scripts/ScriptBundleVisionFrontend.jsbnd?v=kOLvJxvaRqW88i7Euh3j82_cGDlZ7Nxl6nFvJUmoiz41",
+      "/Scripts/Components/ScriptsFEBundle.jsbnd?v=l8UTOcxy3OwKH7GrKOWKTbkwf3LhHKKLotfyojMtSYk1"
+    ],
+    "iframes": [
+      "https://carync.maps.arcgis.com/apps/instant/basic/index.html?appid=6b817ebafd304e6bbbbcc8b74f18c398",
+      "//www.googletagmanager.com/ns.html?id=GTM-5T5D4CV4"
+    ],
+    "text_head": "Public Hearing Cases | Town of Cary Please enable JavaScript in your browser for a better user experience. Town of Cary Home Menu Search Go Contact & Follow Contact Maps Facebook X YouTube Instagram Home Calendar Shop Home Recreation &amp; Enjoyment About Cary Arts &amp; Culture Bike Cary Downtown Events Facilities Parks, Greenways &amp; Environment Programs &amp; Classes Special Populations Sports Services &amp; Publications All Services 311 911 Budget Fire Garbage, Recycling &amp; Yard Waste Historic Preservation Housing Inspections &amp; Permits Conditional Power Requests Click2Gov Portal Commercial Change of Tenant Make a Payment New to Cary? Parking People with Disabilities Pet Services Plans, Publications &amp; Reports Police Aging Resources Street Maintenance Traffic Engineering &am"
+  },
+  {
+    "url": "https://www.carync.gov/mayor-council/town-council/about-town-council/week-at-a-glance-schedule",
+    "status": 200,
+    "final_url": "https://www.carync.gov/mayor-council/town-council/about-town-council/week-at-a-glance-schedule",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 115397,
+    "title": "Schedule at a Glance | Town of Cary",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "https://carync.maps.arcgis.com/home/index.html",
+      "/connect-engage/calendar",
+      "/services-publications/inspections-permits-6156",
+      "/business-development/neighborhood-meetings",
+      "/mayor-council/agendas-minutes",
+      "/mayor-council/meeting-calendar",
+      "/mayor-council/request-a-meeting-with-a-council-member",
+      "/mayor-council/town-hall-learning-experience",
+      "https://www.carync.gov/mayor-council/agendas-minutes",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/citizen-advisory-boards-and-commissions/environmental-advisory-board/current-agenda",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/citizen-advisory-boards-and-commissions/historic-preservation-commission/hpc-minutes",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/citizen-advisory-boards-and-commissions/information-services-advisory-board/current-agenda",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/citizen-advisory-boards-and-commissions/member-electronic-participation-in-meetings",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/citizen-advisory-boards-and-commissions/prcr-advisory-boards/current-agenda",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/citizen-advisory-boards-and-commissions/planning-and-zoning-board/current-work-session-agenda",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/citizen-advisory-boards-and-commissions/planning-and-zoning-board/p-z-board-minutes",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/citizen-advisory-boards-and-commissions/public-art-advisory-board/minutes",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/citizen-advisory-boards-and-commissions/public-electronic-participation-in-meetings",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/council-committees/cary-and-morrisville-joint-issues-committee/agenda-and-minutes",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/council-committees/chatham-county-town-of-cary-joint-issues-committee/minutes",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/council-committees/economic-development-committee/minutes-archive",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/council-committees/economic-development-committee/meeting-schedule",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/council-committees/cary-apex-water-treatment-facility-advisory-committee/minutes",
+      "https://www.carync.gov/mayor-council/boards-commissions-committees/council-committees/western-wake-partners-policy-advisory-committee-pac/agenda-and-minutes",
+      "https://www.carync.gov/mayor-council/meeting-calendar",
+      "https://www.carync.gov/mayor-council/request-a-meeting-with-a-council-member",
+      "https://www.carync.gov/mayor-council/town-council/about-town-council/agendas-and-minutes",
+      "https://www.carync.gov/mayor-council/town-council/district-meetings",
+      "https://www.carync.gov/mayor-council/town-council/watch-meetings-online"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "2ffb39cfa4a54aceae25df4d36bf7743"
+    ],
+    "snippets": [
+      "-navid=\"6691\" target=\"_self\" >Click2Gov Portal</a></li><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-pay",
+      "ortal</a></li><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-payment\" aria-label=\"Make a Payment\" data-na",
+      "vel1\" href=\"/services-publications/commercial-change-of-tenant\" aria-label=\"Commercial Change of Tenant\" data-navid=\"6676\" target=\"_self\" >Commercial Change of Tenant</a></li></ul><ul class=\"megamenu_column\"><li class=\"megamenu_level1\"><a class=\"megamenu_level1\" href=\"/services-publications/make-a-payment\" aria-label=\"Make a Payment\" data-navid=\"563\" target=\"_self\" >Make a Payment</a></li><li class=\"meg",
+      "=\"/home/showpublishedimage/15521/636857916968070000\" alt=\"phone@2x\" /> <span>Contact</span> </a> <a href=\"https://carync.maps.arcgis.com/home/index.html\" target=\"_self\" title=\"Maps\"> <img src=\"/home/showpublishedimage/15523/636857916972270000\" alt=\"pin@2x\" /> <span>Maps</span> </a> <a href=\"http://www.facebook.com/caryncgov\""
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-SNYE59256E",
+      "//js.hs-scripts.com/46235791.js",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41",
+      "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
+      "/Project/Contents/Main/mobile_nav_scripts.js",
+      "/Scripts/ScriptBundleVisionFrontend.jsbnd?v=kOLvJxvaRqW88i7Euh3j82_cGDlZ7Nxl6nFvJUmoiz41",
+      "/Scripts/Components/ScriptsFEBundle.jsbnd?v=l8UTOcxy3OwKH7GrKOWKTbkwf3LhHKKLotfyojMtSYk1"
+    ],
+    "iframes": [
+      "//www.googletagmanager.com/ns.html?id=GTM-5T5D4CV4"
+    ],
+    "text_head": "Schedule at a Glance | Town of Cary Please enable JavaScript in your browser for a better user experience. Town of Cary Home Menu Search Go Contact & Follow Contact Maps Facebook X YouTube Instagram Home Calendar Shop Home Recreation &amp; Enjoyment About Cary Arts &amp; Culture Bike Cary Downtown Events Facilities Parks, Greenways &amp; Environment Programs &amp; Classes Special Populations Sports Services &amp; Publications All Services 311 911 Budget Fire Garbage, Recycling &amp; Yard Waste Historic Preservation Housing Inspections &amp; Permits Conditional Power Requests Click2Gov Portal Commercial Change of Tenant Make a Payment New to Cary? Parking People with Disabilities Pet Services Plans, Publications &amp; Reports Police Aging Resources Street Maintenance Traffic Engineering &am"
+  },
+  {
+    "url": "https://www.carync.gov/Home/Components/Calendar/Event/25493/56",
+    "status": 200,
+    "final_url": "https://www.carync.gov/Home/Components/Calendar/Event/25493/56",
+    "content_type": "text/html",
+    "bytes": 2732,
+    "title": "&nbsp;",
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "raw": "<!DOCTYPE html><html><head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <meta http-equiv=\"refresh\" content=\"5; URL='/Home/Components/Calendar/Event/25493/56?bm-verify=AAQAAAAO_____2I3cb2s6E8_V5dYHGIYBoHE8aTN1uTrqsXbE2a0Ou0R94EQRNcYxyi98BnY0BLIzBMriEop4kYcTxFhDtpS9HD54Se-nuB02npm0M-I5aqDmK7eXDqAoL441pFTE0mfrbow-ncVjyPd1eQQN6xcNG0xw3SWaJglO19i6vkiOk_NfMUo1uYzzFqXdN8O1RPWKhRcPugUC_UFZGfkn5QJNCSQQp9jBRY7qG6Ei4EeGuTQkQbFxQgU_mCQDNw1jGJFMSaFjdicJvYBK0rkgvMe3tlrsUY7dIrky_Y_EYW_IRIn6g'\" /><title>&nbsp;</title><script> var i = 1796272402; var j = i + Number(\"8201\" + \"36006\"); </script> </head> <noscript> <iframe style=\"border: none; height: 100%; width: 100%;\" src=\"\"></iframe></noscript><body style=\"margin:0; height:100vh; display:flex; justify-content:center; align-items:flex-start;\"> <div style=\"position:relative; top:33vh; text-align:center;\"> <div> <p style=\"font-family:sans-serif; font-size:16px; margin-bottom:12px; color:#333;\"> Powered and protected by </p> </div> <div> <img id=\"akam-logo\" src=\"/_sec/akamai-logo.svg\" alt=\"Powered by Akamai\" loading=\"eager\" style=\"width:200px; height:auto;\" /> </div> <div class=\"akamai-privacy\" ><a href=\"https://www.akamai.com/privacy\" target=\"_blank\">Privacy</a> </div> </div> <script> function triggerInterstitialChallenge() {var xhr = new XMLHttpRequest(); xhr.withCredentials = true; xhr.addEventListener(\"loadend\", function() { try { var data = JSON.parse(xhr.responseText); if (data.hasOwnProperty('reload')) { if (data[\"reload\"] == true) { window.location.replace(window.location.href.replace(/[&?]bm-verify=[^#]*/, \"\"));  if(window.location.hash){ window.location.reload(); } } } else if (data.hasOwnProperty('location')) { window.location.replace(data[\"location\"]); } else { window.location.reload(); } } catch (e) { window.location.reload(); }}); xhr.open(\"POST\", \"/_sec/verify?provider=interstitial\", false); xhr.setRequestHeader(\"Content-Type\", \"application/json\"); xhr.send(JSON.stringify({\"bm-verify\": \"AAQAAAAO/////w1hUGvBpdcgvcgXsi+rUJQyjA4+hn8lbbAU8WBGe7vxNdBSIyr+/LWNgYvATtHUPUdgb0Y4CN0j6tz+ByxGfsEFAxfQoTulZKYG2nen2lSuCKa8osvtvpmIjtmbABkDqbSSxo9/jpY0i5Lmv9Xis/DAScjn/izs3WmK9cuYGnpk5HJXDrenm0Q0b8+oYt87Ue4rCEX+Y4w732gqNtEQhjzVPmoU6YZ4B5F+VUxa9xT5Lc5CXQa3UTzJhNZ+q3IMb9/itUp5FV10Mf1YhOg1dlp2DRzj66yMkBs8ZJA3Kc96gHHaQpl3o0yW6AhB7hXpccw=\", \"pow\": j}));} try {if (document.getElementById(\"akam-logo\")) {document.getElementById(\"akam-logo\").onload = function () {requestAnimationFrame(triggerInterstitialChallenge);}; document.getElementById(\"akam-logo\").onerror = triggerInterstitialChallenge;} else {triggerInterstitialChallenge()}} catch(e) {triggerInterstitialChallenge();}</script>  </body> </html>",
+    "iframes": [],
+    "text_head": "&nbsp; Powered and protected by Privacy"
+  }
+]
