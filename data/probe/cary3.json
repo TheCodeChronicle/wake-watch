@@ -1,0 +1,49 @@
+[
+  {
+    "url": "https://www.carync.gov/Citizens/Detail_Meeting.aspx?ID=6039",
+    "status": 404,
+    "final_url": "https://www.carync.gov/Citizens/Detail_Meeting.aspx?ID=6039",
+    "content_type": "",
+    "bytes": 1741,
+    "title": "",
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "text_head": "Oops, the page you are looking for may have been removed, renamed, entered wrong or is temporarily unavailable!"
+  },
+  {
+    "url": "https://carync.minutetraq.com/Citizens/Detail_Meeting.aspx?ID=6039",
+    "status": null,
+    "final_url": "https://carync.minutetraq.com/Citizens/Detail_Meeting.aspx?ID=6039",
+    "content_type": "",
+    "bytes": 35,
+    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+    "url": "https://carync.minutetraq.com/Services/RSS.aspx?Feed=Calendar",
+    "status": null,
+    "final_url": "https://carync.minutetraq.com/Services/RSS.aspx?Feed=Calendar",
+    "content_type": "",
+    "bytes": 35,
+    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+    "url": "https://carync.minutetraq.com/Citizens/Calendar.aspx",
+    "status": null,
+    "final_url": "https://carync.minutetraq.com/Citizens/Calendar.aspx",
+    "content_type": "",
+    "bytes": 35,
+    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+    "url": "https://carync.minutetraq.com/Citizens/default.aspx",
+    "status": null,
+    "final_url": "https://carync.minutetraq.com/Citizens/default.aspx",
+    "content_type": "",
+    "bytes": 35,
+    "error": "URLError: <urlopen error timed out>"
+  }
+]
