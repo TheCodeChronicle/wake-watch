@@ -111,6 +111,7 @@ def probe(url):
         rec["dash_items"] = sorted(set(re.findall(r'"itemId":"([0-9a-f]{32})"', text)))[:20]
     if "calendar.php" in url:
         rec["cal_ctx"] = sorted(set(re.findall(r"""["'`]([^"'`\s]*(?:\.ics|ical|calendar_events|events\.json|getEvents|/rss|feed)[^"'`\s]*)["'`]""", text, re.I)))[:30]
+        rec["gfeed"] = [re.sub(r"\s+", " ", text[max(0, m.start() - 150): m.end() + 300]) for m in list(re.finditer(r"data-google-feed|google-calendar|calendar\.google|apiKey|googleCalendar", text))[:5]]
         rec["cal_inline"] = [re.sub(r"\s+", " ", text[m.start() - 200: m.end() + 400]) for m in list(re.finditer(r"revizeCalendar|calendarSource|eventSources|events:", text))[:4]]
     if "iqm2" in url.lower() and "Calendar.aspx" in url:
         rec["row_sample"] = [text[max(0, m.start() - 700): m.end() + 900] for m in list(re.finditer(r"Detail_Meeting\.aspx\?ID=", text))[:3]]
