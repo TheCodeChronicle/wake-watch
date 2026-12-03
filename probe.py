@@ -109,6 +109,9 @@ def probe(url):
     if "dashboards" in url or ("content/items" in url and "/data" in url):
         rec["dash_layers"] = sorted(set(re.findall(r'https://[^"\\ ]*(?:FeatureServer|MapServer)[^"\\ ]*', text)))[:20]
         rec["dash_items"] = sorted(set(re.findall(r'"itemId":"([0-9a-f]{32})"', text)))[:20]
+    if "calendar.php" in url:
+        rec["cal_ctx"] = sorted(set(re.findall(r"""["'`]([^"'`\s]*(?:\.ics|ical|calendar_events|events\.json|getEvents|/rss|feed)[^"'`\s]*)["'`]""", text, re.I)))[:30]
+        rec["cal_inline"] = [re.sub(r"\s+", " ", text[m.start() - 200: m.end() + 400]) for m in list(re.finditer(r"revizeCalendar|calendarSource|eventSources|events:", text))[:4]]
     if "iqm2" in url.lower() and "Calendar.aspx" in url:
         rec["row_sample"] = [text[max(0, m.start() - 700): m.end() + 900] for m in list(re.finditer(r"Detail_Meeting\.aspx\?ID=", text))[:3]]
         rec["cancel_sample"] = [text[max(0, m.start() - 900): m.end() + 300] for m in list(re.finditer(r"Cancel", text))[:2]]
