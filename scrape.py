@@ -18,6 +18,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta
 from html.parser import HTMLParser
@@ -321,9 +322,17 @@ def fetch(url):
         time.sleep(1.0)
         with _session(root).open(urllib.request.Request(url, headers=headers), timeout=60) as r:
             return r.read()
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        if e.code != 403:
+            raise
+        # some town sites refuse unknown agents: retry as an ordinary browser would
+        req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.read()
 
 
 def pdf_text(pdf_bytes):
