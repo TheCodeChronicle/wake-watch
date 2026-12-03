@@ -99,6 +99,8 @@ def probe(url):
                 for e in evs]
         except Exception as ex:
             rec["events_summary_error"] = str(ex)
+    if "morrisvillenc.gov/Government/Town-Council" in url:
+        rec["agenda_ctx"] = [re.sub(r"\s+", " ", text[max(0, m.start() - 500): m.end() + 200]) for m in list(re.finditer(r"agendas/2026\d{4}a-packet", text))[:4]]
     if "iqm2" in url.lower() and "Calendar.aspx" in url:
         rec["row_sample"] = [text[max(0, m.start() - 700): m.end() + 900] for m in list(re.finditer(r"Detail_Meeting\.aspx\?ID=", text))[:3]]
         rec["cancel_sample"] = [text[max(0, m.start() - 900): m.end() + 300] for m in list(re.finditer(r"Cancel", text))[:2]]
