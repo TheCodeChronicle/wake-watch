@@ -32,6 +32,7 @@ import escribe
 import garnermap
 import devmap
 import hollymap
+import wakeforest
 import opencities
 import raleighmap
 import iqm2
@@ -60,7 +61,7 @@ HS_CASE_RE = re.compile(
     r"\b\d{2}-(?:REZ|SUP|DP|DO|MAS|SP|SD|VAR|CZ|MPA|UDO|DEV|CU|TC)-\d{2,3}(?:-A\d{1,2})?\b", re.I)
 HS_ANNEX_RE = re.compile(r"\bA\d{2}-\d{2}\b")
 # Garner: CZ-25-03, CZ-MP-25-01, SUP-25-02, SP-25-12 ...
-GARNER_CASE_RE = re.compile(r"\b(?:CZ(?:-MP)?|SUP|REZ|SD|SP|VAR|ANX|TA|MP)-\d{2}-\d{2,3}\b", re.I)
+GARNER_CASE_RE = re.compile(r"\b(?:CZ(?:-MP)?|SUP|REZ|RZ|SD|SP|SUB|VAR|ANX|AN|TA|MP|ZMA)-\d{2}-\d{2,3}\b", re.I)
 # Raleigh: Z-41-2026, TCZ-38-2026, AX-1-2024
 RALEIGH_CASE_RE = re.compile(r"\b(?:TCZ|Z|AX)-\d{1,3}-\d{4}\b")
 PIN_RE = re.compile(r"\b\d{10}\b")
@@ -482,6 +483,14 @@ def run_town(slug, today):
             print(f"  {len(listings)} posted agendas")
         except Exception as e:
             print(f"! iqm2 failed: {e}", file=sys.stderr)
+    elif ag["type"] == "wakeforest":
+        try:
+            page = fetch(ag["listing_url"]).decode("utf-8", "replace")
+            listings = wakeforest.packets(page, ag["listing_url"], today,
+                                          (today - timedelta(days=ag.get("lookback_days", 150))).isoformat())
+            print(f"wakeforest: {len(listings)} agendas")
+        except Exception as e:
+            print(f"! wakeforest failed: {e}", file=sys.stderr)
     elif ag["type"] == "opencities":
         try:
             page = fetch(ag["listing_url"]).decode("utf-8", "replace")
@@ -503,6 +512,8 @@ def run_town(slug, today):
             meetings.append({"date": m["date"], "time": m["time"], "title": m["title"], "board": board,
                              "url": m["url"], "canceled": m["canceled"]})
         meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
+    elif mt["type"] == "wakeforest":
+        meetings += wakeforest.upcoming(listings, today)
     elif mt["type"] == "opencities":
         for board, url in mt["events_urls"]:
             try:
@@ -533,7 +544,8 @@ def run_town(slug, today):
                    "apex_arcgis": lambda: apexmap.fetch_projects(),
                    "garner_arcgis": lambda: garnermap.fetch_projects(),
                    "cary_open_data": lambda: carymap.fetch_projects(today),
-                   "raleigh_arcgis": lambda: raleighmap.fetch_projects(today)}.get(pj, lambda: hollymap.fetch_projects(today))()
+                   "raleigh_arcgis": lambda: raleighmap.fetch_projects(today),
+                   "wakeforest_arcgis": lambda: wakeforest.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
         merged, changes = devmap.merge(prev, current, today)
         from collections import Counter
         print(f"development map: {len(current)} projects; groups={dict(Counter(p.get('group') for p in current))}; "

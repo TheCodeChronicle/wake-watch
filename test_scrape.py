@@ -3,6 +3,7 @@ from datetime import date
 
 import apexmap
 import carymap
+import wakeforest
 import opencities
 import raleighmap
 import civicclerk
@@ -647,6 +648,53 @@ class OpenCities(unittest.TestCase):
         nm = opencities.next_meeting(OC_PAGE, "Town Council", "https://u")
         self.assertEqual((nm[0]["date"], nm[0]["time"]), ("2026-12-08", "18:00"))
         self.assertEqual(opencities.next_meeting("nothing", "Town Council", "u"), [])
+
+WF_PAGE = """<a href="/sites/default/files/uploads/agendas/12-1-26_bocwsagenda.pdf">Agenda</a>
+<a href="/sites/default/files/uploads/agendas/12-15-26_bocagenda.pdf">Agenda</a>
+<a href="/sites/default/files/uploads/agendas/1-20-26_bocagenda_0.pdf">Agenda</a>"""
+WF_A = [
+    {"attributes": {"OBJECTID": 1, "development_name": "Via Fortunata Flex", "case_number": "SP-26-30", "status": "Under Review",
+                    "development_type": "Under Review Commercial Developments", "location": "Star Rd.",
+                    "description": "4 non-residential buildings", "geocivix_link": "https://g/1", "created_date": 1781195043000}},
+    {"attributes": {"OBJECTID": 2, "development_name": "Stonegate Ph.1A", "case_number": "N/A", "status": "Active",
+                    "development_type": "Approved Residential Developments", "last_edited_date": 1779814080000}},
+    {"attributes": {"OBJECTID": 3, "development_name": "Done", "status": "Closed", "development_type": "Approved Commercial Developments"}},
+    {"attributes": {"OBJECTID": 4, "development_name": "Taylor Park", "case_number": "SP-25-53", "status": "Active",
+                    "development_type": "Approved Public Developments "}},
+]
+WF_UC = [{"attributes": {"OBJECTID": 7, "development_name": "Stonegate Ph.1A", "Project_Status": "Open", "CreationDate": 1782389668338}},
+         {"attributes": {"OBJECTID": 8, "development_name": "Carolina Chimney", "Project_Status": "Open", "Notes": "Site work, commercial",
+                         "CreationDate": 1782389668338}}]
+WF_PH = [{"attributes": {"OBJECTID": 6, "development_name": "South Forest", "Project_Status": "Closed"}},
+         {"attributes": {"OBJECTID": 9, "development_name": "Skate Park", "Project_Status": "Open", "Notes": "Annexation AN-26-02 expected 9/15."}}]
+
+
+class WakeForest(unittest.TestCase):
+    def test_agenda_links(self):
+        ls = wakeforest.packets(WF_PAGE, "https://www.wakeforestnc.gov/board-commissioners")
+        self.assertEqual([(a["meeting_date"], a["board"]) for a in ls],
+                         [("2026-12-01", "Board of Commissioners Work Session"), ("2026-12-15", "Board of Commissioners"),
+                          ("2026-01-20", "Board of Commissioners")])
+        up = wakeforest.upcoming(ls, date(2026, 12, 3))
+        self.assertEqual([m["date"] for m in up], ["2026-12-15"])
+
+    def test_projects(self):
+        def fetch(u):
+            return {"features": WF_UC if "Under_Construction" in u else WF_PH if "Public_Hearing" in u else WF_A}
+        ps = {p["name"]: p for p in wakeforest.fetch_projects(fetch)}
+        self.assertEqual(sorted(ps), ["Carolina Chimney", "Skate Park", "Stonegate Ph.1A", "Taylor Park", "Via Fortunata Flex"])
+        self.assertEqual((ps["Via Fortunata Flex"]["group"], ps["Via Fortunata Flex"]["status"], ps["Via Fortunata Flex"]["number"]),
+                         ("business", "Proposed", "SP-26-30"))
+        s = ps["Stonegate Ph.1A"]
+        self.assertEqual((s["group"], s["status"], s["number"]), ("homes", "Under Construction", None))
+        self.assertEqual(s["dates"]["construction_start"], "2026-06-25")
+        self.assertEqual((ps["Taylor Park"]["group"], ps["Taylor Park"]["status"]), ("other", "Approved"))
+        self.assertEqual(ps["Carolina Chimney"]["group"], "business")
+        self.assertEqual(ps["Skate Park"]["kind"], "Public hearing")
+
+    def test_wake_forest_case_numbers(self):
+        text = "5. Public Hearings\n  a. RZ-24-03 amend amenity area at 123 Main St\n  b. AN-26-03 South Forest annexation\n"
+        self.assertEqual(sorted(i["case"] for i in scrape.extract_items(text)), ["AN-26-03", "RZ-24-03"])
 
 if __name__ == "__main__":
     unittest.main()

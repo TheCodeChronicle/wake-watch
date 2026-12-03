@@ -1,0 +1,23 @@
+{
+  "slug": "wake-forest",
+  "name": "Wake Forest",
+  "base": "https://www.wakeforestnc.gov",
+  "agendas": {
+    "type": "wakeforest",
+    "listing_url": "https://www.wakeforestnc.gov/board-commissioners",
+    "lookback_days": 150
+  },
+  "meetings": { "type": "wakeforest" },
+  "projects": { "type": "wakeforest_arcgis" },
+  "display": {
+    "agenda_center": "https://www.wakeforestnc.gov/public-meetings-portal",
+    "agenda_note": "Agenda on the town's site",
+    "map_page": "https://www.wakeforestnc.gov/planning/development-review/development-activity-dashboard",
+    "map_label": "Development Activity Dashboard",
+    "contact": "the Wake Forest Planning Department",
+    "meeting_place": "Wake Forest Town Hall, 301 S. Brooks Street",
+    "governing": "Board of Commissioners",
+    "agenda_due": null,
+    "canon": [["work session", "Work Session"], ["commissioners", "Board of Commissioners"], ["planning board", "Planning Board"]]
+  }
+}
