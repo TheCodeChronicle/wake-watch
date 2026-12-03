@@ -1,0 +1,167 @@
+{
+  "agendas": {
+    "wf10-20-26_bocagenda": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wf10-20-26_bocagenda",
+      "items": [],
+      "meeting_date": "2026-10-20",
+      "title": "Board of Commissioners 2026-10-20",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/10-20-26_bocagenda.pdf",
+      "web_checked": true
+    },
+    "wf10-6-26_bocwsagenda": {
+      "baseline": true,
+      "board": "Board of Commissioners Work Session",
+      "first_seen": "2026-12-03",
+      "id": "wf10-6-26_bocwsagenda",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "RZ-24-03",
+          "context": "Other Business 4.1 PUBLIC HEARING on LEGISLATIVE CASE RZ-24-03 , Franklin Street Townes Common Area, a conditional district rezoning filed by Caroline Krause- Iafrate on behalf of Franklin Street Townes, LLC, to rezone",
+          "pins": [
+            "1840571129"
+          ]
+        }
+      ],
+      "meeting_date": "2026-10-06",
+      "title": "Board of Commissioners Work Session 2026-10-06",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/10-6-26_bocwsagenda.pdf",
+      "web_checked": true
+    },
+    "wf11-17-26_bocagenda": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wf11-17-26_bocagenda",
+      "items": [],
+      "meeting_date": "2026-11-17",
+      "title": "Board of Commissioners 2026-11-17",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/11-17-26_bocagenda.pdf",
+      "web_checked": true
+    },
+    "wf11-3-26_bocwsagenda": {
+      "baseline": true,
+      "board": "Board of Commissioners Work Session",
+      "first_seen": "2026-12-03",
+      "id": "wf11-3-26_bocwsagenda",
+      "items": [],
+      "meeting_date": "2026-11-03",
+      "title": "Board of Commissioners Work Session 2026-11-03",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/11-3-26_bocwsagenda.pdf",
+      "web_checked": true
+    },
+    "wf12-1-26_bocwsagenda": {
+      "baseline": true,
+      "board": "Board of Commissioners Work Session",
+      "first_seen": "2026-12-03",
+      "id": "wf12-1-26_bocwsagenda",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TA-24-01",
+          "context": "Presentations 1.1 Presentation of the Town of Wake Forest Vision Zero Initiative Vision Zero Agenda Summary.pdf 1.2 Presentation on LEGISLATIVE CASE TA-24-01 , Repeal of Existing Unified Development Ordinance and Adoption of New Unified Development Ordinance",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-01",
+      "title": "Board of Commissioners Work Session 2026-12-01",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/12-1-26_bocwsagenda.pdf",
+      "web_checked": true
+    },
+    "wf8-18-26_bocagenda": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wf8-18-26_bocagenda",
+      "items": [
+        {
+          "acres": "2.97",
+          "address": "3832 Rogers Road",
+          "case": "AN-25-04",
+          "context": "blic hearing on a contiguous annexation submitted by property owners, Donald Lee Eddins, John Barry Eddins, and Brenda Gail Eddins Denton, located at 3832 Rogers Road being Wake County PIN 1749-88-4789 being approximately 2.97 acres. BOC Agenda Summary.pdf Attachment A - Legal Description AN-25-04 .",
+          "pins": []
+        },
+        {
+          "acres": "8.25",
+          "address": null,
+          "case": "AN-26-02",
+          "context": "ing and certify the sufficiency for a petition requesting contiguous annexation submitted by property owners, Town of Wake Forest, located at 0 Devon Square Boulevard being Wake County PIN 1841-28-1942 being approximately 8.25 acres. BOC Agenda Summary.pdf Attachment A - Legal Description AN-26-02 .",
+          "pins": []
+        },
+        {
+          "acres": "2.98",
+          "address": "3832 Rogers Rd",
+          "case": "RZ-25-03",
+          "context": "Public Hearing on LEGISLATIVE CASE RZ-25-03 , 3832 Rogers Rd Rezoning, a rezoning request filed by Worth Mills, to rezone 2.98 acres located at 3832 Rogers Rd, being Wake County Tax PIN(s) 1749884789,",
+          "pins": [
+            "1749884789"
+          ]
+        }
+      ],
+      "meeting_date": "2026-08-18",
+      "title": "Board of Commissioners 2026-08-18",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/8-18-26_bocagenda.pdf",
+      "web_checked": true
+    },
+    "wf8-4-26_bocwsagenda": {
+      "baseline": true,
+      "board": "Board of Commissioners Work Session",
+      "first_seen": "2026-12-03",
+      "id": "wf8-4-26_bocwsagenda",
+      "items": [
+        {
+          "acres": "2.98",
+          "address": "3832 Rogers Rd",
+          "case": "RZ-25-03",
+          "context": "riendly Community and Action Plan Update Item Summary_Age Friendly Community and Action Plan Update.docx Age Friendly Action Plan Draft_August 2026.pdf 1.4 Presentation on Traffic Calming Policy Update Considerations 080426_BOC_Agenda_Summary_Traffic_Calming.docx 1.5 Presentation of LEGISLATIVE CASE",
+          "pins": [
+            "1749884789"
+          ]
+        }
+      ],
+      "meeting_date": "2026-08-04",
+      "title": "Board of Commissioners Work Session 2026-08-04",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/8-4-26_bocwsagenda.pdf",
+      "web_checked": true
+    },
+    "wf9-1-26_bocwsagenda": {
+      "baseline": true,
+      "board": "Board of Commissioners Work Session",
+      "first_seen": "2026-12-03",
+      "id": "wf9-1-26_bocwsagenda",
+      "items": [],
+      "meeting_date": "2026-09-01",
+      "title": "Board of Commissioners Work Session 2026-09-01",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/9-1-26_bocwsagenda.pdf",
+      "web_checked": true
+    },
+    "wf9-15-26_bocagenda": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wf9-15-26_bocagenda",
+      "items": [
+        {
+          "acres": "8.25",
+          "address": null,
+          "case": "AN-26-02",
+          "context": "Public Hearing on a contiguous annexation submitted by the property owner, Town of Wake Forest, located at 0 Devon Square Boulevard being Wake County PIN 1841281942 being approximately 8.25 acres. BOC Agenda Summary.pdf Attachment A - Legal Description AN-26-02 .pdf September 15, 2026 Wake Forest Bo",
+          "pins": [
+            "1841281942"
+          ]
+        }
+      ],
+      "meeting_date": "2026-09-15",
+      "title": "Board of Commissioners 2026-09-15",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/9-15-26_bocagenda.pdf",
+      "web_checked": true
+    }
+  },
+  "baseline": false,
+  "meetings": []
+}
