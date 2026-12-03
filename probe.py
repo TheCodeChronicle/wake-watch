@@ -106,6 +106,9 @@ def probe(url):
         i = plain.find("Skip to main content")
         rec["text_mid"] = plain[i + 1800: i + 6500]
         rec["event_links"] = sorted(set(re.findall(r"/Events-directory/[^\"'<> ]+", text)))[:40]
+    if "dashboards" in url or ("content/items" in url and "/data" in url):
+        rec["dash_layers"] = sorted(set(re.findall(r'https://[^"\\ ]*(?:FeatureServer|MapServer)[^"\\ ]*', text)))[:20]
+        rec["dash_items"] = sorted(set(re.findall(r'"itemId":"([0-9a-f]{32})"', text)))[:20]
     if "iqm2" in url.lower() and "Calendar.aspx" in url:
         rec["row_sample"] = [text[max(0, m.start() - 700): m.end() + 900] for m in list(re.finditer(r"Detail_Meeting\.aspx\?ID=", text))[:3]]
         rec["cancel_sample"] = [text[max(0, m.start() - 900): m.end() + 300] for m in list(re.finditer(r"Cancel", text))[:2]]
