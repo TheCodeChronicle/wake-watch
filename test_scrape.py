@@ -696,5 +696,17 @@ class WakeForest(unittest.TestCase):
         text = "5. Public Hearings\n  a. RZ-24-03 amend amenity area at 123 Main St\n  b. AN-26-03 South Forest annexation\n"
         self.assertEqual(sorted(i["case"] for i in scrape.extract_items(text)), ["AN-26-03", "RZ-24-03"])
 
+class SectionOrder(unittest.TestCase):
+    def test_stage_then_newest_then_alpha(self):
+        def p(name, status, d=None):
+            return {"name": name, "status": status, "group": "business", "type": "Commercial", "kind": "Commercial",
+                    "dates": {"proposed": d, "approved": None, "construction_start": None, "completed": None},
+                    "description": None, "lat": None, "lon": None, "key": name}
+        ps = [p("Zed Built", "Under Construction", "2025-01-01"), p("Beta Review", "Proposed", "2026-01-01"),
+              p("Alpha Review", "Proposed", None), p("Gamma Review", "Proposed", None), p("Newest Review", "Proposed", "2026-11-01")]
+        html = render.dev_section("x", "T", "s", ps, date(2026, 12, 3))
+        pos = [html.index(n) for n in ("Newest Review", "Beta Review", "Alpha Review", "Gamma Review", "Zed Built")]
+        self.assertEqual(pos, sorted(pos))
+
 if __name__ == "__main__":
     unittest.main()

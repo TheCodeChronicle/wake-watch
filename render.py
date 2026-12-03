@@ -333,7 +333,12 @@ def dev_card(p, today):
 
 
 def dev_section(sec_id, title, sub, projects, today, status_filters=True):
-    projects = sorted(projects, key=lambda p: (last_activity(p), p["name"]), reverse=True)
+    # Coming-soon first: in review, then approved, then building, then finished; newest first within
+    # each stage, then A-Z (projects with no dates keep a stable alphabetical order).
+    order = {"proposed": 0, "approved": 1, "under construction": 2, "completed": 3}
+    projects = sorted(projects, key=lambda p: p["name"].lower())
+    projects.sort(key=last_activity, reverse=True)
+    projects.sort(key=lambda p: order.get(effective_status(p), 4))
     counts = {}
     for p in projects:
         counts[effective_status(p)] = counts.get(effective_status(p), 0) + 1
