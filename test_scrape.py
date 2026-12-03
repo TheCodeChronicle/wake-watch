@@ -3,6 +3,7 @@ from datetime import date
 
 import apexmap
 import carymap
+import raleighmap
 import civicclerk
 import iqm2
 import escribe
@@ -582,6 +583,41 @@ class CaryMap(unittest.TestCase):
         self.assertEqual(ps["26-SP-1000"]["group"], "business")   # classified from its description
         self.assertEqual((ps["26-REZ-04"]["group"], ps["26-REZ-04"]["kind"]), ("other", "Rezoning"))
         self.assertIn("12.3 acres", ps["26-REZ-04"]["description"])
+
+RPLANS = [
+    {"attributes": {"OBJECTID": 1, "plan_name": "QUEST ACADEMY", "plan_number": "ASR-0012-2026", "status": "In Review",
+                    "plan_type": "DSLC - Administrative Site Review [ASR]", "submitted": 1760000000000, "sq_ft_req": 15137,
+                    "units_req": 0, "developer": "WATSON", "major_street": " STRICKLAND RD "},
+     "geometry": {"x": -78.67, "y": 35.9}},
+    {"attributes": {"OBJECTID": 2, "plan_name": "OAK PARK", "plan_number": "SUB-0004-2026", "status": "Approved",
+                    "plan_type": "DSLC - Preliminary Subdivision", "approved": 1765000000000, "lots_req": 30}},
+    {"attributes": {"OBJECTID": 3, "plan_name": "OLD", "plan_number": "X", "status": "Review Expired"}},
+]
+RREZ = [
+    {"attributes": {"OBJECTID": 5, "ZONE_CASE": "Z-41-2026", "Location": "1010 & 1020 St. Albans Dr", "Acres": 2.86,
+                    "PrevZoning": "CX-20-CU", "ZON_REQ": "CX-30-CU", "STATUS": "In Process"}},
+    {"attributes": {"OBJECTID": 6, "ZONE_CASE": "Z-4-2026", "Location": "5750 Louisburg Rd", "STATUS": "Approved",
+                    "StatusDate": 1794916800000}},
+    {"attributes": {"OBJECTID": 7, "ZONE_CASE": "Z-1-2025", "Location": "Old", "STATUS": "Approved", "StatusDate": 1700000000000}},
+]
+
+
+class RaleighMap(unittest.TestCase):
+    def test_projects(self):
+        def fetch(u):
+            return {"features": RREZ if "Rezoning" in u else RPLANS}
+        ps = {p["number"]: p for p in raleighmap.fetch_projects(date(2026, 12, 3), fetch)}
+        self.assertEqual(sorted(ps), ["ASR-0012-2026", "SUB-0004-2026", "Z-4-2026", "Z-41-2026"])
+        q = ps["ASR-0012-2026"]
+        self.assertEqual((q["name"], q["group"], q["status"], q["non_res_sq_ft"]), ("Quest Academy", "business", "Proposed", 15137))
+        self.assertIn("Near Strickland Rd", q["description"])
+        self.assertEqual((ps["SUB-0004-2026"]["group"], ps["SUB-0004-2026"]["status"]), ("homes", "Approved"))
+        self.assertEqual((ps["Z-41-2026"]["group"], ps["Z-41-2026"]["status"]), ("other", "Proposed"))
+        self.assertIn("from CX-20-CU to CX-30-CU", ps["Z-41-2026"]["description"])
+
+    def test_raleigh_case_numbers(self):
+        text = "7. Public Hearings\n  a. Z-41-2026 1010 St. Albans Dr rezoning\n  b. TCZ-38-2026 Trailwood Dr\n"
+        self.assertEqual(sorted(i["case"] for i in scrape.extract_items(text)), ["TCZ-38-2026", "Z-41-2026"])
 
 if __name__ == "__main__":
     unittest.main()
