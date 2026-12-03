@@ -8,6 +8,9 @@ on:
       urls:
         description: "space-separated URLs to probe"
         required: true
+      text:
+        description: "set to 1 to save extracted agenda text instead of a page probe"
+        required: false
       post_body:
         description: "optional JSON body: POST it to every URL"
         required: false
@@ -18,12 +21,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: sudo apt-get install -y poppler-utils
       - name: Probe
         env:
           SLUG: ${{ inputs.slug }}
           URLS: ${{ inputs.urls }}
           POST_BODY: ${{ inputs.post_body }}
-        run: python3 probe.py "$SLUG" $URLS
+          TEXT: ${{ inputs.text }}
+        run: python3 $( [ -n "$TEXT" ] && echo probe_text.py || echo probe.py ) "$SLUG" $URLS
       - name: Commit results
         env:
           SLUG: ${{ inputs.slug }}
