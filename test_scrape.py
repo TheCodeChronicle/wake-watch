@@ -619,5 +619,16 @@ class RaleighMap(unittest.TestCase):
         text = "7. Public Hearings\n  a. Z-41-2026 1010 St. Albans Dr rezoning\n  b. TCZ-38-2026 Trailwood Dr\n"
         self.assertEqual(sorted(i["case"] for i in scrape.extract_items(text)), ["TCZ-38-2026", "Z-41-2026"])
 
+class WebAgendaFallback(unittest.TestCase):
+    def test_uses_web_agenda_when_file_has_no_cases(self):
+        pages = {"pdf": b"%PDF-cover sheet only", "web": b"<html><body><p>5. Public Hearings</p><p>Z-41-2026 1010 St. Albans Dr</p></body></html>"}
+        fetch = lambda u: pages["web" if "Agenda=Agenda" in u else "pdf"]
+        text_fn = lambda b: b.decode() if not b.startswith(b"%PDF") else "cover"
+        state = {"agendas": {"x": {}}}
+        new = scrape.update(state, [{"id": "a", "board": "City Council", "meeting_date": "2026-12-01", "title": "t",
+                                     "url": "https://p/FileStream.ashx?DocumentId=1", "alt_url": "https://p/Meeting.aspx?Agenda=Agenda"}],
+                            date(2026, 12, 3), fetch, scrape.pdf_text if False else (lambda b: scrape.pdf_text(b) if not b.startswith(b"%PDF") else "cover"))
+        self.assertEqual([i["case"] for i in new[0]["items"]], ["Z-41-2026"])
+
 if __name__ == "__main__":
     unittest.main()

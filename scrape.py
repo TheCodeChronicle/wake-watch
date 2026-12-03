@@ -365,7 +365,10 @@ def update(state, listings, today, fetch_fn=fetch, text_fn=pdf_text):
     first_run = not state["agendas"]
     new = []
     for a in listings:
-        if a["id"] in state["agendas"]:
+        old = state["agendas"].get(a["id"])
+        # an agenda read before with no cases gets one retry through its web page
+        recheck = bool(old and not old.get("items") and a.get("alt_url") and not old.get("web_checked"))
+        if old and not recheck:
             continue
         if len(new) >= MAX_PDFS_PER_RUN:
             break
@@ -383,8 +386,17 @@ def update(state, listings, today, fetch_fn=fetch, text_fn=pdf_text):
             continue
         a = dict(a)
         a["items"] = extract_items(text)
-        a["first_seen"] = today.isoformat()
-        a["baseline"] = first_run  # initial import never shows a "new" badge
+        if not a["items"] and a.get("alt_url"):
+            # the PDF may be only a cover sheet: the web version of the agenda lists every item
+            try:
+                more = extract_items(text_fn(fetch_fn(a["alt_url"])))
+                if more:
+                    a["items"] = more
+            except Exception as e:
+                print(f"  ! could not read {a['alt_url']}: {e}", file=sys.stderr)
+        a["first_seen"] = old["first_seen"] if old else today.isoformat()
+        a["baseline"] = old["baseline"] if old else first_run  # initial import never shows a "new" badge
+        a["web_checked"] = True
         state["agendas"][a["id"]] = a
         new.append(a)
     return new
