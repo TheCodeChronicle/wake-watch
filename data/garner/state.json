@@ -1,5 +1,221 @@
 {
   "agendas": {
+    "es074ad730-1a8a-4535-920c-213bfe2224a6": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=074ad730-1a8a-4535-920c-213bfe2224a6&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Planning Commission",
+      "first_seen": "2026-12-03",
+      "id": "es074ad730-1a8a-4535-920c-213bfe2224a6",
+      "items": [
+        {
+          "acres": "27.17",
+          "address": null,
+          "case": "CZ-MP-25-004",
+          "context": "Tier 2 Conditional Rezoning Request # CZ-MP-25-004 , Enclave at Meadowbrook",
+          "pins": []
+        },
+        {
+          "acres": "3.75",
+          "address": null,
+          "case": "CZ-MP-26-003",
+          "context": "Tier 2 Conditional Rezoning Request # CZ-MP-26-003 , Cencar Properties Zoning Amendment",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-12",
+      "title": "Planning Commission 2026-10-12",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=4130"
+    },
+    "es228838ad-f6b7-4587-b380-4d0a9f6d6603": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=228838ad-f6b7-4587-b380-4d0a9f6d6603&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Work Session",
+      "first_seen": "2026-12-03",
+      "id": "es228838ad-f6b7-4587-b380-4d0a9f6d6603",
+      "items": [
+        {
+          "acres": "38.98",
+          "address": "6301 Jones Sausage Rd",
+          "case": "CZ-MP-26-004",
+          "context": "g request (GZ-26-001) submitted by Sarah Van Every, McAdams Co., on behalf of the Wake County Board of Education to rezone 38.98 acres from Light Industrial (LI) to Residential 2 (R2). The property is located at 6301 Jones Sausage Rd. and may be otherwise identified as a portion of Wake County PIN 1",
+          "pins": [
+            "1721303343"
+          ]
+        }
+      ],
+      "meeting_date": "2026-08-25",
+      "title": "Town Council Work Session 2026-08-25",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3523"
+    },
+    "es2f6246d4-d815-4077-8e92-563b34b23879": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=2f6246d4-d815-4077-8e92-563b34b23879&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Regular Meeting",
+      "first_seen": "2026-12-03",
+      "id": "es2f6246d4-d815-4077-8e92-563b34b23879",
+      "items": [
+        {
+          "acres": "3.68",
+          "address": "1591 Timber Drive",
+          "case": "ANX-25-021",
+          "context": ", Ordinance.pdf Sponsor(s): Alex Bone, GIS Analyst and Jeff Triezenberg, Planning Director Voluntary contiguous annexation petition ( ANX-25-021 ) to bring 3.68 +/- acres, plus 1.87 +/- acres of adjacent right-of-way into the corporate limits of the Town of Garner. The property is generally located ",
+          "pins": []
+        },
+        {
+          "acres": "41.61",
+          "address": "1306 Creech Road",
+          "case": "ANX-26-009",
+          "context": "Voluntary Contiguous Annexation Petition # ANX-26-009 , 1306 Creech Road Homes",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-01",
+      "title": "Town Council Regular Meeting 2026-09-01",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3572"
+    },
+    "es618ae24e-6f80-4ca2-97e3-6ac531c7a1ca": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=618ae24e-6f80-4ca2-97e3-6ac531c7a1ca&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Nominations Committee",
+      "first_seen": "2026-12-03",
+      "id": "es618ae24e-6f80-4ca2-97e3-6ac531c7a1ca",
+      "items": [],
+      "meeting_date": "2026-08-06",
+      "title": "Town Council Nominations Committee 2026-08-06",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3421"
+    },
+    "es648b0699-172b-4b42-859f-033b3ab80330": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=648b0699-172b-4b42-859f-033b3ab80330&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-03",
+      "id": "es648b0699-172b-4b42-859f-033b3ab80330",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR-26-007",
+          "context": "New/Old Business 4.1 VAR-26-007 AllTech Wiring Building Buffer",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-29",
+      "title": "Board of Adjustment 2026-10-29",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=4406"
+    },
+    "es6abb592d-0a75-427d-bef5-c386cd4b1534": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=6abb592d-0a75-427d-bef5-c386cd4b1534&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Regular Meeting",
+      "first_seen": "2026-12-03",
+      "id": "es6abb592d-0a75-427d-bef5-c386cd4b1534",
+      "items": [
+        {
+          "acres": "5.516",
+          "address": "1500 Timber Drive",
+          "case": "ANX-26-005",
+          "context": "Voluntary Contiguous Annexation Petition # ANX-26-005 , 1500 Timber Drive East",
+          "pins": []
+        },
+        {
+          "acres": "38.299",
+          "address": null,
+          "case": "ANX-26-014",
+          "context": "Voluntary Contiguous Annexation Petition # ANX-26-014 , Cohen",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "CZ-MP-26-005",
+          "context": "taff will present a brief presentation followed by the applicant and other persons who wish to comment on the item will be recognized to speak. Council requests groups of individuals with the same position to designate a representative to speak for the group. Each member of the public wishing to spe",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-22",
+      "title": "Town Council Regular Meeting 2026-10-22",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=4321"
+    },
+    "es6d3b9e29-768a-422f-a1bd-3c74153b69ac": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=6d3b9e29-768a-422f-a1bd-3c74153b69ac&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Work Session",
+      "first_seen": "2026-12-03",
+      "id": "es6d3b9e29-768a-422f-a1bd-3c74153b69ac",
+      "items": [
+        {
+          "acres": "7.67",
+          "address": "227 Weston Road",
+          "case": "CZ-MP-25-001",
+          "context": "CZ-MP-25-001 , Proffered Zoning Conditions.pdf Sponsor(s): Julian Griffee, Senior Planner This request is to rezone 7.67 acres located at 227 Weston Road to Residential 8 -Conditio",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-27",
+      "title": "Town Council Work Session 2026-10-27",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=4396"
+    },
+    "es71844bf5-b740-4c65-a6dd-593e0e31ac84": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=71844bf5-b740-4c65-a6dd-593e0e31ac84&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Regular Meeting",
+      "first_seen": "2026-12-03",
+      "id": "es71844bf5-b740-4c65-a6dd-593e0e31ac84",
+      "items": [
+        {
+          "acres": "0.634",
+          "address": "4917 Guy Road",
+          "case": "ANX-26-004",
+          "context": ", Resolution to Set Public Hearing.pdf Sponsor(s): Alex Bone, GIS Analyst and Jeff Triezenberg, Planning Director Voluntary contiguous annexation petition ( ANX-26-004 ) submitted by Josh Bunn to bring 0.634 +/- acres into the corporate limits of the Town of Garner. The property is generally located",
+          "pins": []
+        },
+        {
+          "acres": "1.09",
+          "address": "5005 Old Stage Road",
+          "case": "ANX-26-010",
+          "context": ", Resolution to Set Public Hearing.pdf Sponsor(s): Alex Bone, GIS Analyst and Jeff Triezenberg, Planning Director Voluntary contiguous annexation petition ( ANX-26-010 ) submitted by Sarah Van Every, McAdams Company, to bring 1.09 +/- acres into the corporate limits of the Town of Garner. The proper",
+          "pins": []
+        },
+        {
+          "acres": "1.022",
+          "address": "905 Creech Road",
+          "case": "ANX-26-011",
+          "context": "Voluntary Satellite Annexation Petition # ANX-26-011 , 905 Creech Road",
+          "pins": []
+        },
+        {
+          "acres": "31.24",
+          "address": "7615 Ten Ten Road",
+          "case": "CZ-26-002",
+          "context": "Tier 1 Conditional Rezoning Request # CZ-26-002 , 7615 Ten Ten Road",
+          "pins": [
+            "0689883918",
+            "0689889232"
+          ]
+        },
+        {
+          "acres": "27.17",
+          "address": null,
+          "case": "CZ-MP-25-004",
+          "context": "to the Planning Commission for review and recommendation. 1.2 Tier 2 Conditional Rezoning Request # CZ-MP-25-004 , Enclave at Meadowbrook",
+          "pins": []
+        },
+        {
+          "acres": "3.75",
+          "address": "101 High Hope Lane",
+          "case": "CZ-MP-26-003",
+          "context": "neering to rezone approximately 3.75 +/- acres from Light Industrial (LI C271) Conditional to Light Industrial (LI C328) Conditional. The site is located at 0 E Garner Road, 0 High Hope Lane, and 101 High Hope Lane, which may be further identified as Wake County PINs 1721311279, 1721312494, and 1721",
+          "pins": [
+            "1721311279",
+            "1721312494",
+            "1721313154"
+          ]
+        }
+      ],
+      "meeting_date": "2026-09-15",
+      "title": "Town Council Regular Meeting 2026-09-15",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3931"
+    },
     "es85829e3f-1150-49ab-a112-b5d77b93a5e8": {
       "baseline": true,
       "board": "Town Council Special Meeting",
@@ -9,6 +225,393 @@
       "meeting_date": "2026-10-13",
       "title": "Town Council Special Meeting 2026-10-13",
       "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=85829e3f-1150-49ab-a112-b5d77b93a5e8&Agenda=Agenda&lang=English"
+    },
+    "es8f07773c-2119-4fdf-ab1a-fed4318be1e7": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=8f07773c-2119-4fdf-ab1a-fed4318be1e7&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Nominations Committee",
+      "first_seen": "2026-12-03",
+      "id": "es8f07773c-2119-4fdf-ab1a-fed4318be1e7",
+      "items": [],
+      "meeting_date": "2026-08-12",
+      "title": "Town Council Nominations Committee 2026-08-12",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3438"
+    },
+    "esa2d04f4f-7fc8-48f4-b56f-66b9c21eb74b": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=a2d04f4f-7fc8-48f4-b56f-66b9c21eb74b&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Regular Meeting",
+      "first_seen": "2026-12-03",
+      "id": "esa2d04f4f-7fc8-48f4-b56f-66b9c21eb74b",
+      "items": [
+        {
+          "acres": "5.516",
+          "address": "1500 Timber Drive",
+          "case": "ANX-26-005",
+          "context": "ill present a brief presentation followed by the applicant and other persons who wish to comment on the item will be recognized to speak. Council requests groups of individuals with the same position to designate a representative to speak for the group. Each member of the public wishing to speak wil",
+          "pins": []
+        },
+        {
+          "acres": "3.334",
+          "address": "1500 Timber Drive",
+          "case": "ANX-26-014",
+          "context": "cres (one parcel co nsisting of 3.334 +/- acres, and an additional 2.182 +/- acres in right-of-way), into the corporate limits of the Town of Garner. The property is generally located at 1500 Timber Drive East and may otherwise be identified as Wake County PIN(s) 1720642044 . Proposed Action: Adopt ",
+          "pins": [
+            "1720642044"
+          ]
+        },
+        {
+          "acres": "38.299",
+          "address": null,
+          "case": "CZ-MP-25-005",
+          "context": ") submitted by Sarah Van Every, McAdams Company, to bring 38.299 +/- acres into the corporate limits of the Town of Garner. The property is generally located at 0 Creech Road and may be otherwise identified as Wake County PIN 1712907464. Proposed Action: Adopt Ordinance (2026) 5411. 1.3 Tier 2 Condi",
+          "pins": [
+            "1712907464"
+          ]
+        },
+        {
+          "acres": "28.50",
+          "address": "7615 Ten Ten Road",
+          "case": "CZ-MP-26-006",
+          "context": "Tier 2 Conditional Rezoning Request # CZ-MP-26-006 , 7615 Ten Ten Road",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-17",
+      "title": "Town Council Regular Meeting 2026-11-17",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=5025"
+    },
+    "esa646cde3-490b-4d34-8175-1236674c402d": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=a646cde3-490b-4d34-8175-1236674c402d&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Regular Meeting",
+      "first_seen": "2026-12-03",
+      "id": "esa646cde3-490b-4d34-8175-1236674c402d",
+      "items": [
+        {
+          "acres": "3.75",
+          "address": "101 High Hope Lane",
+          "case": "CZ-MP-23-01",
+          "context": "y Jon Frazier of FLM Engineering to rezone 3.75 +/- acres from Light Industrial (LI C271) Conditional to Light Industrial (LI C328) Conditional. The site is located at 0 E Garner Road, 0 High Hope Lane, and 101 High Hope Lane, which may be further identified as Wake County PINs 1721311279, 172131249",
+          "pins": [
+            "1721311279",
+            "1721312494",
+            "1721313154"
+          ]
+        },
+        {
+          "acres": "27.17",
+          "address": "8125 Hebron Church Road",
+          "case": "CZ-MP-25-004",
+          "context": "GARNER NC 27529-9169 Page 200 8117 & 8125 Hebron Church Road Rezoning 8/5/26 Neighborhood Meeting Summary On August 5, 2026, the applicant held a second neighborhood meeting to discuss CZ-MP-25-004 . The meeting was held at the Omega Multipurpose Center, located at 1004 Vandora Springs Road, Garner,",
+          "pins": [
+            "1629652446",
+            "1629643858"
+          ]
+        },
+        {
+          "acres": "3.75",
+          "address": null,
+          "case": "CZ-MP-26-003",
+          "context": "Tier 2 Conditional Rezoning Request # CZ-MP-26-003 , Cencar Properties Page 120 Sponsor(s): JaMya Ryans, Planner I Tier 2 conditional district rezoning request (",
+          "pins": [
+            "1721313154"
+          ]
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "MP-19-02",
+          "context": "s Subdivision; Small-Lot Single Family Residential; Townhomes Development in the area includes recent approvals/active construction sites: \u2022 SB-24-005: Homestead at Bryan Farms, Under Construction. The project consists of the construction of 158 Single-family Detached residential units and 98 Townho",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "MP-26-003",
+          "context": "Page 135 Page 136 Page 137 CZ- MP-26-003 , CENCAR PROPERTIES ZONING AMENDMENT ATTACHMENT: STAFF CONSISTENCY REVIEW ITEM DETAIL Chapter 2: Framework Maps and Crosswalks Consistency Section Strong Modest",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP-20-02",
+          "context": "ime Warner Cable Southeast; LI-C, Vacant West: R4-C, Ashlyn Subdivision; R2, Large-lot Single Family Residential; NMX-C, Direct Distributors Development in the area includes recent approvals/active construction sites: \u2022 GZ-26-001: E Garner Middle Expansion, Under Review; The project is proposing to ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP-23-17",
+          "context": ", Dougher Light Industrial along with the associated Site Plan # SP-23-17 , Dougher Properties Shell Building, to permit flex space and other light industrial, manufacturing, warehousing, and transportation uses not listed. The previously approved rezoning consisted of 24 o",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP-25-006",
+          "context": ": Morris and Associates, Under Construction and Under Review; The Site Plan Modification was approved in 2025. A portion of the 11.66-acre site is currently under review for a proposed warehouse expansion on its northern side. \u2022 SP-25-006 : Bank of America, Under Construction. The project consists o",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP-25-007",
+          "context": ": Bank of America, Under Construction. The project consists of the construction of a 4,622-square-foot financial institution with drive-up ATMs on a 1.10-acre outparcel located at the southwest corner of the White Oak NE development. \u2022 SP-25-007 : White Oak NE - Restaurant, Under Construction. The p",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP-26-012",
+          "context": ", M25-001/ SP-26-012 : Morris and Associates, Under Construction and Under Review; The Site Plan Modification was approved in 2025. A portion of the 11.66-acre site is currently under review for a pr",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-03",
+      "title": "Town Council Regular Meeting 2026-11-03",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=4683"
+    },
+    "esafc7ac91-753f-4e09-89ea-e2a9793c8c4f": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=afc7ac91-753f-4e09-89ea-e2a9793c8c4f&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Work Session",
+      "first_seen": "2026-12-03",
+      "id": "esafc7ac91-753f-4e09-89ea-e2a9793c8c4f",
+      "items": [
+        {
+          "acres": "55.80",
+          "address": null,
+          "case": "CZ-MP-25-005",
+          "context": "lowed by the applicant and other persons who wish to comment on the item will be recognized to speak. Council requests groups of individuals with the same position to designate a representative to speak for the group. Each member of the public wishing to speak will be limited to three (3) minutes. 1",
+          "pins": [
+            "1731001788",
+            "1731005354",
+            "1730091757"
+          ]
+        },
+        {
+          "acres": "2.19",
+          "address": "2201 Salt Hill Road",
+          "case": "CZ-MP-26-002",
+          "context": "Development Previews Sponsor(s): Jeff Triezenberg, Planning Director and Erin Joseph, Assistant Planning Director Development Previews 1.1 Development Preview - Primrose School Page 3 Sponsor(s): JaMya Ryans, Planner I Tier 2 conditional rezoning request ( CZ-MP-26-002 ) submitted by Jay Taylor, Tar",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "CZ-MP-26-005",
+          "context": "DRAFT: Tier 2 Conditional Rezoning Request # CZ-MP-26-005 , Garner Innovation Park Sponsor(s): Erin Joseph, Assistant Planning Director and Jeff Triezenberg, Planning Director Tier 2 conditional district rezoning request submitted by Jack",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "7408 Fayetteville Road",
+          "case": "CZ-MP-26-007",
+          "context": "Joseph, AICP, CZO; Assistant Planning Director SUBJECT: November Development Activity Map Update This memo summarizes the projects added to the Development Activity Map since October 15. Please note that this list includes all submittals received through November 12 to ensure alignment with Council ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "101 Vandora Springs Road",
+          "case": "SUP-26-002",
+          "context": "All persons wishing to testify or provide comments must sign up with the Town Clerk and be sworn in prior to testifying or submitting written comments. The staff report will be offered as evidence in the case and will be accepted into the record unless an objection is raised by the applicant or anot",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-24",
+      "title": "Town Council Work Session 2026-11-24",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=5190"
+    },
+    "esbdb49ba0-7172-4f3f-829d-851f0f891c08": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=bdb49ba0-7172-4f3f-829d-851f0f891c08&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Regular Meeting",
+      "first_seen": "2026-12-03",
+      "id": "esbdb49ba0-7172-4f3f-829d-851f0f891c08",
+      "items": [
+        {
+          "acres": "55.80",
+          "address": null,
+          "case": "CZ-MP-25-005",
+          "context": "aff will present a brief presentation followed by the applicant and other persons who wish to comment on the item will be recognized to speak. Council requests groups of individuals with the same position to designate a representative to speak for the group. Each member of the public wishing to spea",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-01",
+      "title": "Town Council Regular Meeting 2026-12-01",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=5334"
+    },
+    "esc41bd22a-5ad9-4e31-9c53-9e6fc5c8ae63": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=c41bd22a-5ad9-4e31-9c53-9e6fc5c8ae63&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Special Meeting",
+      "first_seen": "2026-12-03",
+      "id": "esc41bd22a-5ad9-4e31-9c53-9e6fc5c8ae63",
+      "items": [],
+      "meeting_date": "2026-10-27",
+      "title": "Town Council Special Meeting 2026-10-27",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=4439"
+    },
+    "esc7f3de44-7506-439b-bfa6-3ef94eb226e1": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=c7f3de44-7506-439b-bfa6-3ef94eb226e1&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-03",
+      "id": "esc7f3de44-7506-439b-bfa6-3ef94eb226e1",
+      "items": [
+        {
+          "acres": null,
+          "address": "4710 Fayetteville Road",
+          "case": "VAR-26-006",
+          "context": "tyMap.pdf Appeal of Decision submitted by James P. Cauley, III to accept the current conditions of the property - including site grading, fence construction, and vehicle storage use - as existing non-conformities. The property is located at 0 & 4710 Fayetteville Road and can further be identified as",
+          "pins": [
+            "1701156642",
+            "1701156795"
+          ]
+        }
+      ],
+      "meeting_date": "2026-08-27",
+      "title": "Board of Adjustment 2026-08-27",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3561"
+    },
+    "esd842b1e5-0011-4727-8c70-9cb3f4a1bfb0": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=d842b1e5-0011-4727-8c70-9cb3f4a1bfb0&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Planning Commission",
+      "first_seen": "2026-12-03",
+      "id": "esd842b1e5-0011-4727-8c70-9cb3f4a1bfb0",
+      "items": [
+        {
+          "acres": "77.76",
+          "address": null,
+          "case": "CZ-MP-26-005",
+          "context": "Tier 2 Conditional Rezoning Request # CZ-MP-26-005 , Garner Innovation Park",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-09",
+      "title": "Planning Commission 2026-11-09",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=4833"
+    },
+    "esd8e4e2ad-f756-4d36-95cc-3a1dd72ea8ff": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=d8e4e2ad-f756-4d36-95cc-3a1dd72ea8ff&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Regular Meeting",
+      "first_seen": "2026-12-03",
+      "id": "esd8e4e2ad-f756-4d36-95cc-3a1dd72ea8ff",
+      "items": [
+        {
+          "acres": "3.68",
+          "address": "1591 Timber Drive",
+          "case": "ANX-25-021",
+          "context": "Resolution to Set Public Hearing.pdf Sponsor(s): Alex Bone, GIS Analyst and Jeff Triezenberg, Planning Director Voluntary contiguous annexation petition ( ANX-25-021 ) to bring 3.68 +/- acres, plus 1.87 +/- acres of adjacent right-of-way into the corporate limits of the Town of Garner. The property ",
+          "pins": []
+        },
+        {
+          "acres": "2.24",
+          "address": null,
+          "case": "ANX-26-006",
+          "context": "ill present a brief presentation followed by the applicant and other persons who wish to comment on the item will be recognized to speak. Council requests groups of individuals with the same position to designate a representative to speak for the group. Each member of the public wishing to speak wil",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-18",
+      "title": "Town Council Regular Meeting 2026-08-18",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3452"
+    },
+    "ese0da893a-94db-4dad-96a1-9899e3d8d444": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=e0da893a-94db-4dad-96a1-9899e3d8d444&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Regular Meeting",
+      "first_seen": "2026-12-03",
+      "id": "ese0da893a-94db-4dad-96a1-9899e3d8d444",
+      "items": [
+        {
+          "acres": "1.022",
+          "address": "905 Creech Road",
+          "case": "ANX-26-004",
+          "context": ") submitted by Dallas Springer to bring 1.022 +/- acres into the corporate limits of the Town of Garner. The property is generally located at 905 Creech Road, and may be otherwise identified as Wake County PIN 1711871734. Proposed Action: Adopt Ordinance (2026) 5404. 1.4 Voluntary Contiguous Annexat",
+          "pins": [
+            "1711871734"
+          ]
+        },
+        {
+          "acres": "1.09",
+          "address": "5005 Old Stage Rd",
+          "case": "ANX-26-009",
+          "context": ") submitted by Sarah Van Every, McAdams Company, to bring 1.09 +/- acres into the corporate limits of the Town of Garner. The property is generally located at 5005 Old Stage Rd; and may be otherwise identified as Wake County PIN #(s) 1701148256. Proposed Action: Approve Ordinance (2026) 5405. 1.2 Vo",
+          "pins": [
+            "1701148256"
+          ]
+        },
+        {
+          "acres": "1.09",
+          "address": "5005 Old Stage Rd",
+          "case": "ANX-26-010",
+          "context": "Ordinance.pdf Sponsor(s): Alex Bone, GIS Analyst and Jeff Triezenberg, Planning Director Voluntary contiguous annexation petition ( ANX-26-010 ) submitted by Sarah Van Every, McAdams Company, to bring 1.09 +/- acres into the corporate limits of the Town of Garner. The property is generally located a",
+          "pins": []
+        },
+        {
+          "acres": "1.022",
+          "address": "1306 Creech Road",
+          "case": "ANX-26-011",
+          "context": "s of the Town of Garner. The property is generally located at 0, 1100, 1108, 1306 Creech Road, and 101, 103, 105 Jewell Street, and may be otherwise be identified as Wake County PIN #(s) 1711886546, 1711886207, 1711887268, 1711888266, 1711896388, 1711992165, and 1711889254. Proposed Action: Approve ",
+          "pins": [
+            "1711886546",
+            "1711886207",
+            "1711887268",
+            "1711888266",
+            "1711896388",
+            "1711992165",
+            "1711889254"
+          ]
+        }
+      ],
+      "meeting_date": "2026-10-06",
+      "title": "Town Council Regular Meeting 2026-10-06",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=4209"
+    },
+    "ese7ef64f8-9295-4b95-9282-f6e4d1f21f82": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=e7ef64f8-9295-4b95-9282-f6e4d1f21f82&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Special Meeting",
+      "first_seen": "2026-12-03",
+      "id": "ese7ef64f8-9295-4b95-9282-f6e4d1f21f82",
+      "items": [],
+      "meeting_date": "2026-08-25",
+      "title": "Town Council Special Meeting 2026-08-25",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3516"
+    },
+    "esecb90319-385b-4b08-b8c3-9e1bf293e60b": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=ecb90319-385b-4b08-b8c3-9e1bf293e60b&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Town Council Work Session",
+      "first_seen": "2026-12-03",
+      "id": "esecb90319-385b-4b08-b8c3-9e1bf293e60b",
+      "items": [],
+      "meeting_date": "2026-09-29",
+      "title": "Town Council Work Session 2026-09-29",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3922"
+    },
+    "esf269c574-7d4c-4ca3-9e13-91519e2d8490": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=f269c574-7d4c-4ca3-9e13-91519e2d8490&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-03",
+      "id": "esf269c574-7d4c-4ca3-9e13-91519e2d8490",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR-26-007",
+          "context": "New/Old Business 4.1 Continuation of Case # VAR-26-007 Alltech Wiring Building Buffer from October 29th, 2026 Meeting",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-03",
+      "title": "Board of Adjustment 2026-12-03",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=5268"
     },
     "esfc999a50-32f7-4265-b487-594995147b17": {
       "baseline": true,
