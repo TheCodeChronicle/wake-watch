@@ -109,9 +109,13 @@ def probe(url):
     if "dashboards" in url or ("content/items" in url and "/data" in url):
         rec["dash_layers"] = sorted(set(re.findall(r'https://[^"\\ ]*(?:FeatureServer|MapServer)[^"\\ ]*', text)))[:20]
         rec["dash_items"] = sorted(set(re.findall(r'"itemId":"([0-9a-f]{32})"', text)))[:20]
+    if "agendas___minutes" in url:
+        rec["agenda_scripts"] = [re.sub(r"\s+", " ", m.group(0))[:600] for m in re.finditer(r"(?is)<script(?![^>]*src)[^>]*>.*?</script>", text) if re.search(r"agenda|document|fetch|ajax|json", m.group(0), re.I)][:6]
+        rec["agenda_ctx"] = [re.sub(r"\s+", " ", text[m.start() - 200: m.end() + 400]) for m in list(re.finditer(r"(?i)2026|Agenda Packet|\.pdf", text))[:4]]
     if "calendar.php" in url:
         rec["cal_ctx"] = sorted(set(re.findall(r"""["'`]([^"'`\s]*(?:\.ics|ical|calendar_events|events\.json|getEvents|/rss|feed)[^"'`\s]*)["'`]""", text, re.I)))[:30]
         rec["gfeed"] = [re.sub(r"\s+", " ", text[max(0, m.start() - 150): m.end() + 300]) for m in list(re.finditer(r"data-google-feed|google-calendar|calendar\.google|apiKey|googleCalendar", text))[:5]]
+        rec["gids"] = sorted(set(re.findall(r"[A-Za-z0-9_.\-]+@(?:group\.calendar\.google\.com|gmail\.com)|AIza[0-9A-Za-z_\-]{30,}|https://[^\"' ]*calendar[^\"' ]*google[^\"' ]*", text)))[:10]
         rec["gcalls"] = re.findall(r"addGoogleFeed\([^)]*\)", text)[:5]
         rec["cal_inline"] = [re.sub(r"\s+", " ", text[m.start() - 200: m.end() + 400]) for m in list(re.finditer(r"revizeCalendar|calendarSource|eventSources|events:", text))[:4]]
     if "iqm2" in url.lower() and "Calendar.aspx" in url:
