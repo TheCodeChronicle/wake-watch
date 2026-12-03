@@ -1,5 +1,321 @@
 {
-  "agendas": {},
+  "agendas": {
+    "wd174": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd174",
+      "items": [
+        {
+          "acres": "19.64",
+          "address": null,
+          "case": "A26-02",
+          "context": "A26-02 : Resolution Directing the Clerk to Investigate a Contiguous Annexation for Approximately 19.64 Acres, PIN: 1784855822, Located at 0 Old Zebulon Road Staff Contact: Bryan Coates",
+          "pins": [
+            "1784855822"
+          ]
+        },
+        {
+          "acres": "13.59",
+          "address": "2201 Wendell Boulevard",
+          "case": "A26-03",
+          "context": "A26-03 : Resolution Directing the Clerk to Investigate a Non-contiguous Annexation for Approximately 13.59 Acres, PIN: 1784070642, Located at 2201 Wendell Boulevard Staff Contact: Bryan Coates",
+          "pins": [
+            "1784070642"
+          ]
+        },
+        {
+          "acres": "1.51",
+          "address": null,
+          "case": "A26-04",
+          "context": "A26-04 : Resolution Directing the Clerk to Investigate a Contiguous Annexation for Approximately 1.51 Acres (0.71 Acres + .80 Acres), PINs: 1784256467, 1784258327, Located at 2680 & 2690 Wendell Boul",
+          "pins": [
+            "1784256467",
+            "1784258327"
+          ]
+        }
+      ],
+      "meeting_date": "2026-07-14",
+      "title": "Board of Commissioners 2026-07-14",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=174",
+      "web_checked": true
+    },
+    "wd175": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd175",
+      "items": [],
+      "meeting_date": "2026-07-14",
+      "title": "Board of Commissioners 2026-07-14",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=175",
+      "web_checked": true
+    },
+    "wd176": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd176",
+      "items": [
+        {
+          "acres": "6.28",
+          "address": null,
+          "case": "A25-03",
+          "context": "A25-03 : Certificate of Sufficiency and Resolution Fixing the Date of a Public Hearing for a Contiguous Annexation for Approximately 6.28 Acres, PIN: 1773979663, Located at 0 Wendell Falls Parkway",
+          "pins": [
+            "1773979663"
+          ]
+        }
+      ],
+      "meeting_date": "2026-08-11",
+      "title": "Board of Commissioners 2026-08-11",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=176",
+      "web_checked": true
+    },
+    "wd177": {
+      "baseline": true,
+      "board": "Downtown Development Committee",
+      "first_seen": "2026-12-03",
+      "id": "wd177",
+      "items": [],
+      "meeting_date": "2026-08-18",
+      "title": "Downtown Development Committee 2026-08-18",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=177",
+      "web_checked": true
+    },
+    "wd178": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd178",
+      "items": [
+        {
+          "acres": "6.25",
+          "address": null,
+          "case": "A25-03",
+          "context": "Public Hearing to Annex ( A25-03 ) and Rezone (CD25-02) Approximately +/- 6.25 Acres from Rural Agricultural (RA) to Neighborhood Center Conditional District (NC-CD) to Create Jake May Mixed-Use Development Phase 2 Staff",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-25",
+      "title": "Board of Commissioners 2026-08-25",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=178",
+      "web_checked": true
+    },
+    "wd179": {
+      "baseline": true,
+      "board": "Downtown Development Committee",
+      "first_seen": "2026-12-03",
+      "id": "wd179",
+      "items": [],
+      "meeting_date": "2026-08-27",
+      "title": "Downtown Development Committee 2026-08-27",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=179",
+      "web_checked": true
+    },
+    "wd180": {
+      "baseline": true,
+      "board": "Appearance Commission",
+      "first_seen": "2026-12-03",
+      "id": "wd180",
+      "items": [],
+      "meeting_date": "2026-09-09",
+      "title": "Appearance Commission 2026-09-09",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=180",
+      "web_checked": true
+    },
+    "wd181": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd181",
+      "items": [],
+      "meeting_date": "2026-09-15",
+      "title": "Board of Commissioners 2026-09-15",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=181",
+      "web_checked": true
+    },
+    "wd182": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-03",
+      "id": "wd182",
+      "items": [],
+      "meeting_date": "2026-09-16",
+      "title": "Planning Board 2026-09-16",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=182",
+      "web_checked": true
+    },
+    "wd183": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd183",
+      "items": [],
+      "meeting_date": "2026-09-29",
+      "title": "Board of Commissioners 2026-09-29",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=183",
+      "web_checked": true
+    },
+    "wd184": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd184",
+      "items": [],
+      "meeting_date": "2026-09-29",
+      "title": "Board of Commissioners 2026-09-29",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=184",
+      "web_checked": true
+    },
+    "wd185": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-03",
+      "id": "wd185",
+      "items": [],
+      "meeting_date": "2026-09-30",
+      "title": "Planning Board 2026-09-30",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=185",
+      "web_checked": true
+    },
+    "wd186": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd186",
+      "items": [
+        {
+          "acres": "50",
+          "address": "1116 Grady Ray Road",
+          "case": "A26-07",
+          "context": "A26-07 : Resolution Directing the Clerk to Investigate a Non-contiguous Annexation for Approximately 50 Acres, PINs: 1775203905 and 1775103747, Located at 1108 and 1116 Grady Ray Road Staff Conta",
+          "pins": [
+            "1775203905",
+            "1775103747"
+          ]
+        },
+        {
+          "acres": "98.98",
+          "address": null,
+          "case": "A26-08",
+          "context": "A26-08 : Resolution Directing the Clerk to Investigate a Non-contiguous Annexation for Approximately 98.98 Acres, PINs: 1764892847, 1764882347, 1764885346, 1765912271 Located at 933, 929 and 921 Thre",
+          "pins": [
+            "1764892847",
+            "1764882347",
+            "1764885346",
+            "1765912271"
+          ]
+        }
+      ],
+      "meeting_date": "2026-10-13",
+      "title": "Board of Commissioners 2026-10-13",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=186",
+      "web_checked": true
+    },
+    "wd187": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-03",
+      "id": "wd187",
+      "items": [],
+      "meeting_date": "2026-11-23",
+      "title": "Planning Board 2026-11-23",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=187",
+      "web_checked": true
+    },
+    "wd188": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-03",
+      "id": "wd188",
+      "items": [],
+      "meeting_date": "2026-11-23",
+      "title": "Planning Board 2026-11-23",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=188",
+      "web_checked": true
+    },
+    "wd189": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd189",
+      "items": [
+        {
+          "acres": "1.51",
+          "address": "2690 Wendell Boulevard",
+          "case": "A26-04",
+          "context": "Public Hearing to Annex ( A26-04 ) and Rezone (R26-03) 1.51 Acres Located at 2680 and 2690 Wendell Boulevard from Rural Agricultural (RA) to Corridor Mixed Use (CMX) Staff Contact: Jeannine Ngwira",
+          "pins": []
+        },
+        {
+          "acres": "0.94",
+          "address": "621 Wendell Falls Parkway",
+          "case": "A26-11",
+          "context": "Certificate of Sufficiency and Resolution Fixing the Date of a Public Hearing for a Contiguous Annexation ( A26-11 ) for Approximately 0.94 Acres, PIN: 1783375789, located at 621 Wendell Falls Parkway Staff Contact: Bryan Coates Planning Director bcoates@towno",
+          "pins": [
+            "1783375789"
+          ]
+        }
+      ],
+      "meeting_date": "2026-11-25",
+      "title": "Board of Commissioners 2026-11-25",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=189",
+      "web_checked": true
+    },
+    "wd190": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd190",
+      "items": [
+        {
+          "acres": "0.94",
+          "address": "621 Wendell Falls Parkway",
+          "case": "A26-11",
+          "context": "Public Hearing for a Contiguous Annexation ( A26-11 ) of Approximately 0.94 Acres, PIN: 1783375789, Located at 621 Wendell Falls Parkway Staff Contact: Bryan Coates Planning Director bcoates@t",
+          "pins": [
+            "1783375789"
+          ]
+        }
+      ],
+      "meeting_date": "2026-11-25",
+      "title": "Board of Commissioners 2026-11-25",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=190",
+      "web_checked": true
+    },
+    "wd191": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-03",
+      "id": "wd191",
+      "items": [
+        {
+          "acres": "1.51",
+          "address": null,
+          "case": "A26-04",
+          "context": "A26-04 : Certificate of Sufficiency and Resolution Fixing the Date of a Public Hearing for a Contiguous Annexation for Approximately 1.51 Acres (0.71 Acres + .80 Acres), PINs: 1784256467, 1784258327,",
+          "pins": [
+            "1784256467",
+            "1784258327"
+          ]
+        },
+        {
+          "acres": "0.94",
+          "address": "621 Wendell Falls Parkway",
+          "case": "A26-11",
+          "context": "A26-11 : Resolution Directing the Clerk to Investigate a Contiguous Annexation for Approximately 0.94 Acres, PIN: 1783375789, Located at 621 Wendell Falls Parkway Staff Contact: Bryan Coates",
+          "pins": [
+            "1783375789"
+          ]
+        }
+      ],
+      "meeting_date": "2026-11-25",
+      "title": "Board of Commissioners 2026-11-25",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=191",
+      "web_checked": true
+    }
+  },
   "baseline": false,
   "meetings": []
 }
