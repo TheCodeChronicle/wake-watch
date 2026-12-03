@@ -288,6 +288,7 @@ def collect_meetings(cfg, today, fetch_fn=None):
 # ---------------------------------------------------------------- network
 
 
+COMPAT_UA = "Mozilla/5.0 (compatible; wake-watch-probe/0.1)"
 BROWSER_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
               "Chrome/124.0 Safari/537.36")
 
@@ -322,17 +323,18 @@ def fetch(url):
         time.sleep(1.0)
         with _session(root).open(urllib.request.Request(url, headers=headers), timeout=60) as r:
             return r.read()
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return r.read()
-    except urllib.error.HTTPError as e:
-        if e.code != 403:
-            raise
-        # some town sites refuse unknown agents: retry as an ordinary browser would
-        req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9"})
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return r.read()
+    last = None
+    # some town sites refuse unknown agents (403); try a "compatible" agent, then a full browser one
+    for headers in ({"User-Agent": UA}, {"User-Agent": COMPAT_UA, "Accept": "*/*"},
+                    {"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9"}):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 403:
+                raise
+            last = e
+    raise last
 
 
 def pdf_text(pdf_bytes):
