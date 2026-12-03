@@ -75,7 +75,8 @@ def listings(meetings, base, categories):
             continue
         day, _ = when(m)
         out.append({"id": f"es{m['ID']}", "board": board(m), "meeting_date": day,
-                    "title": f"{board(m)} {day}", "url": base + d["Url"]})
+                    "title": f"{board(m)} {day}", "url": base + d["Url"],
+                    "alt_url": f"{base}/Meeting.aspx?Id={m['ID']}&Agenda=Agenda&lang=English"})
     return out
 
 
