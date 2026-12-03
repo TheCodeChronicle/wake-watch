@@ -1,5 +1,114 @@
 {
-  "agendas": {},
+  "agendas": {
+    "oc20260811a-packet-1": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-03",
+      "id": "oc20260811a-packet-1",
+      "items": [],
+      "meeting_date": "2026-08-11",
+      "title": "Town Council 2026-08-11",
+      "url": "https://www.morrisvillenc.gov/files/assets/town/v/1/admin/agendas/20260811a-packet-1.pdf",
+      "web_checked": true
+    },
+    "oc20260822a-packet": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-03",
+      "id": "oc20260822a-packet",
+      "items": [],
+      "meeting_date": "2026-08-22",
+      "title": "Town Council 2026-08-22",
+      "url": "https://www.morrisvillenc.gov/files/assets/town/v/1/admin/agendas/20260822a-packet.pdf",
+      "web_checked": true
+    },
+    "oc20260825a-packet": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-03",
+      "id": "oc20260825a-packet",
+      "items": [],
+      "meeting_date": "2026-08-25",
+      "title": "Town Council 2026-08-25",
+      "url": "https://www.morrisvillenc.gov/files/assets/town/v/1/admin/agendas/20260825a-packet.pdf",
+      "web_checked": true
+    },
+    "oc20260827a-packet": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-03",
+      "id": "oc20260827a-packet",
+      "items": [],
+      "meeting_date": "2026-08-27",
+      "title": "Town Council 2026-08-27",
+      "url": "https://www.morrisvillenc.gov/files/assets/town/v/1/admin/agendas/20260827a-packet.pdf",
+      "web_checked": true
+    },
+    "oc20260908a-packet": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-03",
+      "id": "oc20260908a-packet",
+      "items": [],
+      "meeting_date": "2026-09-08",
+      "title": "Town Council 2026-09-08",
+      "url": "https://www.morrisvillenc.gov/files/assets/town/v/1/admin/agendas/20260908a-packet.pdf",
+      "web_checked": true
+    },
+    "oc20260910a-packet": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-03",
+      "id": "oc20260910a-packet",
+      "items": [],
+      "meeting_date": "2026-09-10",
+      "title": "Town Council 2026-09-10",
+      "url": "https://www.morrisvillenc.gov/files/assets/town/v/1/admin/agendas/20260910a-packet.pdf",
+      "web_checked": true
+    },
+    "oc20261013a-packet_1": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-03",
+      "id": "oc20261013a-packet_1",
+      "items": [],
+      "meeting_date": "2026-10-13",
+      "title": "Town Council 2026-10-13",
+      "url": "https://www.morrisvillenc.gov/files/assets/town/v/1/admin/agendas/20261013a-packet_1.pdf",
+      "web_checked": true
+    },
+    "oc20261015a-packet": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-03",
+      "id": "oc20261015a-packet",
+      "items": [],
+      "meeting_date": "2026-10-15",
+      "title": "Town Council 2026-10-15",
+      "url": "https://www.morrisvillenc.gov/files/assets/town/v/1/admin/agendas/20261015a-packet.pdf",
+      "web_checked": true
+    },
+    "oc20261027a-packet": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-03",
+      "id": "oc20261027a-packet",
+      "items": [],
+      "meeting_date": "2026-10-27",
+      "title": "Town Council 2026-10-27",
+      "url": "https://www.morrisvillenc.gov/files/assets/town/v/1/admin/agendas/20261027a-packet.pdf",
+      "web_checked": true
+    }
+  },
   "baseline": false,
-  "meetings": []
+  "meetings": [
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2026-12-08",
+      "time": "18:00",
+      "title": "Town Council",
+      "url": "https://www.morrisvillenc.gov/Events-directory/Council-Meeting"
+    }
+  ]
 }
