@@ -102,6 +102,13 @@ def probe(url):
     if "iqm2" in url.lower() and "Calendar.aspx" in url:
         rec["row_sample"] = [text[max(0, m.start() - 700): m.end() + 900] for m in list(re.finditer(r"Detail_Meeting\.aspx\?ID=", text))[:3]]
         rec["cancel_sample"] = [text[max(0, m.start() - 900): m.end() + 300] for m in list(re.finditer(r"Cancel", text))[:2]]
+    if "rest/services" in url and "f=json" in url and text.lstrip().startswith("{"):
+        try:
+            svc = json.loads(text).get("services", [])
+            rec["service_names"] = [f"{s['name']}|{s['type']}" for s in svc if any(
+                k in s["name"].lower() for k in ("develop", "rezon", "plan", "permit", "case", "zoning", "sr_", "site", "subdiv", "annex"))]
+        except Exception as ex:
+            rec["service_names_error"] = str(ex)
     if "GetCalendarMeetings" in url and text.lstrip().startswith("{"):
         try:
             ms = json.loads(text)["d"]
