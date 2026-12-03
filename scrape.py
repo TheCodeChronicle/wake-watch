@@ -314,6 +314,21 @@ def _session(root):
 def fetch(url):
     """GET a URL. eSCRIBE's file server refuses bots (403), so it gets a browser-style request
     with a session cookie, a Referer and a short pause between files."""
+    if "granicus.com/AgendaViewer" in url:
+        # the viewer redirects to an S3 host whose certificate doesn't match; ask S3 by path instead
+        class _Stop(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, *a, **k):
+                return None
+        try:
+            with urllib.request.build_opener(_Stop).open(urllib.request.Request(url, headers={"User-Agent": BROWSER_UA}), timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            loc = e.headers.get("Location") if e.code in (301, 302, 303, 307, 308) else None
+            if not loc:
+                raise
+            loc = re.sub(r"^https?://([A-Za-z0-9_.\-]+?)\.s3\.amazonaws\.com/", r"https://s3.amazonaws.com/\1/", loc)
+            with urllib.request.urlopen(urllib.request.Request(loc, headers={"User-Agent": BROWSER_UA}), timeout=90) as r:
+                return r.read()
     if "iqm2.com" in url:
         req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
         with urllib.request.urlopen(req, timeout=90) as r:
