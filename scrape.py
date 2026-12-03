@@ -31,6 +31,7 @@ import escribe
 import garnermap
 import devmap
 import hollymap
+import opencities
 import raleighmap
 import iqm2
 import carymap
@@ -470,6 +471,14 @@ def run_town(slug, today):
             print(f"  {len(listings)} posted agendas")
         except Exception as e:
             print(f"! iqm2 failed: {e}", file=sys.stderr)
+    elif ag["type"] == "opencities":
+        try:
+            page = fetch(ag["listing_url"]).decode("utf-8", "replace")
+            listings = opencities.packets(page, ag["listing_url"], ag["board"],
+                                          (today - timedelta(days=ag.get("lookback_days", 150))).isoformat())
+            print(f"opencities: {len(listings)} agenda packets")
+        except Exception as e:
+            print(f"! opencities failed: {e}", file=sys.stderr)
     new = update(state, listings, today)
     state["baseline"] = False
 
@@ -483,6 +492,12 @@ def run_town(slug, today):
             meetings.append({"date": m["date"], "time": m["time"], "title": m["title"], "board": board,
                              "url": m["url"], "canceled": m["canceled"]})
         meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
+    elif mt["type"] == "opencities":
+        for board, url in mt["events_urls"]:
+            try:
+                meetings += opencities.next_meeting(fetch(url).decode("utf-8", "replace"), board, url)
+            except Exception as e:
+                print(f"! events page failed {url}: {e}", file=sys.stderr)
     elif mt["type"] == "iqm2" and events is not None:
         for m in iqm2.upcoming(events, ag["portal"], ag["boards"], today):
             meetings.append({**m, "board": canon_board(m["title"]) or m["title"]})
@@ -501,6 +516,8 @@ def run_town(slug, today):
     prev = json.loads(proj_path.read_text()) if proj_path.exists() else {}
     try:
         pj = town["projects"]["type"]
+        if pj == "none":  # this town has no machine-readable development map
+            raise StopIteration
         current = {"fuquay_arcgis": lambda: devmap.fetch_projects(),
                    "apex_arcgis": lambda: apexmap.fetch_projects(),
                    "garner_arcgis": lambda: garnermap.fetch_projects(),
@@ -512,6 +529,9 @@ def run_town(slug, today):
               f"statuses={dict(Counter(p['status'] for p in current))}")
         for e in changes:
             print(f"  change: {e}")
+    except StopIteration:
+        print("no development map for this town")
+        merged = prev
     except Exception as e:
         print(f"! development map failed: {e}", file=sys.stderr)
         merged = prev

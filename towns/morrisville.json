@@ -1,0 +1,27 @@
+{
+  "slug": "morrisville",
+  "name": "Morrisville",
+  "base": "https://www.morrisvillenc.gov",
+  "agendas": {
+    "type": "opencities",
+    "listing_url": "https://www.morrisvillenc.gov/Government/Town-Council-Advisory-Committee-Meetings",
+    "board": "Town Council",
+    "lookback_days": 150
+  },
+  "meetings": {
+    "type": "opencities",
+    "events_urls": [["Town Council", "https://www.morrisvillenc.gov/Events-directory/Council-Meeting"]]
+  },
+  "projects": { "type": "none" },
+  "display": {
+    "agenda_center": "https://www.morrisvillenc.gov/Government/Town-Council-Advisory-Committee-Meetings",
+    "agenda_note": "Agenda on the town's site",
+    "map_page": "https://www.morrisvillenc.gov/Our-Community/Business-Development/Development-Information",
+    "map_label": "Development Information page",
+    "contact": "the Morrisville Planning Department",
+    "meeting_place": "Morrisville Town Hall, 100 Town Hall Drive",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [["town council", "Town Council"], ["planning board", "Planning Board"]]
+  }
+}

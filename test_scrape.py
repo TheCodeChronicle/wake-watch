@@ -3,6 +3,7 @@ from datetime import date
 
 import apexmap
 import carymap
+import opencities
 import raleighmap
 import civicclerk
 import iqm2
@@ -629,6 +630,23 @@ class WebAgendaFallback(unittest.TestCase):
                                      "url": "https://p/FileStream.ashx?DocumentId=1", "alt_url": "https://p/Meeting.aspx?Agenda=Agenda"}],
                             date(2026, 12, 3), fetch, scrape.pdf_text if False else (lambda b: scrape.pdf_text(b) if not b.startswith(b"%PDF") else "cover"))
         self.assertEqual([i["case"] for i in new[0]["items"]], ["Z-41-2026"])
+
+OC_PAGE = """<h2>Past Council Meeting Agendas (3 Months)</h2>
+<p><a title="x" href="/files/assets/town/v/1/admin/agendas/20260811a-packet-1.pdf" class="document ext-pdf"><i aria-hidden="true"></i>Agenda Packet - August 11, 2026<span class="file-info">(PDF,&nbsp;27MB)</span></a></p>
+<p><a href="/files/assets/town/v/1/admin/agendas/august-22-supporting-document-budget-breakdown.xlsx" class="document ext-xlsx"><i></i>August 22 Supporting Document</a></p>
+<p><a href="/files/assets/town/v/1/admin/agendas/20261027a-packet.pdf"><i aria-hidden="true"></i>Agenda Packet - October 27, 2026</a></p>
+<div>Town Council Meeting Next date:&nbsp;Tuesday, December 08, 2026 | 06:00 PM to 10:00 PM The Morrisville Town Council</div>"""
+
+
+class OpenCities(unittest.TestCase):
+    def test_packets_and_next_meeting(self):
+        ps = opencities.packets(OC_PAGE, "https://www.morrisvillenc.gov/Government/x", "Town Council", "2026-09-01")
+        self.assertEqual([(p["meeting_date"], p["url"]) for p in ps],
+                         [("2026-10-27", "https://www.morrisvillenc.gov/files/assets/town/v/1/admin/agendas/20261027a-packet.pdf")])
+        self.assertEqual(len(opencities.packets(OC_PAGE, "https://www.morrisvillenc.gov/", "Town Council")), 2)
+        nm = opencities.next_meeting(OC_PAGE, "Town Council", "https://u")
+        self.assertEqual((nm[0]["date"], nm[0]["time"]), ("2026-12-08", "18:00"))
+        self.assertEqual(opencities.next_meeting("nothing", "Town Council", "u"), [])
 
 if __name__ == "__main__":
     unittest.main()
