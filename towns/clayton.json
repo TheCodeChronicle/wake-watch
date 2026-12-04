@@ -1,0 +1,46 @@
+{
+  "slug": "clayton",
+  "name": "Clayton",
+  "county": "Johnston",
+  "base": "https://townofclaytonnc.org",
+  "agendas": {
+    "type": "civicclerk",
+    "tenant": "claytonnc",
+    "categories": [
+      "Town Council",
+      "Planning Board",
+      "Board of Adjustment"
+    ],
+    "lookback_days": 120,
+    "lookahead_days": 120
+  },
+  "meetings": {
+    "type": "civicclerk"
+  },
+  "projects": {
+    "type": "clayton_arcgis"
+  },
+  "display": {
+    "agenda_center": "https://claytonnc.portal.civicclerk.com/",
+    "map_page": "https://townofclaytonnc.org/238",
+    "map_label": "Active Development Map",
+    "contact": "the Clayton Planning Department",
+    "meeting_place": "Clayton Town Hall, 111 E. Second Street",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [
+      [
+        "town council",
+        "Town Council"
+      ],
+      [
+        "planning board",
+        "Planning Board"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ]
+    ]
+  }
+}

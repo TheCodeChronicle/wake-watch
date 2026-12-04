@@ -37,6 +37,7 @@ import wendellmap
 import knightdalemap
 import zebulonmap
 import rolesvillemap
+import claytonmap
 import opencities
 import raleighmap
 import iqm2
@@ -68,6 +69,7 @@ HS_ANNEX_RE = re.compile(r"\bA\d{2}-\d{2}\b")
 GARNER_CASE_RE = re.compile(r"\b(?:CZ(?:-MP)?|SUP|REZ|RZ|SD|SP|SUB|VAR|ANX|AN|TA|MP|ZMA)-\d{2}-\d{2,3}\b", re.I)
 # Raleigh: Z-41-2026, TCZ-38-2026, AX-1-2024
 ROLESVILLE_CASE_RE = re.compile(r"\b(?:MA|ANX|SUP|SP|PR|CD|FP)\s?\d{2}-\d{2}\b")
+CLAYTON_CASE_RE = re.compile(r"\b20\d{2}-\d{1,3}-[A-Z]{2,5}\b")
 RALEIGH_CASE_RE = re.compile(r"\b(?:TCZ|Z|AX)-\d{1,3}-\d{4}\b")
 PIN_RE = re.compile(r"\b\d{10}\b")
 # Agenda item markers at line start: "4.A:", "a.", "7."
@@ -166,7 +168,7 @@ def extract_items(text):
     found = []
     for m in CASE_RE.finditer(text):
         found.append((m, f"{m.group(1).upper()} {m.group(2)}-{int(m.group(3)):02d}"))
-    for rx in (HS_CASE_RE, HS_ANNEX_RE, GARNER_CASE_RE, RALEIGH_CASE_RE):
+    for rx in (HS_CASE_RE, HS_ANNEX_RE, GARNER_CASE_RE, RALEIGH_CASE_RE, CLAYTON_CASE_RE):
         found += [(m, m.group(0).upper()) for m in rx.finditer(text)]
     found += [(m, re.sub(r"^([A-Z]+)\s?", r"\1 ", m.group(0))) for m in ROLESVILLE_CASE_RE.finditer(text)]
     found.sort(key=lambda mc: mc[0].start())
@@ -579,7 +581,8 @@ def run_town(slug, today):
                    "wendell_arcgis": lambda: wendellmap.fetch_projects(),
                    "knightdale_arcgis": lambda: knightdalemap.fetch_projects(),
                    "zebulon_arcgis": lambda: zebulonmap.fetch_projects(),
-                   "rolesville_arcgis": lambda: rolesvillemap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
+                   "rolesville_arcgis": lambda: rolesvillemap.fetch_projects(),
+                   "clayton_arcgis": lambda: claytonmap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
         merged, changes = devmap.merge(prev, current, today)
         from collections import Counter
         print(f"development map: {len(current)} projects; groups={dict(Counter(p.get('group') for p in current))}; "

@@ -8,6 +8,7 @@ import wendellmap
 import knightdalemap
 import zebulonmap
 import rolesvillemap
+import claytonmap
 import opencities
 import raleighmap
 import civicclerk
@@ -766,6 +767,25 @@ class Rolesville(unittest.TestCase):
     def test_case_numbers(self):
         items = scrape.extract_items("Item 5. Public hearing MA21-05 for 100 Main St. Item 6. SUP 20-02 Wallbrook")
         self.assertEqual(sorted(i["case"] for i in items), ["MA 21-05", "SUP 20-02"])
+
+class Clayton(unittest.TestCase):
+    def test_projects(self):
+        def f(i, n, st, ty, **k):
+            return {"attributes": {"OBJECTID": i, "Development_Name": n, "Status": st, "Development_Type": ty, "Permit_ID": f"2025-{i}-SP",
+                                   "Submittal_Date": "2025-06-12", "Approved_Date": k.get("ap"), "Description": k.get("d")},
+                    "geometry": {"rings": [[[-78.4, 35.6], [-78.3, 35.6], [-78.3, 35.5], [-78.4, 35.6]]]}}
+        feats = [f(1, "Burger King", "Approved", "Commercial", ap="2025-10-20"), f(2, "Plant", None, "Industrial"),
+                 f(3, "Heavner", "Approved", "Residential", d="475 units on 51 acres"), f(4, "Gone", "Withdrawn", "Residential")]
+        ps = {p["name"]: p for p in claytonmap.fetch_projects(lambda u: {"features": feats})}
+        self.assertEqual(sorted(ps), ["Burger King", "Heavner", "Plant"])
+        self.assertEqual((ps["Plant"]["status"], ps["Plant"]["group"]), ("Proposed", "business"))
+        b = ps["Burger King"]
+        self.assertEqual((b["dates"]["proposed"], b["dates"]["approved"], b["number"]), ("2025-06-12", "2025-10-20", "2025-1-SP"))
+        self.assertEqual((ps["Heavner"]["group"], ps["Heavner"]["lots"]), ("homes", 475))
+
+    def test_case_numbers(self):
+        items = scrape.extract_items("Item 6. Public hearing 2025-23-CZM Heavner Property rezoning")
+        self.assertEqual([i["case"] for i in items], ["2025-23-CZM"])
 
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):
