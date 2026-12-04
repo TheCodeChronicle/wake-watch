@@ -1,0 +1,84 @@
+[
+  {
+    "url": "https://townofclaytonnc.maps.arcgis.com/sharing/rest/content/items/4d585a0fcf50441db639a379c19d0c0b/data?f=json",
+    "status": 200,
+    "final_url": "https://townofclaytonnc.maps.arcgis.com/sharing/rest/content/items/4d585a0fcf50441db639a379c19d0c0b/data?f=json",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 33929,
+    "title": null,
+    "links": [
+      "https://cw2.townofclaytonnc.org/gis/rest/services/Public/Public_Base/MapServer/3",
+      "https://services2.arcgis.com/3BS2TRsNO0kjX2cV/arcgis/rest/services/Development_Projects_view/FeatureServer/0",
+      "https://cw2.townofclaytonnc.org/gis/rest/services/Public/Public_Base/MapServer/1",
+      "https://cityworks.johnstonnc.com/server/rest/services/Clayton/Town_Of_Clayton/FeatureServer/1",
+      "https://cdn.arcgis.com/sharing/rest/content/items/466877cad3874036b795e0c65e97b6aa/resources/styles/root.json"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "5fe22ad7b73846eaa2957d1307bf16e4",
+      "6ab3da8a9cdc4e13814970aef6139fe0",
+      "f1d019ded5c24f38a5a1730cb0069795"
+    ],
+    "snippets": [
+      "\"Town Limits\",\"url\":\"https://cw2.townofclaytonnc.org/gis/rest/services/Public/Public_Base/MapServer/3\",\"itemId\":\"6ab3da8a9cdc4e13814970aef6139fe0\",\"layerType\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"fieldConfigurations\":[{\"name\":\"Id\",\"fieldFormat\":{\"type\":\"number\",\"useGrouping\":\"always\"}},{\"name\":\"Shape__Area\",\"fieldFormat\":{\"type\":\"number\",\"minimumFractionDigits\":2,\"useGrouping\":\"always\"}},{\"name\":\"Sh",
+      "el\":\"Shape__Length\",\"visible\":true}],\"title\":\"Town Limits Dissolved view\"}},{\"id\":\"199e8c223fe-layer-5\",\"title\":\"Development Projects\",\"url\":\"https://services2.arcgis.com/3BS2TRsNO0kjX2cV/arcgis/rest/services/Development_Projects_view/FeatureServer/0\",\"itemId\":\"5fe22ad7b73846eaa2957d1307bf16e4\",\"layerType\":\"ArcGISFeatureLayer\",\"attributeTableInfo\":{\"attributeTableElements\":[{\"type\":\"field\",\"fieldName\":\"",
+      "\":true}],\"title\":\"Town Limits Dissolved view\"}},{\"id\":\"199e8c223fe-layer-5\",\"title\":\"Development Projects\",\"url\":\"https://services2.arcgis.com/3BS2TRsNO0kjX2cV/arcgis/rest/services/Development_Projects_view/FeatureServer/0\",\"itemId\":\"5fe22ad7b73846eaa2957d1307bf16e4\",\"layerType\":\"ArcGISFeatureLayer\",\"attributeTableInfo\":{\"attributeTableElements\":[{\"type\":\"field\",\"fieldName\":\"Shape__Area\"},{\"type\":\"field",
+      "\"Shape__Length\",\"fieldFormat\":{\"type\":\"number\",\"minimumFractionDigits\":2,\"useGrouping\":\"always\"}}],\"drawingInfo\":{\"renderer\":{\"type\":\"simple\",\"symbol\":{\"type\":\"esriSFS\",\"color\":[122,122,120,128],\"outline\":{\"type\":\"esriSLS\",\"color\":[0,0,0,0],\"width\":0.75,\"style\":\"esriSLSSolid\"},\"style\":\"esriSFSSolid\"}}}},\"popupInfo\":{\"popupElements\":[{\"type\":\"fields\",\"description\":\"\",\"fieldInfos\":[{\"fieldFormat\":{\"type",
+      "mFractionDigits\":2,\"useGrouping\":\"always\"}}],\"drawingInfo\":{\"renderer\":{\"type\":\"simple\",\"symbol\":{\"type\":\"esriSFS\",\"color\":[122,122,120,128],\"outline\":{\"type\":\"esriSLS\",\"color\":[0,0,0,0],\"width\":0.75,\"style\":\"esriSLSSolid\"},\"style\":\"esriSFSSolid\"}}}},\"popupInfo\":{\"popupElements\":[{\"type\":\"fields\",\"description\":\"\",\"fieldInfos\":[{\"fieldFormat\":{\"type\":\"number\",\"maximumFractionDigits\":0,\"useGrouping\":\"al",
+      "wingInfo\":{\"renderer\":{\"type\":\"simple\",\"symbol\":{\"type\":\"esriSFS\",\"color\":[122,122,120,128],\"outline\":{\"type\":\"esriSLS\",\"color\":[0,0,0,0],\"width\":0.75,\"style\":\"esriSLSSolid\"},\"style\":\"esriSFSSolid\"}}}},\"popupInfo\":{\"popupElements\":[{\"type\":\"fields\",\"description\":\"\",\"fieldInfos\":[{\"fieldFormat\":{\"type\":\"number\",\"maximumFractionDigits\":0,\"useGrouping\":\"always\"},\"fieldName\":\"Id\",\"format\":{\"digitSeparator"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "dash_layers": [
+      "https://cityworks.johnstonnc.com/server/rest/services/Clayton/Town_Of_Clayton/FeatureServer/1",
+      "https://cw2.townofclaytonnc.org/gis/rest/services/Public/Public_Base/MapServer/1",
+      "https://cw2.townofclaytonnc.org/gis/rest/services/Public/Public_Base/MapServer/3",
+      "https://services2.arcgis.com/3BS2TRsNO0kjX2cV/arcgis/rest/services/Development_Projects_view/FeatureServer/0"
+    ],
+    "dash_items": [
+      "5fe22ad7b73846eaa2957d1307bf16e4",
+      "6ab3da8a9cdc4e13814970aef6139fe0",
+      "f1d019ded5c24f38a5a1730cb0069795"
+    ],
+    "svc_urls": [
+      "https://cityworks.johnstonnc.com/server/rest/services/Clayton/Town_Of_Clayton/FeatureServer/1",
+      "https://cw2.townofclaytonnc.org/gis/rest/services/Public/Public_Base/MapServer/1",
+      "https://cw2.townofclaytonnc.org/gis/rest/services/Public/Public_Base/MapServer/3",
+      "https://services2.arcgis.com/3BS2TRsNO0kjX2cV/arcgis/rest/services/Development_Projects_view/FeatureServer/0"
+    ],
+    "item_titles": [
+      "Town Limits",
+      "Town Limits Dissolved view",
+      "Development Projects",
+      "{Development_Name}",
+      "Planning Jurisdiction",
+      "Clayton Planning Jurisdiction view",
+      "Parcel Boundaries",
+      "Parcels: {Name1}",
+      "World Navigation Map Dark (Places)",
+      "Navigation (Dark - Places)"
+    ],
+    "json_head": "{\"operationalLayers\":[{\"id\":\"198e7f5ef8a-layer-50\",\"showLegend\":true,\"disablePopup\":true,\"title\":\"Town Limits\",\"url\":\"https://cw2.townofclaytonnc.org/gis/rest/services/Public/Public_Base/MapServer/3\",\"itemId\":\"6ab3da8a9cdc4e13814970aef6139fe0\",\"layerType\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"fieldConfigurations\":[{\"name\":\"Id\",\"fieldFormat\":{\"type\":\"number\",\"useGrouping\":\"always\"}},{\"name\":\"Shape__Area\",\"fieldFormat\":{\"type\":\"number\",\"minimumFractionDigits\":2,\"useGrouping\":\"always\"}},{\"name\":\"Shape__Length\",\"fieldFormat\":{\"type\":\"number\",\"minimumFractionDigits\":2,\"useGrouping\":\"always\"}}],\"drawingInfo\":{\"renderer\":{\"type\":\"simple\",\"symbol\":{\"type\":\"esriSFS\",\"color\":[122,122,120,128],\"outline\":{\"type\":\"esriSLS\",\"color\":[0,0,0,0],\"width\":0.75,\"style\":\"esriSLSSolid\"},\"style\":\"esriSFSSolid\"}}}},\"popupInfo\":{\"popupElements\":[{\"type\":\"fields\",\"description\":\"\",\"fieldInfos\":[{\"fieldFormat\":{\"type\":\"number\",\"maximumFractionDigits\":0,\"useGrouping\":\"always\"},\"fieldName\":\"Id\",\"format\":{\"digitSeparator\":true,\"places\":0},\"isEditable\":true,\"label\":\"Id\",\"visible\":true},{\"fieldFormat\":{\"type\":\"number\",\"minimumFractionDigits\":2,\"useGrouping\":\"always\"},\"fieldName\":\"Shape__Area\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":false,\"label\":\"Shape__Area\",\"visible\":true},{\"fieldFormat\":{\"type\":\"number\",\"minimumFractionDigits\":2,\"useGrouping\":\"always\"},\"fieldName\":\"Shape__Length\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":false,\"label\":\"Shape__Length\",\"visible\":true}],\"title\":\"\"}],\"fieldInfos\":[{\"fieldName\":\"FID\",\"isEditable\":false,\"label\":\"FID\",\"visible\":false},{\"fieldName\":\"Id\",\"format\":{\"digitSeparator\":true,\"places\":0},\"isEditable\":true,\"label\":\"Id\",\"visible\":true},{\"fieldName\":\"Shape__Area\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":false,\"label\":\"Shape__Area\",\"visible\":true},{\"fieldName\":\"Shape__Length\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":false,\"label\":\"Shape__Length\",\"visible\":true}],\"title\":\"Town Limits Dissolved view\"}},{\"id\":\"199e8c223fe-layer-5\",\"title\":\"Development Projects\",\"url\":\"https://services2.arcgis.com/3BS2TRsNO0kjX2cV/arcgis/rest/services/Development_Projects_view/FeatureServer/0\",\"itemId\":\"5fe22ad7b73846eaa2957d1307bf16e4\",\"layerType\":\"ArcGISFeatureLayer\",\"attributeTableInfo\":{\"attributeTableElements\":[{\"type\":\"field\",\"fieldName\":\"Shape__Area\"},{\"type\":\"field\",\"fieldName\":\"Shape__Length\"},{\"type\":\"field\",\"fieldName\":\"Development_Name\"},{\"type\":\"field\",\"fieldName\":\"Permit_ID\"},{\"type\":\"field\",\"fieldName\":\"Status\"},{\"type\":\"field\",\"fieldName\":\"Development_Type\"},{\"type\":\"field\",\"fieldName\":\"Location\"},{\"type\":\"field\",\"fieldName\":\"Description\"},{\"type\":\"field\",\"fieldName\":\"Planning_Contact\"},{\"type\":\"field\",\"fieldName\":\"Planning_Email\"},{\"type\":\"field\",\"fieldName\":\"Comments\"},{\"type\":\"field\",\"fieldName\":\"Application_Type\"},{\"type\":\"field\",\"fieldName\":\"Submittal_Date\"},{\"type\":\"field\",\"fieldName\":\"Approved_Date\"},{\"type\":\"attachment\",\"displayType\":\"auto\"}],\"orderByFields\":[]},\"layerDefinitio"
+  },
+  {
+    "url": "https://townofclaytonnc.maps.arcgis.com/sharing/rest/content/items/4d585a0fcf50441db639a379c19d0c0b?f=json",
+    "status": 200,
+    "final_url": "https://townofclaytonnc.maps.arcgis.com/sharing/rest/content/items/4d585a0fcf50441db639a379c19d0c0b?f=json",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 1166,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "245291461e06dca703ac75e5b1f67d1c",
+      "4d585a0fcf50441db639a379c19d0c0b"
+    ],
+    "snippets": [
+      ":\"3BS2TRsNO0kjX2cV\",\"created\":1756238451000,\"modified\":1788884254000,\"guid\":null,\"name\":null,\"title\":\"Active Development Map\",\"type\":\"Web Map\",\"typeKeywords\":[\"ArcGIS API for JavaScript\",\"ArcGIS Online\",\"Explorer Web Map\",\"Map\",\"Online Map\",\"Web Map\"],\"description\":\"\",\"tags\":[\"\"],\"snippet\":\"\",\"thumbnail\":\"thumbnail/ago_downloaded.png\",\"documentation\":null,\"extent\":[[-78.55858214105385,35.593536766502304",
+      "\":1756238451000,\"modified\":1788884254000,\"guid\":null,\"name\":null,\"title\":\"Active Development Map\",\"type\":\"Web Map\",\"typeKeywords\":[\"ArcGIS API for JavaScript\",\"ArcGIS Online\",\"Explorer Web Map\",\"Map\",\"Online Map\",\"Web Map\"],\"description\":\"\",\"tags\":[\"\"],\"snippet\":\"\",\"thumbnail\":\"thumbnail/ago_downloaded.png\",\"documentation\":null,\"extent\":[[-78.55858214105385,35.593536766502304],[-78.3117330809956,35.7127"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "json_head": "{\"id\":\"4d585a0fcf50441db639a379c19d0c0b\",\"owner\":\"mtutwiler_townofclaytonnc\",\"ownerId\":\"245291461e06dca703ac75e5b1f67d1c\",\"orgId\":\"3BS2TRsNO0kjX2cV\",\"created\":1756238451000,\"modified\":1788884254000,\"guid\":null,\"name\":null,\"title\":\"Active Development Map\",\"type\":\"Web Map\",\"typeKeywords\":[\"ArcGIS API for JavaScript\",\"ArcGIS Online\",\"Explorer Web Map\",\"Map\",\"Online Map\",\"Web Map\"],\"description\":\"\",\"tags\":[\"\"],\"snippet\":\"\",\"thumbnail\":\"thumbnail/ago_downloaded.png\",\"documentation\":null,\"extent\":[[-78.55858214105385,35.593536766502304],[-78.3117330809956,35.71279657702384]],\"categories\":[],\"spatialReference\":\"\",\"accessInformation\":\"\",\"classification\":null,\"licenseInfo\":\"\",\"culture\":\"en-us\",\"properties\":null,\"advancedSettings\":null,\"url\":\"\",\"proxyFilter\":null,\"access\":\"public\",\"size\":33929,\"subInfo\":0,\"appCategories\":[],\"industries\":[],\"languages\":[],\"largeThumbnail\":null,\"banner\":null,\"screenshots\":[],\"listed\":false,\"commentsEnabled\":true,\"numComments\":0,\"numRatings\":0,\"avgRating\":0,\"numViews\":19076,\"scoreCompleteness\":33,\"groupDesignations\":null,\"apiToken1ExpirationDate\":-1,\"apiToken2ExpirationDate\":-1,\"contentOrigin\":\"self\",\"lastViewed\":1796418000000}"
+  }
+]
