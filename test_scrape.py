@@ -742,7 +742,7 @@ class Zebulon(unittest.TestCase):
                                    "Plans": "https://x.org/p", "Address": "1 Main St"}, "geometry": {"x": -78.3, "y": 35.8}}
         dev = [f(1, "Sidney Creek", "Residential", "C Under Construction", " 3", 80), f(2, "Old Mall", "Commercial", "D Completed"),
                f(3, "Nine", "Residential", "A Proposed")]
-        pba = [f(10, "The Nine", "Residential"), f(11, "Self Storage", "Commercial")]
+        pba = [f(10, "Nine", "Residential"), f(11, "Self Storage", "Commercial")]
         ps = {p["name"]: p for p in zebulonmap.fetch_projects(lambda u: {"features": pba if "Pending" in u else dev})}
         self.assertEqual(sorted(ps), ["Nine", "Old Mall", "Self Storage", "Sidney Creek (phase 3)"])
         s = ps["Sidney Creek (phase 3)"]
