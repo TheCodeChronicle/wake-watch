@@ -139,6 +139,7 @@ def probe(url):
         rec["doc_json"] = [m.group(0)[:300] for m in list(re.finditer(r'"(?:fileName|file_name|document_url|documentUrl|download_url)"\s*:\s*"[^"]+"', text))[:8]]
     if "/content/items/" in url and url.split("?")[0].endswith("/data"):
         rec["svc_urls"] = sorted(set(re.findall(r"https://[^\"'\\ ]*(?:rest/services|FeatureServer)[^\"'\\ ]*", text)))[:15]
+        rec["item_ids"] = sorted(set(re.findall(r'"(?:itemId|webmap)":"([0-9a-f]{32})"', text)))[:10]
         rec["item_titles"] = re.findall(r'"title":"([^"]{3,80})"', text)[:15]
     if "GetCalendarMeetings" in url and text.lstrip().startswith("{"):
         try:
