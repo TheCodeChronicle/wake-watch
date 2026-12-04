@@ -277,6 +277,19 @@
       "title": "November 10, 2026 Town Council Workshop Meeting",
       "url": "https://hollyspringsnc.portal.civicclerk.com/event/779/files/agenda/3270"
     },
+    "cc780": {
+      "baseline": false,
+      "board": "Town Council",
+      "file_id": 3291,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3291,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc780",
+      "items": [],
+      "meeting_date": "2026-12-08",
+      "title": "December 8, 2026 Town Council Workshop",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/780/files/agenda/3291",
+      "web_checked": true
+    },
     "cc799": {
       "baseline": false,
       "board": "Board of Adjustment",

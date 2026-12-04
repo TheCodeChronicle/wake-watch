@@ -1,0 +1,432 @@
+{
+  "agendas": {
+    "cc1067": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7474,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7474,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1067",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "2026-072-CZM",
+          "context": "| 2026-072-CZM ) Wastewater Allocation Presenter: Jonathan Ham, Engineering Director",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "2026-073-ANX",
+          "context": "Clayton Boulevard Industrial ( 2026-073-ANX |",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-08",
+      "title": "Town Council September 8, 2026 Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1067/files/agenda/7474",
+      "web_checked": true
+    },
+    "cc1068": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7564,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7564,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1068",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "2026-85-ANX",
+          "context": "2026-85-ANX Ramblewood Industrial Annexation - Resolution to Investigate Sufficiency Presenter: Robert Tate, Senior Planner",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-05",
+      "title": "Town Council October 5, 2026 Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1068/files/agenda/7564",
+      "web_checked": true
+    },
+    "cc1069": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7645,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7645,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1069",
+      "items": [],
+      "meeting_date": "2026-11-02",
+      "title": "Town Council November 2, 2026 Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1069/files/agenda/7645",
+      "web_checked": true
+    },
+    "cc1070": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7760,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7760,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1070",
+      "items": [],
+      "meeting_date": "2026-12-07",
+      "title": "Town Council December 7, 2026 Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1070/files/agenda/7760",
+      "web_checked": true
+    },
+    "cc1079": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7428,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7428,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1079",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "2025-060-CD",
+          "context": "Resolution To Accept Public Utilities into The Town of Clayton Public Utility System for Maintenance - Creekside Townes 2025-060-CD Presenter: Andrew Lyons, Environmental Programs Manager",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "2025-102-SPCD",
+          "context": "Approval for Town Manager to Execute Utility Services Agreement for Dominium- Clayton Mixed Use (aka Pritchard Woods) ( 2025-102-SPCD ) Presenter: Andrew Lyons, Environmental Programs Manager",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "2026-081-RZ",
+          "context": "Town PUB Conventional Rezonings, 2026-081-RZ (Continued from the July 20, 2026 Meeting - Public Hearing Remained Opened) Presenter: Lori Bryant, Planner I POTENTIAL ACTION: Adoption of Ordinance # 2026-07",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-17",
+      "title": "Town Council August 17, 2026 Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1079/files/agenda/7428",
+      "web_checked": true
+    },
+    "cc1080": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7522,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7522,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1080",
+      "items": [],
+      "meeting_date": "2026-09-21",
+      "title": "Town Council September 21, 2026 Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1080/files/agenda/7522",
+      "web_checked": true
+    },
+    "cc1081": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7606,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7606,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1081",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "2026-046-CZM",
+          "context": "2026-046-CZM Ramblewood Industrial, Type III Conditional Rezoning Presenter: Lauren Staudenmaier, Senior Planner POTENTIAL ACTION: Adoption of Ordinance #2026-09-09 with Consistency",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "2026-085-ANX",
+          "context": "2026-085-ANX Ramblewood Industrial, Contiguous Annexation Petition Presenter: Lauren Staudenmaier, Senior Planner POTENTIAL ACTION: Adoption of Ordinance #2026-09-08",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-19",
+      "title": "Town Council October 19, 2026 Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1081/files/agenda/7606",
+      "web_checked": true
+    },
+    "cc1082": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7693,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7693,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1082",
+      "items": [],
+      "meeting_date": "2026-11-16",
+      "title": "Town Council November 16, 2026 Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1082/files/agenda/7693",
+      "web_checked": true
+    },
+    "cc1094": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7557,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7557,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1094",
+      "items": [],
+      "meeting_date": "2026-10-05",
+      "title": "Town Council October 5, 2026 Work Session",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1094/files/agenda/7557",
+      "web_checked": true
+    },
+    "cc1096": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7757,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7757,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1096",
+      "items": [],
+      "meeting_date": "2026-12-07",
+      "title": "Town Council December 7, 2026 Work Session",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1096/files/agenda/7757",
+      "web_checked": true
+    },
+    "cc1108": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "file_id": 7587,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7587,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1108",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "2026-086-VAR",
+          "context": "2026-086-VAR Diane McLean Garage Variance",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-21",
+      "title": "October 21, 2026 Board of Adjustment Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1108/files/agenda/7587",
+      "web_checked": true
+    },
+    "cc1120": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_id": 7528,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7528,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1120",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "2026-046-CZM",
+          "context": "2026-046-CZM Ramblewood Industrial, Type 3 Conditional Rezoning Presenter: Lauren Staudenmaier, Senior Planner Recommendation of Approval to Town Council",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-28",
+      "title": "Planning Board September 28, 2026",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1120/files/agenda/7528",
+      "web_checked": true
+    },
+    "cc1121": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_id": 7584,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7584,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1121",
+      "items": [],
+      "meeting_date": "2026-10-26",
+      "title": "October 26, 2026 Planning Board Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1121/files/agenda/7584",
+      "web_checked": true
+    },
+    "cc1123": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_id": 7753,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7753,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1123",
+      "items": [],
+      "meeting_date": "2026-12-15",
+      "title": "Planning Board December 15, 2026",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1123/files/agenda/7753",
+      "web_checked": true
+    },
+    "cc1248": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7647,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7647,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc1248",
+      "items": [],
+      "meeting_date": "2026-11-02",
+      "title": "Town Council November 2, 2026 Work Session",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1248/files/agenda/7647",
+      "web_checked": true
+    },
+    "cc2279": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7470,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7470,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc2279",
+      "items": [],
+      "meeting_date": "2026-09-08",
+      "title": "Town Council September 8, 2026 Work Session",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2279/files/agenda/7470",
+      "web_checked": true
+    },
+    "cc2375": {
+      "baseline": true,
+      "board": "Town Council",
+      "file_id": 7604,
+      "file_url": "https://claytonnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7604,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc2375",
+      "items": [],
+      "meeting_date": "2026-10-21",
+      "title": "October 21, 2026 Council Retreat",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2375/files/agenda/7604",
+      "web_checked": true
+    }
+  },
+  "baseline": false,
+  "meetings": [
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2026-12-07",
+      "time": "15:00",
+      "title": "Town Council Work Session",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1096/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2026-12-07",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1070/files"
+    },
+    {
+      "board": "Planning Board",
+      "canceled": false,
+      "date": "2026-12-15",
+      "time": "18:00",
+      "title": "Planning Board Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1123/files"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": true,
+      "date": "2026-12-16",
+      "time": "18:00",
+      "title": "Board of Adjustment Meeting - Cancelled",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1110/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2026-12-21",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/1083/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-01-04",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting ",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2345/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-01-19",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2372/files"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2027-01-20",
+      "time": "18:00",
+      "title": "Board of Adjustment Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2414/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-02-01",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting ",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2346/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-02-15",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting ",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2360/files"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2027-02-17",
+      "time": "18:00",
+      "title": "Board of Adjustment Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2415/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-03-01",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting ",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2347/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-03-09",
+      "time": "09:00",
+      "title": "Council Retreat",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2373/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-03-10",
+      "time": "09:00",
+      "title": "Council Retreat",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2374/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-03-15",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting ",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2361/files"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2027-03-17",
+      "time": "18:00",
+      "title": "Board of Adjustment Meeting",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2416/files"
+    }
+  ]
+}

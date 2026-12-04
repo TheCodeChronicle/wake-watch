@@ -1114,10 +1114,10 @@
     "dates": {
       "approved": null,
       "completed": null,
-      "construction_start": null,
-      "proposed": "2025-08-15"
+      "construction_start": "2026-12-04",
+      "proposed": null
     },
-    "description": "Construction Drawings have been submitted for phases 1 and 2 of the Ponder community. There are 193 single-family homes and 72 townhomes being proposed in these phases.",
+    "description": "Construction Drawings have been approved and construction has begun on phases 1 and 2 of the Ponder community. There are 193 single-family homes and 72 townhomes being proposed in these phases.",
     "first_seen": "2026-12-03",
     "group": "homes",
     "hearing_date": null,
@@ -1134,9 +1134,9 @@
     "name": "Ponder Phases 1 & 2",
     "non_res_sq_ft": null,
     "number": null,
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Under Construction",
+    "status_changed": "2026-12-04",
     "type": "Homes"
   },
   "oid:153": {
@@ -1144,10 +1144,10 @@
     "dates": {
       "approved": null,
       "completed": null,
-      "construction_start": null,
-      "proposed": "2025-08-15"
+      "construction_start": "2026-12-04",
+      "proposed": null
     },
-    "description": "Preliminary Plans are in review for phase 3 of Ponder. There are 51 townhomes and 135 single family homes being proposed in this phase.",
+    "description": "Construction Plans have been approved and construction has begun on phase 3 of Ponder. There are 51 townhomes and 135 single family homes being proposed in this phase.",
     "first_seen": "2026-12-03",
     "group": "homes",
     "hearing_date": null,
@@ -1164,9 +1164,9 @@
     "name": "Ponder Phase 3",
     "non_res_sq_ft": null,
     "number": null,
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Under Construction",
+    "status_changed": "2026-12-04",
     "type": "Homes"
   },
   "oid:161": {

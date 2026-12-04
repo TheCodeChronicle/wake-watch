@@ -344,6 +344,32 @@
       "title": "Town Council 2026-11-19",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6230"
     },
+    "iq6231": {
+      "alt_url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6231",
+      "baseline": false,
+      "board": "Town Council",
+      "file_url": "https://carync.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2909",
+      "first_seen": "2026-12-04",
+      "id": "iq6231",
+      "items": [],
+      "meeting_date": "2026-12-08",
+      "title": "Town Council 2026-12-08",
+      "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6231",
+      "web_checked": true
+    },
+    "iq6233": {
+      "alt_url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6233",
+      "baseline": false,
+      "board": "Town Council",
+      "file_url": "https://carync.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2910",
+      "first_seen": "2026-12-04",
+      "id": "iq6233",
+      "items": [],
+      "meeting_date": "2026-12-10",
+      "title": "Town Council 2026-12-10",
+      "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6233",
+      "web_checked": true
+    },
     "iq6246": {
       "alt_url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6246",
       "baseline": true,
