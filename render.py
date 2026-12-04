@@ -579,29 +579,35 @@ def render_page(state, today):
 
 def render_index(towns, today):
     """Landing page: one card per town with a few headline numbers."""
-    cards = "".join(
-        f'<a class="town" href="{esc(t["slug"])}/"><h3>{esc(t["name"])}</h3>'
-        f'<p>{t["business"]} business projects &middot; {t["building"]} being built now</p>'
-        f'<p class="sub">{t["meetings"]} upcoming meetings &middot; {t["agenda_items"]} agenda items tracked</p>'
-        f'<span class="go">See what&rsquo;s coming &rarr;</span></a>'
-        for t in towns)
+    def card(t):
+        return (f'<a class="town" href="{esc(t["slug"])}/"><h3>{esc(t["name"])}</h3>'
+                f'<p>{t["business"]} business projects &middot; {t["building"]} being built now</p>'
+                f'<p class="sub">{t["meetings"]} upcoming meetings &middot; {t["agenda_items"]} agenda items tracked</p>'
+                f'<span class="go">See what&rsquo;s coming &rarr;</span></a>')
+    counties = {}
+    for t in sorted(towns, key=lambda t: t["name"]):
+        counties.setdefault(t.get("county", "Wake"), []).append(t)
+    cards = "".join(f'<h2 class="county">{esc(c)} County <span>{len(ts)} towns</span></h2>'
+                    f'<div class="towns">{"".join(card(t) for t in ts)}</div>'
+                    for c, ts in sorted(counties.items()))
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>What's Coming to Wake County</title>
-<meta name="description" content="New businesses, homes and rezonings headed to towns in Wake County, NC, and where each one stands in the approval process.">
+<title>What's Coming to Your Town</title>
+<meta name="description" content="New businesses, homes and rezonings headed to towns across the NC Triangle, and where each one stands in the approval process.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>{CSS}
+.county{{font:700 1.4rem/1.2 Fraunces,Georgia,serif;margin:36px 0 0}} .county span{{font:400 .9rem Inter,sans-serif;color:var(--muted,#667)}}
 .towns{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:28px}}
 .town{{display:block;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}}
 .town:hover{{border-color:var(--brand)}} .town h3{{font:700 1.5rem/1.2 Fraunces,Georgia,serif;margin:0 0 8px}}
 .town p{{margin:0 0 4px}} .go{{display:inline-block;margin-top:12px;color:var(--brand);font-weight:600}}
 </style></head><body><div class="wrap">
-<header><p class="kicker">Wake County, North Carolina</p>
+<header><p class="kicker">North Carolina Triangle</p>
 <h1>What&rsquo;s coming to your town</h1>
 <p class="lede">New businesses, neighborhoods, and zoning changes show up in public records long before anything opens. Pick a town to see what&rsquo;s planned and how far along each project is.</p>
 <p class="checked">Last checked {fmt(today)}. Updated every morning.</p></header>
-<div class="towns">{cards}</div>
+{cards}
 <footer><p>Built automatically from public town records. Unofficial: always confirm details with the town.</p></footer>
 </div></body></html>"""

@@ -1,6 +1,7 @@
 {
   "slug": "fuquay-varina",
   "name": "Fuquay-Varina",
+  "county": "Wake",
   "base": "https://www.fuquay-varina.org",
   "agendas": {
     "type": "civicplus",
@@ -10,7 +11,11 @@
       "/AgendaCenter/Board-of-Commissioners-2",
       "/AgendaCenter/Board-of-Adjustment-4"
     ],
-    "boards": ["Planning Board", "Board of Commissioners", "Board of Adjustment"]
+    "boards": [
+      "Planning Board",
+      "Board of Commissioners",
+      "Board of Adjustment"
+    ]
   },
   "meetings": {
     "type": "ics",
@@ -19,7 +24,9 @@
       "/calendar.aspx?CID=14"
     ]
   },
-  "projects": { "type": "fuquay_arcgis" },
+  "projects": {
+    "type": "fuquay_arcgis"
+  },
   "display": {
     "agenda_center": "https://www.fuquay-varina.org/AgendaCenter",
     "map_page": "https://www.fuquay-varina.org/304/Whats-Coming-to-Fuquay-Varina",
@@ -28,7 +35,23 @@
     "meeting_place": "John W. Byrne Municipal Building, 134 N. Main Street",
     "governing": "Town Board",
     "agenda_due": "friday_before",
-    "canon": [["town board", "Town Board"], ["commissioner", "Town Board"],
-              ["planning board", "Planning Board"], ["adjustment", "Board of Adjustment"]]
+    "canon": [
+      [
+        "town board",
+        "Town Board"
+      ],
+      [
+        "commissioner",
+        "Town Board"
+      ],
+      [
+        "planning board",
+        "Planning Board"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ]
+    ]
   }
 }

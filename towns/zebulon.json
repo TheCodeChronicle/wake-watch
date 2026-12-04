@@ -1,6 +1,7 @@
 {
   "slug": "zebulon",
   "name": "Zebulon",
+  "county": "Wake",
   "base": "https://www.townofzebulon.org",
   "agendas": {
     "type": "none"

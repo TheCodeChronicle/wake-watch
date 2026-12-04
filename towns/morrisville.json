@@ -1,6 +1,7 @@
 {
   "slug": "morrisville",
   "name": "Morrisville",
+  "county": "Wake",
   "base": "https://www.morrisvillenc.gov",
   "agendas": {
     "type": "opencities",
@@ -10,9 +11,16 @@
   },
   "meetings": {
     "type": "opencities",
-    "events_urls": [["Town Council", "https://www.morrisvillenc.gov/Events-directory/Council-Meeting"]]
+    "events_urls": [
+      [
+        "Town Council",
+        "https://www.morrisvillenc.gov/Events-directory/Council-Meeting"
+      ]
+    ]
   },
-  "projects": { "type": "none" },
+  "projects": {
+    "type": "none"
+  },
   "display": {
     "agenda_center": "https://www.morrisvillenc.gov/Government/Town-Council-Advisory-Committee-Meetings",
     "agenda_note": "Agenda on the town's site",
@@ -22,6 +30,15 @@
     "meeting_place": "Morrisville Town Hall, 100 Town Hall Drive",
     "governing": "Town Council",
     "agenda_due": null,
-    "canon": [["town council", "Town Council"], ["planning board", "Planning Board"]]
+    "canon": [
+      [
+        "town council",
+        "Town Council"
+      ],
+      [
+        "planning board",
+        "Planning Board"
+      ]
+    ]
   }
 }

@@ -1,6 +1,7 @@
 {
   "slug": "knightdale",
   "name": "Knightdale",
+  "county": "Wake",
   "base": "https://www.knightdalenc.gov",
   "agendas": {
     "type": "escribe",

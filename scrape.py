@@ -630,7 +630,9 @@ def main(argv=None):
     for p in sorted(TOWNS.glob("*.json")):
         f = HERE / "data" / p.stem / "summary.json"
         if f.exists():
-            built.append(json.loads(f.read_text()))
+            info = json.loads(f.read_text())
+            info["county"] = json.loads(p.read_text()).get("county", "Wake")
+            built.append(info)
     (HERE / "docs").mkdir(exist_ok=True)
     (HERE / "docs" / "index.html").write_text(render_index(built, today))
     return 0 if len(summaries) == len(slugs) else 1

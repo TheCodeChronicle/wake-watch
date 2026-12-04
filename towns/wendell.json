@@ -1,6 +1,7 @@
 {
   "slug": "wendell",
   "name": "Wendell",
+  "county": "Wake",
   "base": "https://townofwendell.com",
   "agendas": {
     "type": "wendell",

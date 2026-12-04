@@ -1,16 +1,26 @@
 {
   "slug": "holly-springs",
   "name": "Holly Springs",
+  "county": "Wake",
   "base": "https://hollyspringsnc.gov",
   "agendas": {
     "type": "civicclerk",
     "tenant": "hollyspringsnc",
-    "categories": ["Town Council", "Planning Board", "Board of Adjustment", "Development Review Committee"],
+    "categories": [
+      "Town Council",
+      "Planning Board",
+      "Board of Adjustment",
+      "Development Review Committee"
+    ],
     "lookback_days": 120,
     "lookahead_days": 120
   },
-  "meetings": { "type": "civicclerk" },
-  "projects": { "type": "holly_arcgis" },
+  "meetings": {
+    "type": "civicclerk"
+  },
+  "projects": {
+    "type": "holly_arcgis"
+  },
   "display": {
     "agenda_center": "https://hollyspringsnc.portal.civicclerk.com/",
     "map_page": "https://hollyspringsnc.gov/339/Development-Activity",
@@ -19,7 +29,23 @@
     "meeting_place": "Holly Springs Town Hall, 128 S. Main Street",
     "governing": "Town Council",
     "agenda_due": null,
-    "canon": [["town council", "Town Council"], ["planning board", "Planning Board"],
-              ["adjustment", "Board of Adjustment"], ["development review", "Development Review Committee"]]
+    "canon": [
+      [
+        "town council",
+        "Town Council"
+      ],
+      [
+        "planning board",
+        "Planning Board"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ],
+      [
+        "development review",
+        "Development Review Committee"
+      ]
+    ]
   }
 }

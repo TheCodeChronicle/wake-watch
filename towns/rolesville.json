@@ -1,6 +1,7 @@
 {
   "slug": "rolesville",
   "name": "Rolesville",
+  "county": "Wake",
   "base": "https://www.rolesvillenc.gov",
   "agendas": {
     "type": "civicclerk",

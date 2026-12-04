@@ -1,16 +1,26 @@
 {
   "slug": "raleigh",
   "name": "Raleigh",
+  "county": "Wake",
   "base": "https://raleighnc.gov",
   "agendas": {
     "type": "escribe",
     "portal": "https://pub-raleighnc.escribemeetings.com",
-    "categories": ["City Council", "Planning Commission", "Board of Adjustment", "Design Review Commission"],
+    "categories": [
+      "City Council",
+      "Planning Commission",
+      "Board of Adjustment",
+      "Design Review Commission"
+    ],
     "lookback_days": 120,
     "lookahead_days": 120
   },
-  "meetings": { "type": "escribe" },
-  "projects": { "type": "raleigh_arcgis" },
+  "meetings": {
+    "type": "escribe"
+  },
+  "projects": {
+    "type": "raleigh_arcgis"
+  },
   "display": {
     "agenda_center": "https://pub-raleighnc.escribemeetings.com/?MeetingViewId=1",
     "map_page": "https://www.raleighnc.gov/development",
@@ -19,7 +29,23 @@
     "meeting_place": "Raleigh Municipal Building, 222 W. Hargett Street",
     "governing": "City Council",
     "agenda_due": null,
-    "canon": [["city council", "City Council"], ["planning commission", "Planning Commission"],
-              ["board of adjustment", "Board of Adjustment"], ["design review", "Design Review Commission"]]
+    "canon": [
+      [
+        "city council",
+        "City Council"
+      ],
+      [
+        "planning commission",
+        "Planning Commission"
+      ],
+      [
+        "board of adjustment",
+        "Board of Adjustment"
+      ],
+      [
+        "design review",
+        "Design Review Commission"
+      ]
+    ]
   }
 }
