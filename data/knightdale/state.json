@@ -48,6 +48,18 @@
       "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=9137",
       "web_checked": true
     },
+    "es91b04144-faae-4188-b488-a865183c4607": {
+      "alt_url": "https://pub-knightdalenc.escribemeetings.com/Meeting.aspx?Id=91b04144-faae-4188-b488-a865183c4607&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Knightdale Town Council Meeting",
+      "first_seen": "2026-12-04",
+      "id": "es91b04144-faae-4188-b488-a865183c4607",
+      "items": [],
+      "meeting_date": "2026-12-07",
+      "title": "Knightdale Town Council Meeting 2026-12-07",
+      "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=9586",
+      "web_checked": true
+    },
     "esc0eb8f84-3f01-41d4-ab00-6848182420eb": {
       "alt_url": "https://pub-knightdalenc.escribemeetings.com/Meeting.aspx?Id=c0eb8f84-3f01-41d4-ab00-6848182420eb&Agenda=Agenda&lang=English",
       "baseline": true,
@@ -138,5 +150,15 @@
     }
   },
   "baseline": false,
-  "meetings": []
+  "meetings": [
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Knightdale Town Council Meeting",
+      "date": "2026-12-07",
+      "time": "19:00",
+      "title": "Knightdale Town Council Meeting",
+      "url": "https://pub-knightdalenc.escribemeetings.com/Meeting.aspx?Id=91b04144-faae-4188-b488-a865183c4607&lang=English"
+    }
+  ]
 }

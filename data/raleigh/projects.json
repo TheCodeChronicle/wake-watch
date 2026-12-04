@@ -8432,7 +8432,7 @@
   "rz:z-23-2026": {
     "baseline": true,
     "dates": {
-      "approved": null,
+      "approved": "2026-12-01",
       "completed": null,
       "construction_start": null,
       "proposed": null
@@ -8454,9 +8454,9 @@
     "name": "717 & 721 Chappell Dr",
     "non_res_sq_ft": null,
     "number": "Z-23-2026",
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Approved",
+    "status_changed": "2026-12-04",
     "type": "Rezoning"
   },
   "rz:z-24-2026": {
@@ -8612,7 +8612,7 @@
   "rz:z-32-2026": {
     "baseline": true,
     "dates": {
-      "approved": null,
+      "approved": "2026-12-01",
       "completed": null,
       "construction_start": null,
       "proposed": null
@@ -8634,9 +8634,9 @@
     "name": "2512 Prince Dr",
     "non_res_sq_ft": null,
     "number": "Z-32-2026",
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Approved",
+    "status_changed": "2026-12-04",
     "type": "Rezoning"
   },
   "rz:z-34-2026": {

@@ -99,6 +99,19 @@
       "title": "Planning and Zoning Board 2026-10-26",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6061"
     },
+    "iq6063": {
+      "alt_url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6063",
+      "baseline": false,
+      "board": "Planning and Zoning Board",
+      "file_url": "https://carync.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2908",
+      "first_seen": "2026-12-04",
+      "id": "iq6063",
+      "items": [],
+      "meeting_date": "2026-12-14",
+      "title": "Planning and Zoning Board 2026-12-14",
+      "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6063",
+      "web_checked": true
+    },
     "iq6213": {
       "alt_url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6213",
       "baseline": true,

@@ -1622,9 +1622,9 @@
   "oid:192": {
     "baseline": true,
     "dates": {
-      "approved": "2026-01-29",
+      "approved": null,
       "completed": null,
-      "construction_start": null,
+      "construction_start": "2026-12-04",
       "proposed": null
     },
     "description": "Construction Drawings have been approved and site work has begun on a new Wawa gas station and convenience store.",
@@ -1644,9 +1644,9 @@
     "name": "Wawa",
     "non_res_sq_ft": null,
     "number": null,
-    "previous_status": null,
-    "status": "Approved",
-    "status_changed": null,
+    "previous_status": "Approved",
+    "status": "Under Construction",
+    "status_changed": "2026-12-04",
     "type": "Commercial"
   },
   "oid:195": {

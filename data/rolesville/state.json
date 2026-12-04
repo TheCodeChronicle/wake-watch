@@ -1,0 +1,251 @@
+{
+  "agendas": {
+    "cc100": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_id": 3062,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3062,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc100",
+      "items": [],
+      "meeting_date": "2026-10-26",
+      "title": "Planning Board Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/100/files/agenda/3062",
+      "web_checked": true
+    },
+    "cc101": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_id": 4077,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4077,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc101",
+      "items": [],
+      "meeting_date": "2026-11-16",
+      "title": "Planning Board Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/101/files/agenda/4077",
+      "web_checked": true
+    },
+    "cc25": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "file_id": 3038,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3038,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc25",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ-25-06",
+          "context": "Continued Legislative Item - REZ-25-06 , GovWell REZ-25-0001 & ANX- 26-0002 WakeMed",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-08",
+      "title": "October 8, 2026",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/25/files/agenda/3038",
+      "web_checked": true
+    },
+    "cc27": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "file_id": 3033,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3033,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc27",
+      "items": [],
+      "meeting_date": "2026-09-15",
+      "title": "September 15, 2026",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/27/files/agenda/3033",
+      "web_checked": true
+    },
+    "cc36": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "file_id": 3058,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3058,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc36",
+      "items": [],
+      "meeting_date": "2026-10-20",
+      "title": "October 20, 2026",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/36/files/agenda/3058",
+      "web_checked": true
+    },
+    "cc37": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "file_id": 3067,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3067,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc37",
+      "items": [],
+      "meeting_date": "2026-11-05",
+      "title": "November 5, 2026",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/37/files/agenda/3067",
+      "web_checked": true
+    },
+    "cc48": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "file_id": 1058,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1058,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc48",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ-25-06",
+          "context": "REZ-25-06 , GovWell REZ-25-0001 & ANX-26-0002 WakeMed Rezoning and Annexation -- Stephen Wensman, Planning Director",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-18",
+      "title": "August 18, 2026",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/48/files/agenda/1058",
+      "web_checked": true
+    },
+    "cc50": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "file_id": 3081,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3081,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc50",
+      "items": [],
+      "meeting_date": "2026-11-17",
+      "title": "November 17, 2026",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/50/files/agenda/3081",
+      "web_checked": true
+    },
+    "cc51": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "file_id": 5077,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5077,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc51",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TA-23-011",
+          "context": "TA-23-011 Sec. 6.4 Parking and Loading - Repeal of Parking Minimum Requirements - Stephen Wensman, Planning Director",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-01",
+      "title": "December 1, 2026",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/51/files/agenda/5077",
+      "web_checked": true
+    },
+    "cc83": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "file_id": 2072,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2072,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc83",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ-25-06",
+          "context": "Continued REZ-25-06 , GovWell REZ-25-0001 & ANX-26-0002 WakeMed - Stephen Wensman, Planning Director",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-01",
+      "title": "September 1, 2026",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/83/files/agenda/2072",
+      "web_checked": true
+    },
+    "cc98": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_id": 2068,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2068,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc98",
+      "items": [],
+      "meeting_date": "2026-08-24",
+      "title": "Planning Board Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/98/files/agenda/2068",
+      "web_checked": true
+    },
+    "cc99": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_id": 3036,
+      "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3036,plainText=false)",
+      "first_seen": "2026-12-04",
+      "id": "cc99",
+      "items": [],
+      "meeting_date": "2026-09-28",
+      "title": "Planning Board Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/99/files/agenda/3036",
+      "web_checked": true
+    }
+  },
+  "baseline": false,
+  "meetings": [
+    {
+      "board": "Planning Board",
+      "canceled": false,
+      "date": "2026-12-14",
+      "time": "19:00",
+      "title": "Planning Board",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/102/files"
+    },
+    {
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "date": "2027-01-05",
+      "time": "18:30",
+      "title": "Board of Commissioners Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/526/files"
+    },
+    {
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "date": "2027-01-19",
+      "time": "18:30",
+      "title": "Board of Commissioners Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/560/files"
+    },
+    {
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "date": "2027-02-02",
+      "time": "18:30",
+      "title": "Board of Commissioners Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/527/files"
+    },
+    {
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "date": "2027-02-16",
+      "time": "18:30",
+      "title": "Board of Commissioners Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/564/files"
+    },
+    {
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "date": "2027-03-02",
+      "time": "18:30",
+      "title": "Board of Commissioners Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/552/files"
+    },
+    {
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "date": "2027-03-16",
+      "time": "18:30",
+      "title": "Board of Commissioners Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/565/files"
+    }
+  ]
+}
