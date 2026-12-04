@@ -7,6 +7,7 @@ import wakeforest
 import wendellmap
 import knightdalemap
 import zebulonmap
+import rolesvillemap
 import opencities
 import raleighmap
 import civicclerk
@@ -748,6 +749,23 @@ class Zebulon(unittest.TestCase):
         s = ps["Sidney Creek (phase 3)"]
         self.assertEqual((s["group"], s["status"], s["lots"]), ("homes", "Under Construction", 80))
         self.assertEqual((ps["Self Storage"]["status"], ps["Self Storage"]["group"]), ("Proposed", "business"))
+
+class Rolesville(unittest.TestCase):
+    def test_projects(self):
+        def f(i, n, st, lots="10", cls="R-1", case="MA 22-10; ANX 22-09", z=None):
+            return {"attributes": {"OBJECTID": i, "DevName": n, "Status": st, "dev_lots": lots, "CLASS": cls, "Zoning": z, "Case_": case,
+                                   "Click": '<a href="https://x.gov/projects/a" target="_top">a</a>', "dev_acres": "5"},
+                    "geometry": {"rings": [[[-78.4, 35.9], [-78.3, 35.9], [-78.3, 35.8], [-78.4, 35.9]]]}}
+        feats = [f(1, "Oak Run", "In Review"), f(2, "Dental Office", "Complete", lots="1", cls="CO-SUD"), f(3, "X", "Weird")]
+        ps = {p["name"]: p for p in rolesvillemap.fetch_projects(lambda u: {"features": feats})}
+        self.assertEqual(sorted(ps), ["Dental Office", "Oak Run"])
+        o = ps["Oak Run"]
+        self.assertEqual((o["group"], o["status"], o["lots"], o["number"], o["link"]), ("homes", "Proposed", 10, "MA 22-10", "https://x.gov/projects/a"))
+        self.assertEqual((ps["Dental Office"]["group"], ps["Dental Office"]["status"]), ("business", "Completed"))
+
+    def test_case_numbers(self):
+        items = scrape.extract_items("Item 5. Public hearing MA21-05 for 100 Main St. Item 6. SUP 20-02 Wallbrook")
+        self.assertEqual(sorted(i["case"] for i in items), ["MA 21-05", "SUP 20-02"])
 
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):

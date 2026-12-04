@@ -36,6 +36,7 @@ import wakeforest
 import wendellmap
 import knightdalemap
 import zebulonmap
+import rolesvillemap
 import opencities
 import raleighmap
 import iqm2
@@ -66,6 +67,7 @@ HS_ANNEX_RE = re.compile(r"\bA\d{2}-\d{2}\b")
 # Garner: CZ-25-03, CZ-MP-25-01, SUP-25-02, SP-25-12 ...
 GARNER_CASE_RE = re.compile(r"\b(?:CZ(?:-MP)?|SUP|REZ|RZ|SD|SP|SUB|VAR|ANX|AN|TA|MP|ZMA)-\d{2}-\d{2,3}\b", re.I)
 # Raleigh: Z-41-2026, TCZ-38-2026, AX-1-2024
+ROLESVILLE_CASE_RE = re.compile(r"\b(?:MA|ANX|SUP|SP|PR|CD|FP)\s?\d{2}-\d{2}\b")
 RALEIGH_CASE_RE = re.compile(r"\b(?:TCZ|Z|AX)-\d{1,3}-\d{4}\b")
 PIN_RE = re.compile(r"\b\d{10}\b")
 # Agenda item markers at line start: "4.A:", "a.", "7."
@@ -166,6 +168,7 @@ def extract_items(text):
         found.append((m, f"{m.group(1).upper()} {m.group(2)}-{int(m.group(3)):02d}"))
     for rx in (HS_CASE_RE, HS_ANNEX_RE, GARNER_CASE_RE, RALEIGH_CASE_RE):
         found += [(m, m.group(0).upper()) for m in rx.finditer(text)]
+    found += [(m, re.sub(r"^([A-Z]+)\s?", r"\1 ", m.group(0))) for m in ROLESVILLE_CASE_RE.finditer(text)]
     found.sort(key=lambda mc: mc[0].start())
     matches = [m for m, _ in found]
     starts = [m.end() for m in ITEM_RE.finditer(text)]  # where agenda items begin
@@ -575,7 +578,8 @@ def run_town(slug, today):
                    "wakeforest_arcgis": lambda: wakeforest.fetch_projects(),
                    "wendell_arcgis": lambda: wendellmap.fetch_projects(),
                    "knightdale_arcgis": lambda: knightdalemap.fetch_projects(),
-                   "zebulon_arcgis": lambda: zebulonmap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
+                   "zebulon_arcgis": lambda: zebulonmap.fetch_projects(),
+                   "rolesville_arcgis": lambda: rolesvillemap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
         merged, changes = devmap.merge(prev, current, today)
         from collections import Counter
         print(f"development map: {len(current)} projects; groups={dict(Counter(p.get('group') for p in current))}; "

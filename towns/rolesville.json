@@ -1,0 +1,50 @@
+{
+  "slug": "rolesville",
+  "name": "Rolesville",
+  "base": "https://www.rolesvillenc.gov",
+  "agendas": {
+    "type": "civicclerk",
+    "tenant": "rolesvillenc",
+    "categories": [
+      "Board of Commissioners",
+      "Planning Board",
+      "Board of Adjustment",
+      "Technical Review"
+    ],
+    "lookback_days": 120,
+    "lookahead_days": 120
+  },
+  "meetings": {
+    "type": "civicclerk"
+  },
+  "projects": {
+    "type": "rolesville_arcgis"
+  },
+  "display": {
+    "agenda_center": "https://rolesvillenc.portal.civicclerk.com/",
+    "map_page": "https://www.rolesvillenc.gov/planning",
+    "map_label": "Town Planning Page",
+    "contact": "the Rolesville Planning Department",
+    "meeting_place": "Rolesville Town Hall, 502 Southtown Circle",
+    "governing": "Board of Commissioners",
+    "agenda_due": null,
+    "canon": [
+      [
+        "commissioners",
+        "Board of Commissioners"
+      ],
+      [
+        "planning board",
+        "Planning Board"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ],
+      [
+        "technical review",
+        "Technical Review Committee"
+      ]
+    ]
+  }
+}
