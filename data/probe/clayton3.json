@@ -1,0 +1,158 @@
+[
+  {
+    "url": "https://townofclaytonnc.org/238",
+    "status": 200,
+    "final_url": "https://www.claytonnc.gov/238/Maps-GIS",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 119030,
+    "title": "Maps &amp; GIS | Clayton, NC",
+    "links": [
+      "https://townofclaytonnc.maps.arcgis.com/home/index.html"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "96ac1980bf2e3f1dbbf8bc2b201797f4"
+    ],
+    "snippets": [
+      "tqueryclasses='{\"wide-narrow\":\"min-width:25em\"}'> <div class=\"fr-view\"> <p style=\"text-align: center;\"><a href=\"https://townofclaytonnc.maps.arcgis.com/home/index.html\" data-pasted=\"true\">Online Mapping Portal</a></p> </div> <script type=\"text/javascript\"> $(document).ready(function (e) { renderSlideshowIfApplicable($('#divEditor' + '5e55cb27-7f57-46d6-909c-26b9c0df4"
+    ],
+    "scripts": [
+      "https://docaccess.com/docbox.js",
+      "/Assets/Scripts/jQuery/jquery-3.7.1.min.js",
+      "/Assets/Scripts/jQuery/jquery-migrate-3.6.0.min.js",
+      "/739942322.js",
+      "/Scripts/html5.js",
+      "/Assets/Scripts/AlpineJS/3.14.1/alpine.min.js",
+      "/Common/Controls/jquery-ui-1.14.2/jquery-ui.min.js",
+      "/Areas/Layout/Assets/Scripts/Search.js",
+      "/Assets/Scripts/APIClient.js",
+      "/Assets/Mystique/Shared/Scripts/Moment/Moment.min.js",
+      "/Assets/Scripts/SplashModal/SplashModalRender.js",
+      "/-1442400649.js"
+    ],
+    "iframes": [],
+    "text_head": "Maps &amp; GIS | Clayton, NC Skip to Main Content --> Government Services Business &amp; Development Explore Search Home Government Departments Planning Maps & GIS Maps &amp; GIS Here you can track ongoing development, find out who maintains streets, map out utility lines and even find your garbage day! The Town of Clayton&apos;s Geographic Information System (GIS) team works to allow the public and our staff to analyze the physical features of our Town - like streets, rivers, and utility lines - to help guide development and growth decisions. Online maps are updated regularly, but are not guaranteed to be the most recent. Future Land Use Active Development Clayton GIS Public Web App Clayton Address Lookup Public Utilities Transportation Planning Zoning &amp; Town Limits Street Maintenance"
+  },
+  {
+    "url": "https://www.townofclaytonnc.org/634",
+    "status": 200,
+    "final_url": "https://www.claytonnc.gov/634/FAQs",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 132200,
+    "title": "FAQs | Clayton, NC",
+    "links": [
+      "https://experience.arcgis.com/experience/59b293ca69f3451480c0be989433057f",
+      "https://townofclaytonnc.maps.arcgis.com/apps/instant/basic/index.html?appid=f042091e5b2d48758ab72762bd75138c",
+      "https://experience.arcgis.com/experience/e7d89940761a443e9362dd00254f7e56",
+      "https://townofclaytonnc.maps.arcgis.com/apps/instant/basic/index.html?appid=eb506e802af64e82ac4ab88ac2ba441d",
+      "https://experience.arcgis.com/experience/25ccd8505c524d698b260164b710237d",
+      "https://experience.arcgis.com/experience/d4183a8e3dc0413cac7769b696e8680e",
+      "https://experience.arcgis.com/experience/6aeaa23b5f1d43fb919a0937ba416c59",
+      "https://experience.arcgis.com/experience/176b5da1d47c473d8fa94fe33493cc80",
+      "/822/Public-Meetings-Hearings",
+      "/768/Technical-Review-Committee-TRC-Meetings",
+      "https://www.townofclaytonnc.org/822/Public-Meetings-Hearings",
+      "https://townofclaytonnc.civicweb.net/Portal/Subscribe.aspx",
+      "https://townofclaytonnc.civicweb.net/Portal/MeetingTypeList.aspx",
+      "mailto:permitsubmittals@townofclaytonnc.org",
+      "https://www.townofclaytonnc.org/239/Permits-Applications",
+      "https://townofclaytonnc.civicweb.net/Portal/CitizenEngagement.aspx"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "176b5da1d47c473d8fa94fe33493cc80",
+      "25ccd8505c524d698b260164b710237d",
+      "59b293ca69f3451480c0be989433057f",
+      "6aeaa23b5f1d43fb919a0937ba416c59",
+      "96ac1980bf2e3f1dbbf8bc2b201797f4",
+      "d4183a8e3dc0413cac7769b696e8680e",
+      "e7d89940761a443e9362dd00254f7e56",
+      "eb506e802af64e82ac4ab88ac2ba441d",
+      "f042091e5b2d48758ab72762bd75138c"
+    ],
+    "snippets": [
+      "em hasAccordionChildren\" role=\"menuitem\" tabindex=\"0\" id=\"SideItem1098\" data-pageid=\"1098\"> <div class=\"accordionNavItem\"> <a href=\"https://experience.arcgis.com/experience/59b293ca69f3451480c0be989433057f\" target=\"_self\" class=\"navMenuItem cpComponent\" data-type=\"SecondaryMenuItem\"><span lang=\"en\">Active Development Map</span></a> </div> </li> <li class=\"sideNavLi subMenuItem hasA",
+      "dionChildren\" role=\"menuitem\" tabindex=\"-1\" id=\"SideItem1100\" data-pageid=\"1100\"> <div class=\"accordionNavItem\"> <a href=\"https://townofclaytonnc.maps.arcgis.com/apps/instant/basic/index.html?appid=f042091e5b2d48758ab72762bd75138c\" target=\"_self\" class=\"navMenuItem cpComponent\" data-type=\"SecondaryMenuItem\"><span lang=\"en\">Clayton Address Lookup Map</span></a> </div> </li> <li clas",
+      "m hasAccordionChildren\" role=\"menuitem\" tabindex=\"-1\" id=\"SideItem1099\" data-pageid=\"1099\"> <div class=\"accordionNavItem\"> <a href=\"https://experience.arcgis.com/experience/e7d89940761a443e9362dd00254f7e56\" target=\"_self\" class=\"navMenuItem cpComponent\" data-type=\"SecondaryMenuItem\"><span lang=\"en\">Clayton GIS Public Web App Map</span></a> </div> </li> <li class=\"sideNavLi subMenuI"
+    ],
+    "scripts": [
+      "https://docaccess.com/docbox.js",
+      "/Assets/Scripts/jQuery/jquery-3.7.1.min.js",
+      "/Assets/Scripts/jQuery/jquery-migrate-3.6.0.min.js",
+      "/739942322.js",
+      "/Scripts/html5.js",
+      "/Assets/Scripts/AlpineJS/3.14.1/alpine.min.js",
+      "/Common/Controls/jquery-ui-1.14.2/jquery-ui.min.js",
+      "/Areas/Layout/Assets/Scripts/Search.js",
+      "/Assets/Scripts/APIClient.js",
+      "/Assets/Mystique/Shared/Scripts/Moment/Moment.min.js",
+      "/Assets/Scripts/SplashModal/SplashModalRender.js",
+      "/-1442400649.js"
+    ],
+    "iframes": [],
+    "text_head": "FAQs | Clayton, NC Skip to Main Content --> Government Services Business &amp; Development Explore Search Advisory Boards Board of Adjustment Downtown Development Advisory Board Planning Board Town Council Code Enforcement - Nuisance and Zoning Code Enforcement Maps Common Code Violations Complaints Yard Sales Code of Ordinances Engineering &amp; Inspections FAQs FAQs Historic Preservation Maps &amp; GIS Active Development Map Clayton Address Lookup Map Clayton GIS Public Web App Map Future Land Use Map Project &amp; Development Map Public Utilities Map Street Maintenance Map Transportation Planning Map Zoning &amp; Town Limits Map Permits &amp; Applications Projects &amp; Development Public Meetings &amp; Hearings Strategic and Master Plans Technical Review Committee (TRC) Meetings Unifie"
+  },
+  {
+    "url": "https://catalog.data.gov/dataset/current-development-activity",
+    "status": null,
+    "final_url": "https://catalog.data.gov/dataset/current-development-activity",
+    "content_type": "",
+    "bytes": 42,
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "url": "https://townofclaytonnc.org/822",
+    "status": 200,
+    "final_url": "https://www.claytonnc.gov/822/Public-Meetings-Hearings",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 127704,
+    "title": "Public Meetings &amp; Hearings | Clayton, NC",
+    "links": [
+      "https://experience.arcgis.com/experience/59b293ca69f3451480c0be989433057f",
+      "https://townofclaytonnc.maps.arcgis.com/apps/instant/basic/index.html?appid=f042091e5b2d48758ab72762bd75138c",
+      "https://experience.arcgis.com/experience/e7d89940761a443e9362dd00254f7e56",
+      "https://townofclaytonnc.maps.arcgis.com/apps/instant/basic/index.html?appid=eb506e802af64e82ac4ab88ac2ba441d",
+      "https://experience.arcgis.com/experience/25ccd8505c524d698b260164b710237d",
+      "https://experience.arcgis.com/experience/d4183a8e3dc0413cac7769b696e8680e",
+      "https://experience.arcgis.com/experience/6aeaa23b5f1d43fb919a0937ba416c59",
+      "https://experience.arcgis.com/experience/176b5da1d47c473d8fa94fe33493cc80",
+      "/822/Public-Meetings-Hearings",
+      "/768/Technical-Review-Committee-TRC-Meetings",
+      "https://townofclaytonnc.maps.arcgis.com/home/index.html",
+      "/CivicAlerts.aspx?AID=1109"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "176b5da1d47c473d8fa94fe33493cc80",
+      "25ccd8505c524d698b260164b710237d",
+      "59b293ca69f3451480c0be989433057f",
+      "6aeaa23b5f1d43fb919a0937ba416c59",
+      "96ac1980bf2e3f1dbbf8bc2b201797f4",
+      "d4183a8e3dc0413cac7769b696e8680e",
+      "e7d89940761a443e9362dd00254f7e56",
+      "eb506e802af64e82ac4ab88ac2ba441d",
+      "f042091e5b2d48758ab72762bd75138c"
+    ],
+    "snippets": [
+      "em hasAccordionChildren\" role=\"menuitem\" tabindex=\"0\" id=\"SideItem1098\" data-pageid=\"1098\"> <div class=\"accordionNavItem\"> <a href=\"https://experience.arcgis.com/experience/59b293ca69f3451480c0be989433057f\" target=\"_self\" class=\"navMenuItem cpComponent\" data-type=\"SecondaryMenuItem\"><span lang=\"en\">Active Development Map</span></a> </div> </li> <li class=\"sideNavLi subMenuItem hasA",
+      "dionChildren\" role=\"menuitem\" tabindex=\"-1\" id=\"SideItem1100\" data-pageid=\"1100\"> <div class=\"accordionNavItem\"> <a href=\"https://townofclaytonnc.maps.arcgis.com/apps/instant/basic/index.html?appid=f042091e5b2d48758ab72762bd75138c\" target=\"_self\" class=\"navMenuItem cpComponent\" data-type=\"SecondaryMenuItem\"><span lang=\"en\">Clayton Address Lookup Map</span></a> </div> </li> <li clas",
+      "m hasAccordionChildren\" role=\"menuitem\" tabindex=\"-1\" id=\"SideItem1099\" data-pageid=\"1099\"> <div class=\"accordionNavItem\"> <a href=\"https://experience.arcgis.com/experience/e7d89940761a443e9362dd00254f7e56\" target=\"_self\" class=\"navMenuItem cpComponent\" data-type=\"SecondaryMenuItem\"><span lang=\"en\">Clayton GIS Public Web App Map</span></a> </div> </li> <li class=\"sideNavLi subMenuI"
+    ],
+    "scripts": [
+      "https://docaccess.com/docbox.js",
+      "/Assets/Scripts/jQuery/jquery-3.7.1.min.js",
+      "/Assets/Scripts/jQuery/jquery-migrate-3.6.0.min.js",
+      "/739942322.js",
+      "/Scripts/html5.js",
+      "/Assets/Scripts/AlpineJS/3.14.1/alpine.min.js",
+      "/Common/Controls/jquery-ui-1.14.2/jquery-ui.min.js",
+      "/Areas/Layout/Assets/Scripts/Search.js",
+      "/Assets/Scripts/APIClient.js",
+      "/Assets/Mystique/Shared/Scripts/Moment/Moment.min.js",
+      "/Assets/Scripts/SplashModal/SplashModalRender.js",
+      "/-1442400649.js"
+    ],
+    "iframes": [],
+    "text_head": "Public Meetings &amp; Hearings | Clayton, NC Skip to Main Content --> Government Services Business &amp; Development Explore Search Advisory Boards Board of Adjustment Downtown Development Advisory Board Planning Board Town Council Code Enforcement - Nuisance and Zoning Code Enforcement Maps Common Code Violations Complaints Yard Sales Code of Ordinances Engineering &amp; Inspections FAQs FAQs Historic Preservation Maps &amp; GIS Active Development Map Clayton Address Lookup Map Clayton GIS Public Web App Map Future Land Use Map Project &amp; Development Map Public Utilities Map Street Maintenance Map Transportation Planning Map Zoning &amp; Town Limits Map Permits &amp; Applications Projects &amp; Development Public Meetings &amp; Hearings Strategic and Master Plans Technical Review Commi"
+  }
+]
