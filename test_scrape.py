@@ -6,6 +6,7 @@ import carymap
 import wakeforest
 import wendellmap
 import knightdalemap
+import zebulonmap
 import opencities
 import raleighmap
 import civicclerk
@@ -733,6 +734,20 @@ class Knightdale(unittest.TestCase):
         self.assertEqual((ps["Plaza"]["group"], ps["Plaza"]["status"]), ("business", "Proposed"))
         self.assertIn("Master Plan Under Review", ps["Plaza"]["description"])
         self.assertEqual(ps["Substation"]["group"], "other")
+
+class Zebulon(unittest.TestCase):
+    def test_projects(self):
+        def f(i, n, t, st=None, ph=" ", units=None):
+            return {"attributes": {"FID": i, "Project": n, "Type": t, "Status": st, "Phase": ph, "ResidentialUnits": units,
+                                   "Plans": "https://x.org/p", "Address": "1 Main St"}, "geometry": {"x": -78.3, "y": 35.8}}
+        dev = [f(1, "Sidney Creek", "Residential", "C Under Construction", " 3", 80), f(2, "Old Mall", "Commercial", "D Completed"),
+               f(3, "Nine", "Residential", "A Proposed")]
+        pba = [f(10, "The Nine", "Residential"), f(11, "Self Storage", "Commercial")]
+        ps = {p["name"]: p for p in zebulonmap.fetch_projects(lambda u: {"features": pba if "Pending" in u else dev})}
+        self.assertEqual(sorted(ps), ["Nine", "Old Mall", "Self Storage", "Sidney Creek (phase 3)"])
+        s = ps["Sidney Creek (phase 3)"]
+        self.assertEqual((s["group"], s["status"], s["lots"]), ("homes", "Under Construction", 80))
+        self.assertEqual((ps["Self Storage"]["status"], ps["Self Storage"]["group"]), ("Proposed", "business"))
 
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):

@@ -1,0 +1,38 @@
+{
+  "slug": "zebulon",
+  "name": "Zebulon",
+  "base": "https://www.townofzebulon.org",
+  "agendas": {
+    "type": "none"
+  },
+  "meetings": {
+    "type": "none"
+  },
+  "projects": {
+    "type": "zebulon_arcgis"
+  },
+  "display": {
+    "agenda_center": "https://www.townofzebulon.org/documents/government/agendas-and-minutes/23313799",
+    "agenda_note": "Agenda on the town's site",
+    "map_page": "https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525",
+    "map_label": "Interactive Development Map",
+    "contact": "the Zebulon Planning Department",
+    "meeting_place": "Zebulon Town Hall, 1003 N. Arendell Avenue",
+    "governing": "Board of Commissioners",
+    "agenda_due": null,
+    "canon": [
+      [
+        "commissioners",
+        "Board of Commissioners"
+      ],
+      [
+        "planning board",
+        "Planning Board"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ]
+    ]
+  }
+}
