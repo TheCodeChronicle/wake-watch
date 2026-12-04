@@ -133,6 +133,10 @@ def probe(url):
             rec["search_hits"] = [f"{x['owner']}|{x['type']}|{x['title']}|{x.get('url') or x['id']}" for x in json.loads(text).get("results", [])]
         except Exception as ex:
             rec["search_error"] = str(ex)
+    if "thrillshare" in url or "townofzebulon.org/documents" in url:
+        rec["doc_pdfs"] = sorted(set(re.findall(r"https?:[^\"'\\ ]+?\.pdf", text)))[:25]
+        rec["doc_ctx"] = [re.sub(r"\s+", " ", text[max(0, m.start() - 300): m.end() + 500]) for m in list(re.finditer(r"(?i)agenda", text[2000:]))[:3]]
+        rec["doc_json"] = [m.group(0)[:300] for m in list(re.finditer(r'"(?:fileName|file_name|document_url|documentUrl|download_url)"\s*:\s*"[^"]+"', text))[:8]]
     if "GetCalendarMeetings" in url and text.lstrip().startswith("{"):
         try:
             ms = json.loads(text)["d"]
