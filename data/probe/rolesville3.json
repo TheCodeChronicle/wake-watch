@@ -1,0 +1,660 @@
+[
+  {
+    "url": "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=3&returnGeometry=false&f=json",
+    "status": 200,
+    "final_url": "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=3&returnGeometry=false&f=json",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 8228,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [
+      "me\":\"FID\",\"uniqueIdField\":{\"name\":\"FID\",\"isSystemMaintained\":true},\"globalIdFieldName\":\"\",\"geometryProperties\":{\"shapeLengthFieldName\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolyline\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"FID\",\"type\":\"esriFieldTypeOID\",\"alias\":\"FID\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"STREET_",
+      "ame\":\"FID\",\"isSystemMaintained\":true},\"globalIdFieldName\":\"\",\"geometryProperties\":{\"shapeLengthFieldName\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolyline\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"FID\",\"type\":\"esriFieldTypeOID\",\"alias\":\"FID\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"STREET_ID\",\"type\":\"esriFieldTypeInte",
+      "Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolyline\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"FID\",\"type\":\"esriFieldTypeOID\",\"alias\":\"FID\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"STREET_ID\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"STREET_ID\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"CARTONAME\",\"t"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "service_names": [],
+    "json_head": "{\"objectIdFieldName\":\"FID\",\"uniqueIdField\":{\"name\":\"FID\",\"isSystemMaintained\":true},\"globalIdFieldName\":\"\",\"geometryProperties\":{\"shapeLengthFieldName\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolyline\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"FID\",\"type\":\"esriFieldTypeOID\",\"alias\":\"FID\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"STREET_ID\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"STREET_ID\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"CARTONAME\",\"type\":\"esriFieldTypeString\",\"alias\":\"CARTONAME\",\"sqlType\":\"sqlTypeOther\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"LABELNAME\",\"type\":\"esriFieldTypeString\",\"alias\":\"LABELNAME\",\"sqlType\":\"sqlTypeOther\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"FRLEFT_A\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"FRLEFT_A\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"TOLEFT_A\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"TOLEFT_A\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"FRRIGHT_A\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"FRRIGHT_A\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"TORIGHT_A\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"TORIGHT_A\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"L_ZIPNAME\",\"type\":\"esriFieldTypeString\",\"alias\":\"L_ZIPNAME\",\"sqlType\":\"sqlTypeOther\",\"length\":25,\"domain\":null,\"defaultValue\":null},{\"name\":\"R_ZIPNAME\",\"type\":\"esriFieldTypeString\",\"alias\":\"R_ZIPNAME\",\"sqlType\":\"sqlTypeOther\",\"length\":25,\"domain\":null,\"defaultValue\":null},{\"name\":\"ZIP_L\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"ZIP_L\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"ZIP_R\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"ZIP_R\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"CLASSNAME\",\"type\":\"esriFieldTypeString\",\"alias\":\"CLASSNAME\",\"sqlType\":\"sqlTypeOther\",\"length\":5,\"domain\":null,\"defaultValue\":null},{\"name\":\"STID\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"STID\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"STATEROAD\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"STATEROAD\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"CORP\",\"type\":\"esriFieldTypeString\",\"alias\":\"CORP\",\"sqlType\":\"sqlTypeOther\",\"length\":10,\"domain\":null,\"defaultValue\":null},{\"name\":\"DIR_PRE\",\"type\":\"esriFieldTypeString\",\"alias\":\"DIR_PRE\",\"sqlType\":\"sqlTypeOther\",\"length\":2,\"domain\":null,\"defaultValue\":null},{\"name\":\"STNAME\",\"type\":\"esriFieldTypeString\",\"alias\":\"STNAME\",\"sqlType\":\"sqlTypeOther\",\"length\":25,\"domain\":null,\"defaultValue\":null},{\"name\":\"STYPE\",\"type\":\"esriFieldTypeString\",\"alias\":\"STYPE\",\"sqlType\":\"sqlTypeOther\",\"length\":8,\"domain\":null,\"defaultValue\":null},{\"name\":\"DIR_SUF\",\"type\":\"esriFieldTypeString\",\"alias\":\"DIR_SUF\",\"sqlType\":\"sqlTypeOther\",\"length\":2,\"domain\":null,\"defaultValue\":null},{\"name\":\"FRLEFT\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"FRLEFT\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"TOLEFT\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"TOLEFT\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"FRRIGHT\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"FRRIGHT\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"TORIGHT\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"TORIGHT\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"SPEED\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"SPEED\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"F_ELEV\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"F_ELEV\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"T_ELEV\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"T_ELEV\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"ONE_WAY\",\"type\":\"esriFieldTypeString\",\"alias\":\"ONE_WAY\",\"sqlType\":\"sqlTypeOther\",\"length\":2,\"domain\":null,\"defaultValue\":null},{\"name\":\"FT_COST\",\"type\":\"esriFieldTypeDouble\",\"alias\":\"FT_COST\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"TF_COST\",\"type\":\"esriFieldTypeDouble\",\"alias\":\"TF_COST\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"CARTO_LEVE\",\"type\":\"esriFieldTypeString\",\"alias\":\"CARTO_LEVE\",\"sqlType\":\"sqlTypeOther\",\"length\":10,\"domain\":null,\"defaultValue\":null},{\"name\":\"INPUT_\",\"type\":\"esriFieldTypeString\",\"alias\":\"INPUT_\",\"sqlType\":\"sqlTypeOther\",\"length\":4,\"domain\":null,\"defaultValue\":null},{\"name\":\"CLASS\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"CLASS\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"STSEG\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"STSEG\",\"sqlType\":\"sqlTypeOther\",\"domain\":null,\"defaultValue\":null},{\"name\":\"STATE\",\"type\":\"esriFieldTypeString\",\"alias\":\"STATE\",\"sqlType\":\"sqlTypeOther\",\"length\":2,\"domain\":null,\"defaultValue\":null},{\"name\":\"COMMENTS\",\"type\":\"esriFieldTypeString\",\"alias\":\"COMMENTS\",\"sqlType\":\"sqlTypeOther\",\"length\":254,\"domain\":null,\"defaultValue\":null},{\"name\":\"CREATE_DAT\",\"type\":\"esriFieldTypeDate\",\"alias\":\"CREATE_DAT\",\"sqlType\":\"sqlTypeOther\",\"length\":8,\"domain\":null,\"defaultValue\":null},{\"name\":\"CREATE_WHO\",\"type\":\"esriFieldTypeString\",\"alias\":\"CREATE_WHO\",\"sqlType\":\"sqlTypeOther\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"EDIT_DATE\",\"type\":\"esriFieldTypeDate\",\"alias\":\"EDIT_DATE\",\"sqlType\":\"sqlTypeOther\",\"length\":8,\"domain\":null,\"defaultValue\":null},{\"name\":\"EDIT_WHO\",\"type\":\"esriFieldTypeString\",\"alias\":\"EDIT_WHO\",\"sqlType\":\"sqlTypeOther\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"FLAG\",\"type\":\"esriFieldTypeString\",\"alias\":\"FLAG\",\"sqlType\":\"sqlTypeOther\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"OPID\",\"type\":\"esriFieldTypeString\",\"alias\":\"OPID\",\"sqlType\":\"sqlTypeOther\",\"length\":4,\"domain\":null,\"defaultValue\":null},{\"name\":\"Shape__Length\",\"type\":\"esriFieldTypeDouble\",\"alias\":\"Shape__Length\",\"sqlType\":\"sqlTypeDouble\",\"domain\":null,\"defaultValue\":null}],\"exceededTransferLimit\":true,\"features\":[{\"attributes\":{\"FID\":1,\"STREET_ID\":39266,\"CARTONAME\":\"Granite Creek Dr\",\"LABELNAME\":\"GRANITE CREEK DR\",\"FRLEFT_A\":401,\"TOLEFT_A\":475,\"FRRIGHT_A\":400,\"TORIGHT_A\":474,\"L_ZIPNAME\":\"ROLESVILLE\",\"R_ZIPNAME\":\"ROLESVILLE\",\"ZIP_L\":27571,\"ZIP_R\":27571,\"CLASSNAME\":\"CITY\",\"STID\":29931,\"STATEROAD\":0,\"CORP\":\"RO\",\"DIR_PRE\":\" \",\"STNAME\":\"Granite Creek\",\"STYPE\":\"Dr\",\"DIR_SUF\":\" \",\"FRLEFT\":401,\"TOLEFT\":475,\"FRRIGHT\":400,\"TORIGHT\":474,\"SPEED\":25,\"F_ELEV\":8,\"T_ELEV\":8,\"ONE_WAY\":\"BI\",\"FT_COST\":0.75201892,\"TF_COST\":0.75201892,\"CARTO_LEVE\":\" \",\"INPUT_\":\"ROW\",\"CLASS\":16,\"STSEG\":0,\"STATE\":\"NC\",\"COMMENTS\":\" \",\"CREATE_DAT\":946684800000,\"CREATE_WHO\":\"SYSTEM\",\"EDIT_DATE\":1515110400000,\"EDIT_WHO\":\"MDCARLSEN\",\"FLAG\":\" \",\"OPID\":\" \",\"Shape__Length\":620.49001846087651}},{\"attributes\":{\"FID\":2,\"STREET_ID\":57032,\"CARTONAME\":\"Granitic Dr\",\"LABELNAME\":\"GRANITIC DR\",\"FRLEFT_A\":5107,\"TOLEFT_A\":5113,\"FRRIGHT_A\":5106,\"TORIGHT_A\":5112,\"L_ZIPNAME\":\"ROLESVILLE\",\"R_ZIPNAME\":\"ROLESVILLE\",\"ZIP_L\":27571,\"ZIP_R\":27571,\"CLASSNAME\":\"CITY\",\"STID\":33262,\"STATEROAD\":0,\"CORP\":\"RO\",\"DIR_PRE\":\" \",\"STNAME\":\"Granitic\",\"STYPE\":\"Dr\",\"DIR_SUF\":\" \",\"FRLEFT\":5107,\"TOLEFT\":5113,\"FRRIGHT\":5106,\"TORIGHT\":5112,\"SPEED\":25,\"F_ELEV\":8,\"T_ELEV\":8,\"ONE_WAY\":\"BI\",\"FT_COST\":0.07664144,\"TF_COST\":0.07664144,\"CARTO_LEVE\":\"\\u003cNull\\u003e\",\"INPUT_\":\"ROW\",\"CLASS\":16,\"STSEG\":-1,\"STATE\":\"NC\",\"COMMENTS\":\" \",\"CREATE_DAT\":1401840000000,\"CREATE_WHO\":\"MDCARLSEN\",\"EDIT_DATE\":1515110400000,\"EDIT_WHO\":\"MDCARLSEN\",\"FLAG\":\" \",\"OPID\":\" \",\"Shape__Length\":63.205329050729112}},{\"attributes\":{\"FID\":3,\"STREET_ID\":55480,\"CARTONAME\":\"Ambrose Dr\",\"LABELNAME\":\" \",\"FRLEFT_A\":1001,\"TOLEFT_A\":1011,\"FRRIGHT_A\":1000,\"TORIGHT_A\":1010,\"L_ZIPNAME\":\"ROLESVILLE\",\"R_ZIPNAME\":\"ROLESVILLE\",\"ZIP_L\":27571,\"ZIP_R\":27571,\"CLASSNAME\":\"CITY\",\"STID\":32321,\"STATEROAD\":0,\"CORP\":\"RO\",\"DIR_PRE\":\" \",\"STNAME\":\"Ambrose\",\"STYPE\":\"Dr\",\"DIR_SUF\":\" \",\"FRLEFT\":1001,\"TOLEFT\":1011,\"FRRIGHT\":1000,\"TORIGHT\":1010,\"SPEED\":25,\"F_ELEV\":8,\"T_ELEV\":8,\"ONE_WAY\":\"BI\",\"FT_COST\":0.10007992,\"TF_COST\":0.10007992,\"CARTO_LEVE\":\"\\u003cNull\\u003e\",\"INPUT_\":\"ROW\",\"CLASS\":16,\"STSEG\":-1,\"STATE\":\"NC\",\"COMMENTS\":\" \",\"CREATE_DAT\":1340323200000,\"CREATE_WHO\":\"MDCARLSEN\",\"EDIT_DATE\":1515110400000,\"EDIT_WHO\":\"MDCARLSEN\",\"FLAG\":\" \",\"OPID\":\" \",\"Shape__Length\":82.611643419773046}}]}"
+  },
+  {
+    "url": "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json",
+    "status": 200,
+    "final_url": "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 13,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "service_names": [],
+    "json_head": "{\"count\":701}"
+  },
+  {
+    "url": "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Developments_WFL1/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json",
+    "status": 200,
+    "final_url": "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Developments_WFL1/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 12,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "service_names": [],
+    "json_head": "{\"count\":69}"
+  },
+  {
+    "url": "https://www.arcgis.com/sharing/rest/content/items/690e2298967b4a66bf7154f250fcfa8c/data?f=json",
+    "status": 200,
+    "final_url": "https://www.arcgis.com/sharing/rest/content/items/690e2298967b4a66bf7154f250fcfa8c/data?f=json",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 8263,
+    "title": null,
+    "links": [
+      "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/0",
+      "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/3",
+      "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/2",
+      "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/1",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "e1f1a111d4ec41c98be144cb463deab4"
+    ],
+    "snippets": [
+      "{\"operationalLayers\":[{\"id\":\"Town_of_Rolesville_Developments_WFL1_5192\",\"layerType\":\"ArcGISFeatureLayer\",\"url\":\"https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/0\",\"visibility\":true,\"opacity\":0.7,\"title\":\"Town of Rolesville Developments_WFL1 - Developments\",\"ite",
+      "{\"operationalLayers\":[{\"id\":\"Town_of_Rolesville_Developments_WFL1_5192\",\"layerType\":\"ArcGISFeatureLayer\",\"url\":\"https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/0\",\"visibility\":true,\"opacity\":0.7,\"title\":\"Town of Rolesville Developments_WFL1 - Developments\",\"itemId\":\"e1f1a111d4ec41c98be144cb463deab4\",\"laye",
+      "{\"operationalLayers\":[{\"id\":\"Town_of_Rolesville_Developments_WFL1_5192\",\"layerType\":\"ArcGISFeatureLayer\",\"url\":\"https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/0\",\"visibility\":true,\"opacity\":0.7,\"title\":\"Town of Rolesville Developments_WFL1 - Developments\",\"itemId\":\"e1f1a111d4ec41c98be144cb463deab4\",\"layerDefinition\":{\"drawingInfo\":",
+      "r\":{\"type\":\"uniqueValue\",\"field1\":\"Status\",\"fieldDelimiter\":\",\",\"defaultSymbol\":{\"color\":[44,44,101,0],\"outline\":{\"color\":[110,110,110,255],\"width\":0.7,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriSFS\",\"style\":\"esriSFSSolid\"},\"defaultLabel\":\"\",\"uniqueValueInfos\":[{\"symbol\":{\"color\":[255,255,0,255],\"outline\":{\"color\":[0,0,0,255],\"width\":0.4,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriS",
+      "Value\",\"field1\":\"Status\",\"fieldDelimiter\":\",\",\"defaultSymbol\":{\"color\":[44,44,101,0],\"outline\":{\"color\":[110,110,110,255],\"width\":0.7,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriSFS\",\"style\":\"esriSFSSolid\"},\"defaultLabel\":\"\",\"uniqueValueInfos\":[{\"symbol\":{\"color\":[255,255,0,255],\"outline\":{\"color\":[0,0,0,255],\"width\":0.4,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriSFS\",\"style\":\"esriS",
+      "\",\"fieldDelimiter\":\",\",\"defaultSymbol\":{\"color\":[44,44,101,0],\"outline\":{\"color\":[110,110,110,255],\"width\":0.7,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriSFS\",\"style\":\"esriSFSSolid\"},\"defaultLabel\":\"\",\"uniqueValueInfos\":[{\"symbol\":{\"color\":[255,255,0,255],\"outline\":{\"color\":[0,0,0,255],\"width\":0.4,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriSFS\",\"style\":\"esriSFSSolid\"},\"value\":\"Comp"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "dash_layers": [
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer",
+      "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/0",
+      "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/1",
+      "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/2",
+      "https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/3"
+    ],
+    "dash_items": [
+      "e1f1a111d4ec41c98be144cb463deab4"
+    ],
+    "json_head": "{\"operationalLayers\":[{\"id\":\"Town_of_Rolesville_Developments_WFL1_5192\",\"layerType\":\"ArcGISFeatureLayer\",\"url\":\"https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/0\",\"visibility\":true,\"opacity\":0.7,\"title\":\"Town of Rolesville Developments_WFL1 - Developments\",\"itemId\":\"e1f1a111d4ec41c98be144cb463deab4\",\"layerDefinition\":{\"drawingInfo\":{\"renderer\":{\"type\":\"uniqueValue\",\"field1\":\"Status\",\"fieldDelimiter\":\",\",\"defaultSymbol\":{\"color\":[44,44,101,0],\"outline\":{\"color\":[110,110,110,255],\"width\":0.7,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriSFS\",\"style\":\"esriSFSSolid\"},\"defaultLabel\":\"\",\"uniqueValueInfos\":[{\"symbol\":{\"color\":[255,255,0,255],\"outline\":{\"color\":[0,0,0,255],\"width\":0.4,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriSFS\",\"style\":\"esriSFSSolid\"},\"value\":\"Complete\",\"label\":\"Complete\"},{\"symbol\":{\"color\":[101,168,67,255],\"outline\":{\"color\":[0,0,0,255],\"width\":0.4,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriSFS\",\"style\":\"esriSFSSolid\"},\"value\":\"In Review\",\"label\":\"In Review\"},{\"symbol\":{\"color\":[255,170,0,255],\"outline\":{\"color\":[0,0,0,255],\"width\":0.4,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriSFS\",\"style\":\"esriSFSSolid\"},\"value\":\"Under Construction\",\"label\":\"Under Construction\"}]},\"labelingInfo\":[{\"labelExpression\":null,\"labelExpressionInfo\":{\"expression\":\"$feature[\\\"DevName\\\"]\",\"value\":\"{DevName}\"},\"useCodedValues\":true,\"maxScale\":0,\"minScale\":0,\"where\":null,\"labelPlacement\":\"esriServerPolygonPlacementAlwaysHorizontal\",\"symbol\":{\"color\":[0,0,0,255],\"type\":\"esriTS\",\"backgroundColor\":null,\"borderLineColor\":null,\"borderLineSize\":null,\"haloSize\":0.75,\"haloColor\":[255,255,255,255],\"verticalAlignment\":\"bottom\",\"horizontalAlignment\":\"left\",\"rightToLeft\":false,\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"text\":\"\",\"rotated\":false,\"kerning\":true,\"font\":{\"size\":9,\"style\":\"normal\",\"decoration\":\"none\",\"weight\":\"bold\",\"family\":\"Arial Unicode MS\"}}}]}},\"showLabels\":true},{\"id\":\"Town_of_Rolesville_Developments_WFL1_9844\",\"layerType\":\"ArcGISFeatureLayer\",\"url\":\"https://services5.arcgis.com/hWeFCqXp2ayouIVC/arcgis/rest/services/Town_of_Rolesville_Developments_WFL1/FeatureServer/3\",\"visibility\":true,\"opacity\":0.7,\"title\":\"Town of Rolesville Developments_WFL1 - Developments\",\"itemId\":\"e1f1a111d4ec41c98be144cb463deab4\",\"layerDefinition\":{\"drawingInfo\":{\"renderer\":{\"authoringInfo\":{\"colorRamp\":{\"type\":\"multipart\",\"colorRamps\":[{\"type\":\"algorithmic\",\"algorithm\":\"esriCIELabAlgorithm\",\"fromColor\":[227,25,28,255],\"toColor\":[227,25,28,255]},{\"type\":\"algorithmic\",\"algorithm\":\"esriCIELabAlgorithm\",\"fromColor\":[55,126,184,255],\"toColor\":[55,126,184,255]},{\"type\":\"algorithmic\",\"algorithm\":\"esriCIELabAlgorithm\",\"fromColor\":[77,176,74,255],\"toColor\":[77,176,74,255]}]}},\"type\":\"uniqueValue\",\"field1\":\"Status\",\"fieldDelimiter\":\",\",\"uniqueValueInfos\":[{\"symbol\":{\"color\":[255,255,0,255],\"outline\":{\"color\":[0,0,0,255],\"width\":0.4,\"type\":\"esriSLS\",\"style\":\"esriSLSSolid\"},\"type\":\"esriSFS\",\""
+  },
+  {
+    "url": "https://rolesvillenc.api.civicclerk.com/v1/Events?$top=60&$filter=startDateTime%20gt%202026-10-01T00:00:00Z",
+    "status": 200,
+    "final_url": "https://rolesvillenc.api.civicclerk.com/v1/Events?$top=60&$filter=startDateTime%20gt%202026-10-01T00:00:00Z",
+    "content_type": "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
+    "bytes": 53497,
+    "title": null,
+    "links": [
+      "https://rolesvillenc.api.civicclerk.com/v1/$metadata#Events",
+      "https://rolesvillenc.api.civicclerk.com/v1/Events?$top=45&$filter=startDateTime%20gt%202026-10-01T00%3A00%3A00Z&$skiptoken=id-119"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [
+      "{\"@odata.context\":\"https://rolesvillenc.api.civicclerk.com/v1/$metadata#Events\",\"value\":[{\"id\":15,\"eventName\":\"Parks & Recreation Advisory Board\",\"eventDescription\":\"\",\"eventTemplateId\":26,\"eventDate\":\"2026-11-18T18:00:00Z\",\"startDateTime\":\"2026-11-18T18:00:00Z\",\"secondaryIanaTimeZone\":\"\",\"sec",
+      "ocialMediaModel\":{\"id\":0,\"eventId\":0,\"sendToFacebookLive\":false,\"facebookLiveEmbedCode\":null},\"publishedFiles\":[]}],\"@odata.nextLink\":\"https://rolesvillenc.api.civicclerk.com/v1/Events?$top=45&$filter=startDateTime%20gt%202026-10-01T00%3A00%3A00Z&$skiptoken=id-119\"}"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "events_summary": [
+      {
+        "id": 15,
+        "eventName": "Parks & Recreation Advisory Board",
+        "categoryName": "Parks & Recreation Advisory Board",
+        "startDateTime": "2026-11-18T18:00:00Z",
+        "agendaId": 1441,
+        "agendaName": "November 18, 2026",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3075,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-11-13T10:00:34.113Z",
+            "publishBy": null,
+            "name": "20261118_PARAB_Agenda",
+            "url": "stream/ROLESVILLENC/fc77f39f-49b8-4724-81e5-f4700de369e8.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3076,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-11-13T10:00:34.113Z",
+            "publishBy": null,
+            "name": "20261118_PARAB_AgendaPacket",
+            "url": "stream/ROLESVILLENC/e4081e07-0dfd-4ba0-8aa9-8138e1572244.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 15,
+          "eventId": 0,
+          "address1": "Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 17,
+        "eventName": "Parks & Recreation Advisory Board",
+        "categoryName": "Parks & Recreation Advisory Board",
+        "startDateTime": "2027-01-27T18:00:00Z",
+        "agendaId": 0,
+        "agendaName": null,
+        "hasAgenda": false,
+        "isPublished": "Published",
+        "publishedFiles": [],
+        "eventLocation": {
+          "id": 17,
+          "eventId": 0,
+          "address1": "Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 19,
+        "eventName": "Parks & Recreation Advisory Board",
+        "categoryName": "Parks & Recreation Advisory Board",
+        "startDateTime": "2027-03-24T18:00:00Z",
+        "agendaId": 0,
+        "agendaName": null,
+        "hasAgenda": false,
+        "isPublished": "Published",
+        "publishedFiles": [],
+        "eventLocation": {
+          "id": 19,
+          "eventId": 0,
+          "address1": "Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 21,
+        "eventName": "Parks & Recreation Advisory Board",
+        "categoryName": "Parks & Recreation Advisory Board",
+        "startDateTime": "2027-05-26T18:00:00Z",
+        "agendaId": 0,
+        "agendaName": null,
+        "hasAgenda": false,
+        "isPublished": "Published",
+        "publishedFiles": [],
+        "eventLocation": {
+          "id": 21,
+          "eventId": 0,
+          "address1": "Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 25,
+        "eventName": "Board of Commissioners Meeting",
+        "categoryName": "Board of Commissioners",
+        "startDateTime": "2026-10-08T18:30:00Z",
+        "agendaId": 31,
+        "agendaName": "October 8, 2026",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3038,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-02T13:45:25.55Z",
+            "publishBy": null,
+            "name": "BOC Meeting _20261008",
+            "url": "stream/ROLESVILLENC/09f5298d-47d5-4ba7-9f24-ffc36f253c6e.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3039,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-10-02T13:45:25.55Z",
+            "publishBy": null,
+            "name": "BOC Meeting _20261008",
+            "url": "stream/ROLESVILLENC/94bbeca2-fbb6-4b38-b6cf-858dbe815eeb.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 25,
+          "eventId": 0,
+          "address1": "Rolesville Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 36,
+        "eventName": "Board of Commissioners Meeting",
+        "categoryName": "Board of Commissioners",
+        "startDateTime": "2026-10-20T18:30:00Z",
+        "agendaId": 39,
+        "agendaName": "October 20, 2026",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3058,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-15T16:07:41.017Z",
+            "publishBy": null,
+            "name": "BOC Meeting _20261020",
+            "url": "stream/ROLESVILLENC/504ac8f7-27fd-473c-a409-af69fe8c2d59.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3059,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-10-15T16:07:41.017Z",
+            "publishBy": null,
+            "name": "BOC AgendaPacket _20261020",
+            "url": "stream/ROLESVILLENC/5b90173a-4273-4c7c-8169-49785265553d.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 36,
+          "eventId": 0,
+          "address1": "Rolesville Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 37,
+        "eventName": "Board of Commissioners Meeting",
+        "categoryName": "Board of Commissioners",
+        "startDateTime": "2026-11-05T18:30:00Z",
+        "agendaId": 33,
+        "agendaName": "November 5, 2026",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3067,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-29T10:26:03.55Z",
+            "publishBy": null,
+            "name": "BOC_Agenda_20261105",
+            "url": "stream/ROLESVILLENC/1ae19040-9092-4aaa-a3ca-48ba6256e836.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3068,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-10-29T10:27:53.65Z",
+            "publishBy": null,
+            "name": "BOC_Agenda_20261105",
+            "url": "stream/ROLESVILLENC/51c07fe8-6c5d-4b25-a8f2-192ab5a8dee6.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 37,
+          "eventId": 0,
+          "address1": "Rolesville Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 50,
+        "eventName": "Board of Commissioners Meeting",
+        "categoryName": "Board of Commissioners",
+        "startDateTime": "2026-11-17T18:30:00Z",
+        "agendaId": 40,
+        "agendaName": "November 17, 2026",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3081,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-11-13T11:53:01.803Z",
+            "publishBy": null,
+            "name": "BOC_Agenda_20261117",
+            "url": "stream/ROLESVILLENC/527b8cfd-4713-48ba-9c38-fd860c5b3111.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3082,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-11-13T11:53:01.803Z",
+            "publishBy": null,
+            "name": "BOC_Agenda_20261117",
+            "url": "stream/ROLESVILLENC/dc97bd6e-3014-4d43-b001-a96af234c664.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 50,
+          "eventId": 0,
+          "address1": "Rolesville Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 51,
+        "eventName": "Board of Commissioners Meeting",
+        "categoryName": "Board of Commissioners",
+        "startDateTime": "2026-12-01T18:30:00Z",
+        "agendaId": 35,
+        "agendaName": "December 1, 2026",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 5077,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-11-25T13:53:56.47Z",
+            "publishBy": null,
+            "name": "BOC_Agenda_20261201",
+            "url": "stream/ROLESVILLENC/01bac191-53a4-42d7-80b7-7d70ce31cc2a.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 5079,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-12-01T14:13:54.883Z",
+            "publishBy": null,
+            "name": "BOC_AgendaPacket_20261201",
+            "url": "stream/ROLESVILLENC/f91b8569-0f3e-4e9f-ad71-9d6e7d716b2a.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 51,
+          "eventId": 0,
+          "address1": "Rolesville Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 100,
+        "eventName": "Planning Board",
+        "categoryName": "Planning Board",
+        "startDateTime": "2026-10-26T19:00:00Z",
+        "agendaId": 1439,
+        "agendaName": "Planning Board Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3062,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-22T09:46:18.467Z",
+            "publishBy": null,
+            "name": "20261026_PB_Agenda",
+            "url": "stream/ROLESVILLENC/01bac0db-85de-4d91-8797-e1405d7c669a.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3063,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-10-22T09:46:23.97Z",
+            "publishBy": null,
+            "name": "20261026_PB_AgendaPacket",
+            "url": "stream/ROLESVILLENC/ba94d1e2-4c8e-4f4f-8fb5-3cdcc3f576c7.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 100,
+          "eventId": 0,
+          "address1": "Rolesville Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 101,
+        "eventName": "Planning Board",
+        "categoryName": "Planning Board",
+        "startDateTime": "2026-11-16T19:00:00Z",
+        "agendaId": 1443,
+        "agendaName": "Planning Board Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 4077,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-11-16T08:35:56.397Z",
+            "publishBy": null,
+            "name": "PB_Agenda_20261116",
+            "url": "stream/ROLESVILLENC/bebb2147-b243-4b06-8f60-d7b08fd0c878.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 4078,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-11-16T08:37:24.8Z",
+            "publishBy": null,
+            "name": "PB_Agenda_20261116",
+            "url": "stream/ROLESVILLENC/ecd52da6-4c07-4e5a-ae31-a9b3fafafc4f.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 101,
+          "eventId": 0,
+          "address1": "Rolesville Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 102,
+        "eventName": "Planning Board",
+        "categoryName": "Planning Board",
+        "startDateTime": "2026-12-14T19:00:00Z",
+        "agendaId": 1444,
+        "agendaName": "Planning Board Meeting",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [],
+        "eventLocation": {
+          "id": 102,
+          "eventId": 0,
+          "address1": "Rolesville Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 115,
+        "eventName": "Parks & Recreation Advisory Board",
+        "categoryName": "Parks & Recreation Advisory Board",
+        "startDateTime": "2026-10-28T18:00:00Z",
+        "agendaId": 1440,
+        "agendaName": "October 28, 2026",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [
+          {
+            "id": 0,
+            "fileId": 3052,
+            "publishTo": null,
+            "type": "Agenda",
+            "publishOn": "2026-10-23T09:08:49.78Z",
+            "publishBy": null,
+            "name": "20261028_PARAB_Agenda",
+            "url": "stream/ROLESVILLENC/6c4f5466-46d9-45f6-8221-61fb91dc1e81.pdf",
+            "sort": 1,
+            "fileType": 1,
+            "streamUrl": null
+          },
+          {
+            "id": 0,
+            "fileId": 3053,
+            "publishTo": null,
+            "type": "Agenda Packet",
+            "publishOn": "2026-10-23T09:08:49.78Z",
+            "publishBy": null,
+            "name": "20261028_PARAB_AgendaPacket",
+            "url": "stream/ROLESVILLENC/f2f3774f-db54-4c75-b93f-535839cb8eb4.pdf",
+            "sort": 2,
+            "fileType": 2,
+            "streamUrl": null
+          }
+        ],
+        "eventLocation": {
+          "id": 115,
+          "eventId": 0,
+          "address1": "Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 117,
+        "eventName": "Parks & Recreation Advisory Board",
+        "categoryName": "Parks & Recreation Advisory Board",
+        "startDateTime": "2026-12-16T18:00:00Z",
+        "agendaId": 1442,
+        "agendaName": "December 16, 2026",
+        "hasAgenda": true,
+        "isPublished": "Published",
+        "publishedFiles": [],
+        "eventLocation": {
+          "id": 117,
+          "eventId": 0,
+          "address1": "Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      },
+      {
+        "id": 119,
+        "eventName": "Parks & Recreation Advisory Board",
+        "categoryName": "Parks & Recreation Advisory Board",
+        "startDateTime": "2027-02-24T18:00:00Z",
+        "agendaId": 0,
+        "agendaName": null,
+        "hasAgenda": false,
+        "isPublished": "Published",
+        "publishedFiles": [],
+        "eventLocation": {
+          "id": 119,
+          "eventId": 0,
+          "address1": "Town Hall",
+          "address2": "502 Southtown Circle",
+          "city": "Rolesville",
+          "state": "NC",
+          "zipCode": "27571"
+        }
+      }
+    ],
+    "json_head": "{\"@odata.context\":\"https://rolesvillenc.api.civicclerk.com/v1/$metadata#Events\",\"value\":[{\"id\":15,\"eventName\":\"Parks & Recreation Advisory Board\",\"eventDescription\":\"\",\"eventTemplateId\":26,\"eventDate\":\"2026-11-18T18:00:00Z\",\"startDateTime\":\"2026-11-18T18:00:00Z\",\"secondaryIanaTimeZone\":\"\",\"secondaryAbbreviatedTimeZone\":\"\",\"createdOn\":\"2026-05-18T16:37:33.673Z\",\"createdByUserId\":\"b4a7f98e-0543-461a-81c2-0ae30a7b5b53\",\"isPublished\":\"Published\",\"agendaId\":1441,\"agendaName\":\"November 18, 2026\",\"cutOffDateTime\":\"2026-11-16T00:00:00Z\",\"categoryName\":\"Parks & Recreation Advisory Board\",\"keywords\":null,\"visibilityId\":2,\"showInUpcomingEvents\":false,\"isOnDemandEvent\":true,\"isLiveEvent\":false,\"automaticallyStart\":false,\"durationHrs\":0,\"durationMin\":0,\"mediaSourcePath\":\"\",\"mediaStreamPath\":\"\",\"mediaOrigFileName\":\"\",\"publishStart\":\"2026-10-15T10:02:17.46Z\",\"mediaTypeId\":1,\"liveStartTime\":\"1900-01-01T00:00:00Z\",\"liveEndTime\":\"1900-01-01T00:00:00Z\",\"liveIsCurrentlyStreaming\":false,\"livePublishingPointId\":-1,\"automaticallyStop\":false,\"pauseMsgId\":-1,\"streamingStatus\":0,\"youtubeVideoId\":\"\",\"youtubeVideoThumbnailPath\":\"\",\"youtubeVideoUploaded\":0,\"youtubeVideoProcessing\":0,\"mobileMediaSourcePath\":\"\",\"mobileMediaStreamPath\":\"\",\"mobileMediaOrigFileName\":\"\",\"externalMediaUrl\":\"\",\"mediaSourcePathMp4\":\"\",\"mediaOrigFileNameMp4\":\"\",\"mediaAwsKeyName\":\"\",\"bookmarksAdded\":0,\"displayMessage\":\"Welcome to the\",\"mediaUploadedBy\":\"00000000-0000-0000-0000-000000000000\",\"mediaUploadedOn\":\"1900-01-01T00:00:00Z\",\"mediaFileSize\":0,\"mediaTotalPlay\":0,\"closedCaptionFileName\":null,\"closedCaptionFileType\":null,\"closedCaptionUploadedBy\":\"00000000-0000-0000-0000-000000000000\",\"closedCaptionUploadedOn\":\"1900-01-01T00:00:00Z\",\"closedCaptionSourcePath\":null,\"closedCaptionBlobPath\":null,\"eventAutoStartEndTime\":\"1900-01-01T00:00:00Z\",\"showPauseMessage\":false,\"pauseMessage\":\"\",\"closedCaptionServiceType\":0,\"closedCaptionStatus\":null,\"closedCaptionOrderId\":null,\"closedCaptionSeconds\":0,\"closedCaptionCost\":0,\"startEventAutomatically\":false,\"actualStartTime\":\"1900-01-01T00:00:00Z\",\"meetingEndTime\":\"1900-01-01T00:00:00Z\",\"categoryId\":28,\"eventCategoryId\":28,\"eventCategoryName\":\"Parks & Recreation Advisory Board\",\"eventTemplateName\":\"Parks & Recreation Advisory Board\",\"hasAgenda\":true,\"hasMedia\":false,\"isLive\":false,\"meetingIn\":0,\"isDeleted\":false,\"finalDeletedDate\":null,\"canAccessEventTemplate\":false,\"mediaUploadedByName\":\" \",\"jwPlayerCode\":null,\"closedCaptionUploadedByName\":null,\"streamId\":0,\"zoomMeetingId\":null,\"eventNotice\":\"\",\"showEventNoticePreview\":true,\"cpMediaOnly\":false,\"defaultPublicPortalPage\":0,\"updateEvent\":false,\"meetingTypeId\":0,\"meetingTypeName\":null,\"organizationId\":null,\"publishedAgendaTimeStamp\":\"Agenda Posted on November 13, 2026 10:00 AM\",\"publicCommentsEnabled\":false,\"uploadMediaOnly\":false,\"isArchived\":false,\"eventLocation\":{\"id\":15,\"eventId\":0,\"address1\":\"Town Hall\",\"address2\":\"502 Southtown Circle\",\"city\":\"Rolesville\",\"state\":\"NC\",\"zipCode\":\"27571\"},\"agendaFile\":{\"agendaId\":0,"
+  }
+]
