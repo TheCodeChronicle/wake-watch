@@ -128,6 +128,11 @@ def probe(url):
                 k in s["name"].lower() for k in ("develop", "rezon", "plan", "permit", "case", "zoning", "sr_", "site", "subdiv", "annex"))]
         except Exception as ex:
             rec["service_names_error"] = str(ex)
+    if "sharing/rest/search" in url and text.lstrip().startswith("{"):
+        try:
+            rec["search_hits"] = [f"{x['owner']}|{x['type']}|{x['title']}|{x.get('url') or x['id']}" for x in json.loads(text).get("results", [])]
+        except Exception as ex:
+            rec["search_error"] = str(ex)
     if "GetCalendarMeetings" in url and text.lstrip().startswith("{"):
         try:
             ms = json.loads(text)["d"]
