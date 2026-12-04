@@ -1,0 +1,117 @@
+[
+  {
+    "url": "https://www.townofzebulon.org",
+    "status": 200,
+    "final_url": "https://www.townofzebulon.org",
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 1369757,
+    "title": "Town of Zebulon | Home",
+    "links": [
+      "https://cmsv2-static-cdn-prod.apptegy.net/static_js/cac5e37186e15a46b388cb49eeb7488572f0d78c/_nuxt/builds/meta/0afb62f3-1810-4a01-9bd7-a8d8c1513feb.json",
+      "https://townofzebulonnc.sites.thrillshare.com/documents/government/agendas-and-minutes/23313799",
+      "https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525",
+      "/o/toz/page/board-meeting-schedules"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "cf649124aacd41c2b2c327428eed2525"
+    ],
+    "snippets": [
+      ".6003 38.4006 17.6003C41.1215 17.6003 43.2003 19.6791 43.2003 22.3999C43.2003 25.1178 38.4006 31.9993 38.4006 31.9993Z'/></svg>\\\",\\\"link\\\":\\\"https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525\\\",\\\"name\\\":\\\"Map\\\",\\\"uuid\\\":\\\"f2b24a56-1ae3-497a-b83b-a3b5077b77cf\\\",\\\"title\\\":\\\"Interactive development map\\\",\\\"mailto\\\":false,\\\"icon_id\\\":1373,\\\"ipAddress\\\":false,\\\"opens_in_new_tab\\\":",
+      ".6003 38.4006 17.6003C41.1215 17.6003 43.2003 19.6791 43.2003 22.3999C43.2003 25.1178 38.4006 31.9993 38.4006 31.9993Z'/></svg>\\\",\\\"link\\\":\\\"https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525\\\",\\\"name\\\":\\\"Map\\\",\\\"uuid\\\":\\\"f2b24a56-1ae3-497a-b83b-a3b5077b77cf\\\",\\\"title\\\":\\\"Interactive development map\\\",\\\"mailto\\\":false,\\\"icon_id\\\":1373,\\\"ipAddress\\\":false,\\\"opens_in_new_tab\\\":",
+      "><!--[-->Gill Street Park<!--]--></span></a></div><!--]--><!--[--><div class=\"button buttons-8 can-stack monterrey\" data-v-2e00171e><a href=\"https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525\" class=\"monterrey button-link\" target=\"_blank\" data-testid=\"buttons-content\" data-v-2e00171e><!--[--><!--]--><div class=\"icon-wrapper\" aria-hidden=\"true\" data-v-2e00171e><span class=\"raw"
+    ],
+    "scripts": [
+      "https://cmsv2-static-cdn-prod.apptegy.net/static_js/cac5e37186e15a46b388cb49eeb7488572f0d78c/_nuxt/DMBxKf1K.js",
+      "https://api.repd.us/video-guide-embed/318.js",
+      "https://cmsv2-shared-assets.apptegy.net/Global/Components/Custom-Classes/helpers.js"
+    ],
+    "iframes": [],
+    "text_head": "Town of Zebulon | Home Skip to content Make a Payment Employment Contact Us Town of Zebulon - Make a Payment Employment Contact Us Menu Services Translate Menu Services Translate Town of Zebulon - Collapse Menu Report a Concern Housing Study Gill Street Park Skip Gallery End of Gallery Agendas &amp; Minutes Make A Payment Calendar &amp; Events Public Records Request Financial Dashboard Gill Street Park Interactive development map Board Schedule A Message from Mayor JEssica D. Harrison Zebulon is a town of friendly people and strong community values. From the moment you arrive, you will notice the difference. Neighbors take time to speak, local businesses greet you by name, and families gather downtown to celebrate traditions, milestones and everyday moments. Zebulon is a place where people"
+  },
+  {
+    "url": "https://www.townofzebulon.org/agendas",
+    "status": 404,
+    "final_url": "https://www.townofzebulon.org/agendas",
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 50000,
+    "title": "Page Not Found | Town of Zebulon",
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "text_head": "Page Not Found | Town of Zebulon @charset \"UTF-8\";.inline-control[data-v-ccf96737]{align-items:center;display:flex}.inline-control.space-between[data-v-ccf96737]{justify-content:space-between}[data-v-ccf96737] .form-group{margin-bottom:0!important}[data-v-ccf96737] .a-form-radio-group{margin-bottom:5px}[data-v-ccf96737] .a-form-radio-group:last-of-type{margin-bottom:10px}[data-v-ccf96737] .a-form-radio-group.horizontal{margin-bottom:0;margin-right:5px}.gap-5[data-v-ccf96737]{gap:5px}.gap-10[data-v-ccf96737]{gap:10px}.background-color-input[data-v-ccf96737] .palette-container{width:240px}.background-color-input[data-v-ccf96737]{margin:0}.clear-button[data-v-ccf96737]{margin-left:auto}.node-control[data-v-256bf46a]{border-top:1px solid var(--grey-30);display:flex;flex-direction:column;paddin"
+  },
+  {
+    "url": "https://www.townofzebulon.org/calendar",
+    "status": 404,
+    "final_url": "https://www.townofzebulon.org/calendar",
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 50000,
+    "title": "Page Not Found | Town of Zebulon",
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "text_head": "Page Not Found | Town of Zebulon @charset \"UTF-8\";.inline-control[data-v-ccf96737]{align-items:center;display:flex}.inline-control.space-between[data-v-ccf96737]{justify-content:space-between}[data-v-ccf96737] .form-group{margin-bottom:0!important}[data-v-ccf96737] .a-form-radio-group{margin-bottom:5px}[data-v-ccf96737] .a-form-radio-group:last-of-type{margin-bottom:10px}[data-v-ccf96737] .a-form-radio-group.horizontal{margin-bottom:0;margin-right:5px}.gap-5[data-v-ccf96737]{gap:5px}.gap-10[data-v-ccf96737]{gap:10px}.background-color-input[data-v-ccf96737] .palette-container{width:240px}.background-color-input[data-v-ccf96737]{margin:0}.clear-button[data-v-ccf96737]{margin-left:auto}.node-control[data-v-256bf46a]{border-top:1px solid var(--grey-30);display:flex;flex-direction:column;paddin"
+  },
+  {
+    "url": "https://www.townofzebulon.org/planning",
+    "status": 404,
+    "final_url": "https://www.townofzebulon.org/planning",
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 50000,
+    "title": "Page Not Found | Town of Zebulon",
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "text_head": "Page Not Found | Town of Zebulon @charset \"UTF-8\";.inline-control[data-v-ccf96737]{align-items:center;display:flex}.inline-control.space-between[data-v-ccf96737]{justify-content:space-between}[data-v-ccf96737] .form-group{margin-bottom:0!important}[data-v-ccf96737] .a-form-radio-group{margin-bottom:5px}[data-v-ccf96737] .a-form-radio-group:last-of-type{margin-bottom:10px}[data-v-ccf96737] .a-form-radio-group.horizontal{margin-bottom:0;margin-right:5px}.gap-5[data-v-ccf96737]{gap:5px}.gap-10[data-v-ccf96737]{gap:10px}.background-color-input[data-v-ccf96737] .palette-container{width:240px}.background-color-input[data-v-ccf96737]{margin:0}.clear-button[data-v-ccf96737]{margin-left:auto}.node-control[data-v-256bf46a]{border-top:1px solid var(--grey-30);display:flex;flex-direction:column;paddin"
+  },
+  {
+    "url": "https://zebulon.novusagenda.com",
+    "status": 500,
+    "final_url": "https://zebulon.novusagenda.com",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 1798,
+    "title": "Runtime Error",
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "raw": "<!DOCTYPE html>\r\n<html>\r\n    <head>\r\n        <title>Runtime Error</title>\r\n        <meta name=\"viewport\" content=\"width=device-width\" />\r\n        <style>\r\n         body {font-family:\"Verdana\";font-weight:normal;font-size: .7em;color:black;} \r\n         p {font-family:\"Verdana\";font-weight:normal;color:black;margin-top: -5px}\r\n         b {font-family:\"Verdana\";font-weight:bold;color:black;margin-top: -5px}\r\n         H1 { font-family:\"Verdana\";font-weight:normal;font-size:18pt;color:red }\r\n         H2 { font-family:\"Verdana\";font-weight:normal;font-size:14pt;color:maroon }\r\n         pre {font-family:\"Consolas\",\"Lucida Console\",Monospace;font-size:11pt;margin:0;padding:0.5em;line-height:14pt}\r\n         .marker {font-weight: bold; color: black;text-decoration: none;}\r\n         .version {color: gray;}\r\n         .error {margin-bottom: 10px;}\r\n         .expandable { text-decoration:underline; font-weight:bold; color:navy; cursor:pointer; }\r\n         @media screen and (max-width: 639px) {\r\n          pre { width: 440px; overflow: auto; white-space: pre-wrap; word-wrap: break-word; }\r\n         }\r\n         @media screen and (max-width: 479px) {\r\n          pre { width: 280px; }\r\n         }\r\n        </style>\r\n    </head>\r\n\r\n    <body bgcolor=\"white\">\r\n\r\n            <span><H1>Server Error in '/AgendaWeb' Application.<hr width=100% size=1 color=silver></H1>\r\n\r\n            <h2> <i>Runtime Error</i> </h2></span>\r\n\r\n            <font face=\"Arial, Helvetica, Geneva, SunSans-Regular, sans-serif \">\r\n\r\n            <b> Description: </b>An exception occurred while processing your request. Additionally, another exception occurred while executing the custom error page for the first exception. The request has been terminated.\r\n            <br><br>\r\n\r\n            </font>\r\n\r\n    </body>\r\n</html>\r\n",
+    "iframes": [],
+    "text_head": "Runtime Error Server Error in '/AgendaWeb' Application. Runtime Error Description: An exception occurred while processing your request. Additionally, another exception occurred while executing the custom error page for the first exception. The request has been terminated."
+  },
+  {
+    "url": "https://townofzebulon.portal.civicclerk.com",
+    "status": 200,
+    "final_url": "https://townofzebulon.portal.civicclerk.com",
+    "content_type": "text/html",
+    "bytes": 2808,
+    "title": "Public Portal \u2022 CivicClerk",
+    "links": [
+      "/assets/ButtonBase-PecjLaJ8.js"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [
+      "fit=cover, width=device-width, initial-scale=1\" /> <meta name=\"theme-color\" content=\"currentColor\" /> <meta name=\"description\" content=\"CivicClerk events and agendas for citizens\" /> <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\" /> <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\" /> <link rel=\"icon\" type=\"image/png\"",
+      "<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\" /> <link rel=\"manifest\" href=\"/site.webmanifest\" /> <title>Public Portal \u2022 CivicClerk</title> <script async src=\"https://docaccess.com/docbox.js\"></script> <script type=\"module\" crossorigin src=\"/assets/index-Cf9Ink4-.js\"></script> <link rel=\"modulepreload\" crossorigin href=\"/assets/rolldown-runtime-B0Z9INg1.js\""
+    ],
+    "scripts": [
+      "https://docaccess.com/docbox.js",
+      "/assets/index-Cf9Ink4-.js"
+    ],
+    "raw": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/favicon.ico\" />\n    <meta\n      name=\"viewport\"\n      content=\"viewport-fit=cover, width=device-width, initial-scale=1\"\n    />\n    <meta name=\"theme-color\" content=\"currentColor\" />\n    <meta\n      name=\"description\"\n      content=\"CivicClerk events and agendas for citizens\"\n    />\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\" />\n    <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon-16x16.png\" />\n    <link rel=\"manifest\" href=\"/site.webmanifest\" />\n    <title>Public Portal \u2022 CivicClerk</title>\n    <script async src=\"https://docaccess.com/docbox.js\"></script>\n    <script type=\"module\" crossorigin src=\"/assets/index-Cf9Ink4-.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/rolldown-runtime-B0Z9INg1.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/utils-BLkuRY_4.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/utils-C7X9g4QK.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/hooks-CWnz2s8Y.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/components-AV_EVKFt.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/react-redux-BvS_ZGCC.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/GlobalStyles-BCgBMyN4.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/getThemeProps-QVQIVQOF.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/useThemeProps-BQBodoHu.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/ButtonBase-PecjLaJ8.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/isMuiElement-CcYRIV3U.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/Grid-_LwEZdNZ.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/useId-BGiePr-V.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/apis-CZxwkaxz.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/actions-DclUPLdo.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/mergeSx-j4RnwFa9.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/Loader-CSTizps2.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/focusRing-CFQcYCvn.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/createSvgIcon-DaeqqJhy.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/Button-BBYY644v.js\">\n  </head>\n  <body>\n    <noscript>You need to enable JavaScript to run this app.</noscript>\n    <div id=\"root\"></div>\n    <div id=\"clerk-embed-simple\"></div>\n    <div id=\"clerk-embed-subscription\"></div>\n    <div id=\"clerk-embed-sidebar\"></div>\n    <div id=\"clerk-embed-filter\"></div>\n    <div id=\"clerk-embed-listing\"></div>\n  </body>\n</html>\n",
+    "iframes": [],
+    "text_head": "Public Portal \u2022 CivicClerk You need to enable JavaScript to run this app."
+  }
+]
