@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Development/FeatureServer/0/query?where=1%3D1&groupByFieldsForStatistics=Status%2CType&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22FID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&f=json",
+    "status": 200,
+    "final_url": "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Development/FeatureServer/0/query?where=1%3D1&groupByFieldsForStatistics=Status%2CType&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22FID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&f=json",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 1275,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [
+      "FID\",\"isSystemMaintained\":true},\"globalIdFieldName\":\"\",\"geometryProperties\":{\"shapeAreaFieldName\":\"Shape__Area\",\"shapeLengthFieldName\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"n\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"n\",\"sqlType\":\"sqlTypeInteger\",\"domain\":null,\"defaultValue\":null},{\"name\":\"Status",
+      "e},\"globalIdFieldName\":\"\",\"geometryProperties\":{\"shapeAreaFieldName\":\"Shape__Area\",\"shapeLengthFieldName\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"n\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"n\",\"sqlType\":\"sqlTypeInteger\",\"domain\":null,\"defaultValue\":null},{\"name\":\"Status\",\"type\":\"esriFieldTypeString",
+      "\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"n\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"n\",\"sqlType\":\"sqlTypeInteger\",\"domain\":null,\"defaultValue\":null},{\"name\":\"Status\",\"type\":\"esriFieldTypeString\",\"alias\":\"Status\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"T"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "service_names": [],
+    "json_head": "{\"objectIdFieldName\":\"FID\",\"uniqueIdField\":{\"name\":\"FID\",\"isSystemMaintained\":true},\"globalIdFieldName\":\"\",\"geometryProperties\":{\"shapeAreaFieldName\":\"Shape__Area\",\"shapeLengthFieldName\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"n\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"n\",\"sqlType\":\"sqlTypeInteger\",\"domain\":null,\"defaultValue\":null},{\"name\":\"Status\",\"type\":\"esriFieldTypeString\",\"alias\":\"Status\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"Type\",\"type\":\"esriFieldTypeString\",\"alias\":\"Type\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null}],\"features\":[{\"attributes\":{\"n\":8,\"Status\":\"A Proposed\",\"Type\":\"Commercial\"}},{\"attributes\":{\"n\":2,\"Status\":\"B Approved\",\"Type\":\"Commercial\"}},{\"attributes\":{\"n\":4,\"Status\":\"C Under Construction\",\"Type\":\"Commercial\"}},{\"attributes\":{\"n\":4,\"Status\":\"D Completed\",\"Type\":\"Commercial\"}},{\"attributes\":{\"n\":6,\"Status\":\"A Proposed\",\"Type\":\"Residential\"}},{\"attributes\":{\"n\":9,\"Status\":\"B Approved\",\"Type\":\"Residential\"}},{\"attributes\":{\"n\":9,\"Status\":\"C Under Construction\",\"Type\":\"Residential\"}},{\"attributes\":{\"n\":9,\"Status\":\"D Completed\",\"Type\":\"Residential\"}}]}\r\n"
+  },
+  {
+    "url": "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Pending_Board_Action/FeatureServer/0/query?where=1%3D1&groupByFieldsForStatistics=Type&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22FID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&f=json",
+    "status": 200,
+    "final_url": "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Pending_Board_Action/FeatureServer/0/query?where=1%3D1&groupByFieldsForStatistics=Type&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22FID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&f=json",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 676,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [
+      "FID\",\"isSystemMaintained\":true},\"globalIdFieldName\":\"\",\"geometryProperties\":{\"shapeAreaFieldName\":\"Shape__Area\",\"shapeLengthFieldName\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"n\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"n\",\"sqlType\":\"sqlTypeInteger\",\"domain\":null,\"defaultValue\":null},{\"name\":\"Type\",",
+      "e},\"globalIdFieldName\":\"\",\"geometryProperties\":{\"shapeAreaFieldName\":\"Shape__Area\",\"shapeLengthFieldName\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"n\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"n\",\"sqlType\":\"sqlTypeInteger\",\"domain\":null,\"defaultValue\":null},{\"name\":\"Type\",\"type\":\"esriFieldTypeString\",",
+      "\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"n\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"n\",\"sqlType\":\"sqlTypeInteger\",\"domain\":null,\"defaultValue\":null},{\"name\":\"Type\",\"type\":\"esriFieldTypeString\",\"alias\":\"Type\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null}],\"features\":[{"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "service_names": [],
+    "json_head": "{\"objectIdFieldName\":\"FID\",\"uniqueIdField\":{\"name\":\"FID\",\"isSystemMaintained\":true},\"globalIdFieldName\":\"\",\"geometryProperties\":{\"shapeAreaFieldName\":\"Shape__Area\",\"shapeLengthFieldName\":\"Shape__Length\",\"units\":\"esriMeters\"},\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"n\",\"type\":\"esriFieldTypeInteger\",\"alias\":\"n\",\"sqlType\":\"sqlTypeInteger\",\"domain\":null,\"defaultValue\":null},{\"name\":\"Type\",\"type\":\"esriFieldTypeString\",\"alias\":\"Type\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null}],\"features\":[{\"attributes\":{\"n\":1,\"Type\":\"Commercial\"}},{\"attributes\":{\"n\":1,\"Type\":\"Residential\"}}]}"
+  },
+  {
+    "url": "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Pending_Board_Action/FeatureServer/0/query?where=1%3D1&outFields=Project,Type,Plans&returnGeometry=false&f=json",
+    "status": 200,
+    "final_url": "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Pending_Board_Action/FeatureServer/0/query?where=1%3D1&outFields=Project,Type,Plans&returnGeometry=false&f=json",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 1013,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [
+      "{\"objectIdFieldName\":\"FID\",\"uniqueIdField\":{\"name\":\"FID\",\"isSystemMaintained\":true},\"globalIdFieldName\":\"\",\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"Project\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"Type\",\"type",
+      "ned\":true},\"globalIdFieldName\":\"\",\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"Project\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"Type\",\"type\":\"esriFieldTypeString\",\"alias\":\"Type\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":nu",
+      "ame\":\"Project\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"Type\",\"type\":\"esriFieldTypeString\",\"alias\":\"Type\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"Plans\",\"type\":\"esriFieldTypeString\",\"alias\":\"Plans\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":250,\"domain\":null,\"defaultValue\":nu"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "service_names": [],
+    "json_head": "{\"objectIdFieldName\":\"FID\",\"uniqueIdField\":{\"name\":\"FID\",\"isSystemMaintained\":true},\"globalIdFieldName\":\"\",\"geometryType\":\"esriGeometryPolygon\",\"spatialReference\":{\"wkid\":102100,\"latestWkid\":3857},\"fields\":[{\"name\":\"Project\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"Type\",\"type\":\"esriFieldTypeString\",\"alias\":\"Type\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":50,\"domain\":null,\"defaultValue\":null},{\"name\":\"Plans\",\"type\":\"esriFieldTypeString\",\"alias\":\"Plans\",\"sqlType\":\"sqlTypeNVarchar\",\"length\":250,\"domain\":null,\"defaultValue\":null}],\"features\":[{\"attributes\":{\"Project\":\"Self Service Storage - Conditional Rezoning\",\"Type\":\"Commercial\",\"Plans\":\"https://townofzebulonnc.sites.thrillshare.com/o/planning/page/self-storage-old-us-264-hwy\"}},{\"attributes\":{\"Project\":\"The Nine at West Judd - Planned Development\",\"Type\":\"Residential\",\"Plans\":\"https://townofzebulonnc.sites.thrillshare.com/o/planning/page/the-nine-at-west-judd\"}}]}"
+  }
+]
