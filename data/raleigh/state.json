@@ -477,6 +477,18 @@
       "url": "https://pub-raleighnc.escribemeetings.com/FileStream.ashx?DocumentId=16106",
       "web_checked": true
     },
+    "ese45de156-fb1b-44f3-b05b-769e578adc58": {
+      "alt_url": "https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=e45de156-fb1b-44f3-b05b-769e578adc58&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Planning Commission Regular Meeting",
+      "first_seen": "2026-12-04",
+      "id": "ese45de156-fb1b-44f3-b05b-769e578adc58",
+      "items": [],
+      "meeting_date": "2026-12-08",
+      "title": "Planning Commission Regular Meeting 2026-12-08",
+      "url": "https://pub-raleighnc.escribemeetings.com/FileStream.ashx?DocumentId=20839",
+      "web_checked": true
+    },
     "esf1db78ef-f717-4137-a4e2-4359e7508933": {
       "alt_url": "https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=f1db78ef-f717-4137-a4e2-4359e7508933&Agenda=Agenda&lang=English",
       "baseline": true,
@@ -493,13 +505,13 @@
   "baseline": false,
   "meetings": [
     {
-      "board": "Design Review Commission",
+      "board": "Planning Commission",
       "canceled": false,
-      "category": "Design Review Commission",
-      "date": "2026-12-03",
-      "time": "16:30",
-      "title": "Design Review Commission",
-      "url": "https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=254ae263-8460-4b0a-9702-779f7bf75d66&lang=English"
+      "category": "Planning Commission Regular Meeting",
+      "date": "2026-12-08",
+      "time": "09:00",
+      "title": "Planning Commission Regular Meeting",
+      "url": "https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=e45de156-fb1b-44f3-b05b-769e578adc58&lang=English"
     }
   ]
 }
