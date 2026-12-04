@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://townofclaytonnc.maps.arcgis.com/sharing/rest/content/items/59b293ca69f3451480c0be989433057f/data?f=json",
+    "status": 200,
+    "final_url": "https://townofclaytonnc.maps.arcgis.com/sharing/rest/content/items/59b293ca69f3451480c0be989433057f/data?f=json",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 38741,
+    "title": null,
+    "links": [
+      "https://townofclaytonnc.maps.arcgis.com",
+      "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "4d585a0fcf50441db639a379c19d0c0b"
+    ],
+    "snippets": [
+      ".0\",\"mainSizeMode\":\"LARGE\",\"theme\":\"themes/ink/\",\"forBuilderAttributes\":{\"lockLayout\":false},\"template\":\"blankfullscreen\",\"widgets\":{\"widget_1\":{\"uri\":\"widgets/arcgis/arcgis-map/\",\"version\":\"1.20.0\",\"config\":{\"toolConfig\":{\"canZoom\":true,\"canHome\":true,\"canSearch\":false,\"canNavigation\":true,\"canBaseMap\":true,\"canMeasure\":true,\"canLayers\":true},\"isUseCustomMapState\":true,\"initialMapState\":{\"viewPoint\":{\"",
+      "inSizeMode\":\"LARGE\",\"theme\":\"themes/ink/\",\"forBuilderAttributes\":{\"lockLayout\":false},\"template\":\"blankfullscreen\",\"widgets\":{\"widget_1\":{\"uri\":\"widgets/arcgis/arcgis-map/\",\"version\":\"1.20.0\",\"config\":{\"toolConfig\":{\"canZoom\":true,\"canHome\":true,\"canSearch\":false,\"canNavigation\":true,\"canBaseMap\":true,\"canMeasure\":true,\"canLayers\":true},\"isUseCustomMapState\":true,\"initialMapState\":{\"viewPoint\":{\"rotatio",
+      "\":[255,255,0,150],\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":1,\"style\":\"esriSLSSolid\"},\"style\":\"esriSFSSolid\"}}}}}},\"widget_2\":{\"uri\":\"widgets/arcgis/legend/\",\"version\":\"1.20.0\",\"label\":\"Legend\",\"config\":{\"style\":{\"useCustom\":true,\"background\":{\"color\":\"var(--dark-400)\",\"fillType\":\"fill\"},\"fontColor\":\"var(--light-100)\"}},\"id\":\"widget_2\",\"useMapWidgetIds\":[\"widget_1\"]},\"widget_3\":{\"uri\":",
+      "39a379c19d0c0b\"}],\"label\":\"Map\",\"dataActions\":{\"showOnMap\":{\"config\":{\"isUseCustomSymbol\":true,\"isOperationalLayer\":true,\"symbolOption\":{\"pointSymbol\":{\"type\":\"esriSMS\",\"color\":[255,255,0,150],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":12,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":1,\"style\":\"esriSLSSolid\"}},\"polylineSymbol\":{\"type\":\"esriSLS\",\"color\":[255,255,0,15",
+      "ol\":true,\"isOperationalLayer\":true,\"symbolOption\":{\"pointSymbol\":{\"type\":\"esriSMS\",\"color\":[255,255,0,150],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":12,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":1,\"style\":\"esriSLSSolid\"}},\"polylineSymbol\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":0.75,\"style\":\"esriSLSSolid\"},\"polygonSymbol\":{\"type\":\"esriSFS\",\"color\":[255",
+      ",\"symbolOption\":{\"pointSymbol\":{\"type\":\"esriSMS\",\"color\":[255,255,0,150],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":12,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":1,\"style\":\"esriSLSSolid\"}},\"polylineSymbol\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":0.75,\"style\":\"esriSLSSolid\"},\"polygonSymbol\":{\"type\":\"esriSFS\",\"color\":[255,255,0,150],\"outline\":{\"type\":\"esr"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "dash_layers": [],
+    "dash_items": [
+      "4d585a0fcf50441db639a379c19d0c0b"
+    ],
+    "svc_urls": [
+      "https://cw2.townofclaytonnc.org/gis/rest/services/Clayton_Address_Locator/GeocodeServer",
+      "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer"
+    ],
+    "item_titles": [],
+    "json_head": "{\"pages\":{\"page_0\":{\"id\":\"page_0\",\"mode\":\"FIT_WINDOW\",\"type\":\"NORMAL\",\"layout\":{\"LARGE\":\"layout_0\"},\"isDefault\":true,\"isVisible\":true,\"label\":\"Page\"}},\"layouts\":{\"layout_0\":{\"type\":\"FIXED\",\"content\":{\"2\":{\"type\":\"WIDGET\",\"widgetId\":\"widget_3\",\"bbox\":{\"left\":\"0.0%\",\"right\":\"0.0%\",\"top\":\"0.0%\",\"bottom\":\"1.1%\",\"width\":\"100.0%\",\"height\":\"98.9%\"},\"setting\":{\"autoProps\":{\"left\":true,\"right\":false,\"top\":false,\"bottom\":true},\"vCenter\":false,\"hCenter\":false}}},\"order\":[\"2\"]},\"layout_1\":{\"type\":\"FIXED\",\"label\":\"Map FixedLayout\",\"content\":{\"0\":{\"type\":\"WIDGET\",\"widgetId\":\"widget_6\",\"bbox\":{\"left\":\"10.6%\",\"right\":\"66.0%\",\"top\":\"42.4%\",\"bottom\":\"51.0%\",\"width\":\"23.5%\",\"height\":\"6.6%\"},\"setting\":{\"autoProps\":{\"height\":\"AUTO\",\"left\":false,\"right\":true,\"top\":false,\"bottom\":true}}}},\"order\":[\"0\"]},\"layout_2\":{\"content\":{\"0\":{\"type\":\"WIDGET\",\"widgetId\":\"widget_2\",\"bbox\":{\"left\":\"0.0%\",\"right\":\"0.0%\",\"top\":\"0.0%\",\"bottom\":\"0.1%\",\"width\":\"100.0%\",\"height\":\"99.9%\"},\"setting\":{\"autoProps\":{\"right\":false,\"left\":true,\"top\":false,\"bottom\":true},\"vCenter\":false,\"hCenter\":false}}},\"type\":\"FIXED\",\"label\":\"First\",\"order\":[\"0\"]},\"layout_3\":{\"content\":{\"0\":{\"type\":\"WIDGET\",\"widgetId\":\"widget_1\",\"bbox\":{\"left\":\"0.0%\",\"right\":\"0.0%\",\"top\":\"4.0%\",\"bottom\":\"0.0%\",\"width\":\"100.0%\",\"height\":\"96.0%\"},\"setting\":{\"autoProps\":{\"right\":false,\"left\":true,\"top\":true,\"bottom\":false},\"vCenter\":false,\"hCenter\":false}},\"1\":{\"type\":\"WIDGET\",\"widgetId\":\"widget_4\",\"bbox\":{\"left\":\"0.0%\",\"right\":\"1.1%\",\"top\":\"0.0%\",\"bottom\":\"96.0%\",\"width\":\"98.9%\",\"height\":\"4.0%\"},\"setting\":{\"autoProps\":{\"right\":true,\"left\":false,\"top\":false,\"bottom\":true}}}},\"type\":\"FIXED\",\"label\":\"Second\",\"order\":[\"0\",\"1\"]},\"layout_5\":{\"type\":\"FIXED\",\"content\":{\"0\":{\"type\":\"WIDGET\",\"setting\":{\"style\":{},\"autoProps\":{\"left\":true,\"right\":false,\"top\":false,\"bottom\":true,\"width\":\"STRETCH\"},\"lockParent\":false},\"bbox\":{\"left\":\"109px\",\"top\":\"20px\",\"width\":\"53.8%\",\"height\":\"65.3%\",\"right\":\"111px\",\"bottom\":\"28.7%\"},\"widgetId\":\"widget_7\"},\"1\":{\"type\":\"WIDGET\",\"setting\":{\"style\":{},\"autoProps\":{\"left\":false,\"right\":true,\"bottom\":true,\"top\":false,\"width\":\"AUTO\"},\"vCenter\":false,\"hCenter\":false,\"lockParent\":false},\"bbox\":{\"left\":\"20.00px\",\"top\":\"72%\",\"width\":120,\"height\":30,\"right\":337,\"bottom\":\"18.7094%\"},\"widgetId\":\"widget_8\",\"isPending\":false},\"2\":{\"type\":\"WIDGET\",\"setting\":{\"style\":{},\"autoProps\":{\"left\":true,\"right\":false,\"bottom\":false,\"top\":true,\"width\":\"STRETCH\"},\"vCenter\":false,\"hCenter\":false,\"order\":0,\"lockParent\":false,\"lockLayout\":false},\"bbox\":{\"left\":\"22px\",\"top\":\"80.3%\",\"width\":\"91.2%\",\"height\":\"19.8%\",\"right\":\"20px\",\"bottom\":\"0px\"},\"widgetId\":\"widget_9\",\"isPending\":false}},\"order\":[\"0\",\"1\",\"2\"],\"setting\":{\"lockDescendants\":true}}},\"exbVersion\":\"1.20.0\",\"mainSizeMode\":\"LARGE\",\"theme\":\"themes/ink/\",\"forBuilderAttributes\":{\"lockLayout\":false},\"template\":\"blankfullscreen\",\"widgets\":{\"widget_1\":{\"uri\":\"widgets/arcgis/arcgis-map/\",\"version\":\"1.20.0\",\"config\":{\"toolConfig\":{\"canZoom\":true,\"canHome\":true,\"canSearch\":false,\"canNavigat"
+  }
+]
