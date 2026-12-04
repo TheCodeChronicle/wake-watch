@@ -1,0 +1,70 @@
+[
+  {
+    "url": "https://www.arcgis.com/sharing/rest/content/items/fd293b77ed5242f1bf5a3a6a35daefac/data?f=json",
+    "status": 200,
+    "final_url": "https://www.arcgis.com/sharing/rest/content/items/fd293b77ed5242f1bf5a3a6a35daefac/data?f=json",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 113,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "dash_layers": [],
+    "dash_items": [],
+    "json_head": "{\"error\":{\"code\":400,\"messageCode\":\"CONT_0001\",\"message\":\"Item does not exist or is inaccessible.\",\"details\":[]}}"
+  },
+  {
+    "url": "https://www.arcgis.com/sharing/rest/search?q=Knightdale%20development&f=json&num=8&sortField=modified&sortOrder=desc",
+    "status": 200,
+    "final_url": "https://www.arcgis.com/sharing/rest/search?q=Knightdale%20development&f=json&num=8&sortField=modified&sortOrder=desc",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 17686,
+    "title": null,
+    "links": [
+      "https://services9.arcgis.com/UZlevBDX5L87Y9kg/arcgis/rest/services/Current_Zoning_Districts2/FeatureServer",
+      "https://storymaps.arcgis.com/stories/ac19b569106a4a17811cc97e0e1e5447",
+      "https://services.arcgis.com/DN2fPfpggEPlLhP6/arcgis/rest/services/AGOL_KnightdaleCTP/FeatureServer",
+      "https://services9.arcgis.com/UZlevBDX5L87Y9kg/arcgis/rest/services/Planning_Jurisdictions/FeatureServer",
+      "https://maps.wake.gov/arcgis/rest/services/Planning/Zoning/MapServer/21",
+      "https://storymaps.arcgis.com/stories/697d9219ed5344bcb744fbff13ba0bfa",
+      "https://lacharlotte.maps.arcgis.com/apps/instant/basic/index.html?appid=1a6f312e646f408d957c3257671834fe"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "08a4de7a86e74a6bac8d0839f669a6da",
+      "1a6f312e646f408d957c3257671834fe",
+      "2fa5095acec4433fa2bbf67ad5f9a002",
+      "697d9219ed5344bcb744fbff13ba0bfa",
+      "9d4f4af10718400ba72a381894e2466e",
+      "ac19b569106a4a17811cc97e0e1e5447",
+      "d23bfecc56b540d299fb275728e23019",
+      "e5d5f367eb574f238d3022a88c39bd19"
+    ],
+    "snippets": [
+      "289831000,\"modified\":1794605158000,\"guid\":null,\"name\":\"Current_Zoning_Districts2\",\"title\":\"Current_Zoning_Districts2\",\"type\":\"Feature Service\",\"typeKeywords\":[\"ArcGIS Server\",\"Data\",\"Feature Access\",\"Feature Service\",\"Metadata\",\"Service\",\"Singlelayer\",\"Hosted Service\"],\"description\":\"<p style='background-color:rgb(255, 255, 255); border:0px solid currentcolor; box-sizing:border-box; color:rgb(74, 74, 74",
+      "elopment Ordinance (UDO). It is subject to change. Please contact the Town of Knightdale for verification and updates.&nbsp;<\\/p>\",\"tags\":[\"Zoning Knightdale\",\"ArcGIS\",\"Service Definition\",\".sd\"],\"snippet\":\"Current Zoning Designation\",\"thumbnail\":\"thumbnail/thumbnail.png\",\"documentation\":null,\"extent\":[[-78.53986322158323,35.746854004803744],[-78.43247244648346,35.83967664639947]],\"categories\":[\"/Catego",
+      "primary sources, such as recorded deeds or plats.<\\/font><\\/span><\\/div>\",\"culture\":\"en-us\",\"properties\":null,\"advancedSettings\":null,\"url\":\"https://services9.arcgis.com/UZlevBDX5L87Y9kg/arcgis/rest/services/Current_Zoning_Districts2/FeatureServer\",\"proxyFilter\":null,\"access\":\"public\",\"size\":-1,\"subInfo\":0,\"appCategories\":[],\"industries\":[],\"languages\":[],\"largeThumbnail\":null,\"banner\":null,\"screenshot"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "json_head": "{\"total\":17,\"start\":1,\"num\":8,\"nextStart\":9,\"results\":[{\"id\":\"9d4f4af10718400ba72a381894e2466e\",\"owner\":\"tracy.padgett_knightdalenc\",\"created\":1537289831000,\"modified\":1794605158000,\"guid\":null,\"name\":\"Current_Zoning_Districts2\",\"title\":\"Current_Zoning_Districts2\",\"type\":\"Feature Service\",\"typeKeywords\":[\"ArcGIS Server\",\"Data\",\"Feature Access\",\"Feature Service\",\"Metadata\",\"Service\",\"Singlelayer\",\"Hosted Service\"],\"description\":\"<p style='background-color:rgb(255, 255, 255); border:0px solid currentcolor; box-sizing:border-box; color:rgb(74, 74, 74); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 1rem; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Current Zoning for the Town of Knightdale, NC<\\/p><p style='background-color:rgb(255, 255, 255); border:0px solid currentcolor; box-sizing:border-box; color:rgb(74, 74, 74); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 1rem; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This data is a representation of the digital zoning map for the Town of Knightdale Development Services Department. It reflects the zoning districts defined in the Town of Knightdale Unified Development Ordinance (UDO). It is subject to change. Please contact the Town of Knightdale for verification and updates.&nbsp;<\\/p>\",\"tags\":[\"Zoning Knightdale\",\"ArcGIS\",\"Service Definition\",\".sd\"],\"snippet\":\"Current Zoning Designation\",\"thumbnail\":\"thumbnail/thumbnail.png\",\"documentation\":null,\"extent\":[[-78.53986322158323,35.746854004803744],[-78.43247244648346,35.83967664639947]],\"categories\":[\"/Categories/Development Services/Zoning\"],\"spatialReference\":\"102100\",\"accessInformation\":\"\",\"classification\":null,\"licenseInfo\":\"<div style='background-color:rgb(255, 255, 255); border:0px solid currentcolor; box-sizing:border-box; color:rgb(74, 74, 74); font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'><span style='font-family:Avenir Next W01, Avenir Next W00, Avenir Next, Avenir, Helvetica Neue, sans-serif;'><font style='border:0px solid currentcolor; box-sizing:border-box; font-family:inherit; line-height:1.5;'>The Town of Knightdale prov"
+  },
+  {
+    "url": "https://www.arcgis.com/sharing/rest/search?q=owner%3Aknightdalenc*&f=json&num=8",
+    "status": 200,
+    "final_url": "https://www.arcgis.com/sharing/rest/search?q=owner%3Aknightdalenc*&f=json&num=8",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 57,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "json_head": "{\"total\":0,\"start\":1,\"num\":8,\"nextStart\":-1,\"results\":[]}"
+  }
+]
