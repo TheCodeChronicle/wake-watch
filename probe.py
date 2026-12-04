@@ -137,6 +137,9 @@ def probe(url):
         rec["doc_pdfs"] = sorted(set(re.findall(r"https?:[^\"'\\ ]+?\.pdf", text)))[:25]
         rec["doc_ctx"] = [re.sub(r"\s+", " ", text[max(0, m.start() - 300): m.end() + 500]) for m in list(re.finditer(r"(?i)agenda", text[2000:]))[:3]]
         rec["doc_json"] = [m.group(0)[:300] for m in list(re.finditer(r'"(?:fileName|file_name|document_url|documentUrl|download_url)"\s*:\s*"[^"]+"', text))[:8]]
+    if "/content/items/" in url and url.split("?")[0].endswith("/data"):
+        rec["svc_urls"] = sorted(set(re.findall(r"https://[^\"'\\ ]*(?:rest/services|FeatureServer)[^\"'\\ ]*", text)))[:15]
+        rec["item_titles"] = re.findall(r'"title":"([^"]{3,80})"', text)[:15]
     if "GetCalendarMeetings" in url and text.lstrip().startswith("{"):
         try:
             ms = json.loads(text)["d"]
