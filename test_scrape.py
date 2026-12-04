@@ -5,6 +5,7 @@ import apexmap
 import carymap
 import wakeforest
 import wendellmap
+import knightdalemap
 import opencities
 import raleighmap
 import civicclerk
@@ -717,6 +718,21 @@ class Wendell(unittest.TestCase):
         self.assertEqual(sorted(ps), ["Oak Farm", "Shops"])
         self.assertEqual((ps["Oak Farm"]["group"], ps["Oak Farm"]["lots"], ps["Oak Farm"]["dates"]["construction_start"]), ("homes", 120, "2026-03-04"))
         self.assertEqual((ps["Shops"]["group"], ps["Shops"]["status"], ps["Shops"]["dates"]["proposed"]), ("business", "Proposed", "2026-01-02"))
+
+class Knightdale(unittest.TestCase):
+    def test_projects(self):
+        def f(i, n, t, ds, st="x", u="10"):
+            return {"attributes": {"FID": i, "ProjectNam": n, "Type": t, "DevStatus": ds, "Status": st, "Units": u,
+                                   "Links": "https://x.gov/p", "Timeline": "2026-2030"}, "geometry": {"x": -78.5, "y": 35.8}}
+        feats = [f(1, "Collection", "Residential", "Under Construction", "Under Construction - Site Work", "92"),
+                 f(2, "Hidden", "Residential", "Do Not Display"), f(3, "Plaza", "Commercial", " Proposed", "Master Plan Under Review"),
+                 f(4, "Substation", "Utility", "Approved")]
+        ps = {p["name"]: p for p in knightdalemap.fetch_projects(lambda u: {"features": feats})}
+        self.assertEqual(sorted(ps), ["Collection", "Plaza", "Substation"])
+        self.assertEqual((ps["Collection"]["group"], ps["Collection"]["lots"], ps["Collection"]["lat"]), ("homes", 92, 35.8))
+        self.assertEqual((ps["Plaza"]["group"], ps["Plaza"]["status"]), ("business", "Proposed"))
+        self.assertIn("Master Plan Under Review", ps["Plaza"]["description"])
+        self.assertEqual(ps["Substation"]["group"], "other")
 
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):

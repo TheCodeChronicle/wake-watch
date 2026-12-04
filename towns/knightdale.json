@@ -1,0 +1,54 @@
+{
+  "slug": "knightdale",
+  "name": "Knightdale",
+  "base": "https://www.knightdalenc.gov",
+  "agendas": {
+    "type": "escribe",
+    "portal": "https://pub-knightdalenc.escribemeetings.com",
+    "categories": [
+      "Knightdale Town Council",
+      "Land Use Review Board",
+      "Board of Adjustment",
+      "Joint Public Hearing"
+    ],
+    "lookback_days": 120,
+    "lookahead_days": 120
+  },
+  "meetings": {
+    "type": "escribe"
+  },
+  "projects": {
+    "type": "knightdale_arcgis"
+  },
+  "display": {
+    "agenda_center": "https://pub-knightdalenc.escribemeetings.com/?MeetingviewId=1",
+    "map_page": "https://www.knightdalenc.gov/land-use-review-board",
+    "map_label": "Interactive Development Map",
+    "contact": "the Knightdale Development Services Department",
+    "meeting_place": "Knightdale Town Hall, 950 Steeple Square Court",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [
+      [
+        "work session",
+        "Town Council Work Session"
+      ],
+      [
+        "town council",
+        "Town Council"
+      ],
+      [
+        "land use review",
+        "Land Use Review Board"
+      ],
+      [
+        "board of adjustment",
+        "Board of Adjustment"
+      ],
+      [
+        "joint public hearing",
+        "Joint Public Hearing"
+      ]
+    ]
+  }
+}

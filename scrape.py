@@ -34,6 +34,7 @@ import devmap
 import hollymap
 import wakeforest
 import wendellmap
+import knightdalemap
 import opencities
 import raleighmap
 import iqm2
@@ -571,7 +572,8 @@ def run_town(slug, today):
                    "cary_open_data": lambda: carymap.fetch_projects(today),
                    "raleigh_arcgis": lambda: raleighmap.fetch_projects(today),
                    "wakeforest_arcgis": lambda: wakeforest.fetch_projects(),
-                   "wendell_arcgis": lambda: wendellmap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
+                   "wendell_arcgis": lambda: wendellmap.fetch_projects(),
+                   "knightdale_arcgis": lambda: knightdalemap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
         merged, changes = devmap.merge(prev, current, today)
         from collections import Counter
         print(f"development map: {len(current)} projects; groups={dict(Counter(p.get('group') for p in current))}; "
