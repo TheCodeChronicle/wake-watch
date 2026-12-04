@@ -1,0 +1,124 @@
+[
+  {
+    "url": "https://toznc.maps.arcgis.com/sharing/rest/content/items/2f1a2010a7c64be6867a7d96bfcab46f/data?f=json",
+    "status": 200,
+    "final_url": "https://toznc.maps.arcgis.com/sharing/rest/content/items/2f1a2010a7c64be6867a7d96bfcab46f/data?f=json",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 33296,
+    "title": null,
+    "links": [
+      "https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/ETJ_Urban_Service_Area/FeatureServer/0",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Parcels/FeatureServer/0",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Street_Improvements/FeatureServer/2",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Street_Improvements/FeatureServer/1",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Development/FeatureServer/0",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Pending_Board_Action/FeatureServer/0",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Street_Improvements/FeatureServer/0",
+      "https://static.arcgis.com/images/Symbols/Transportation/RoadClosure.png",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Road_Work_Proposals/FeatureServer/0",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "407f37bc60ca4d318317cfa1aa09deed",
+      "7674ad7a5b734865b6f2fd00a625c44d",
+      "94f838a535334cf1aa061846514b77c7",
+      "a03c688dabb54d61a7cebcfb5d8b3877",
+      "ac64480428b84bd68895c12354b14a11",
+      "ad0f7ac198a94c4193019adf622c71cf",
+      "f1b39f55d00e47149ebd0b592fa5d2c8"
+    ],
+    "snippets": [
+      "{\"operationalLayers\":[{\"id\":\"World_Transportation_2945\",\"showLegend\":false,\"opacity\":0.52,\"title\":\"Transportation from ESRI\",\"url\":\"https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer\",\"itemId\":\"94f838a535334cf1aa061846514b77c7\",\"layerType\":\"ArcGISTiledMapServiceLayer\",\"minScale\":0,\"maxScale\":70.531074},{\"id\":\"ETJ_Urban_Service_Area_6823\",\"opacity\":",
+      "ationalLayers\":[{\"id\":\"World_Transportation_2945\",\"showLegend\":false,\"opacity\":0.52,\"title\":\"Transportation from ESRI\",\"url\":\"https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer\",\"itemId\":\"94f838a535334cf1aa061846514b77c7\",\"layerType\":\"ArcGISTiledMapServiceLayer\",\"minScale\":0,\"maxScale\":70.531074},{\"id\":\"ETJ_Urban_Service_Area_6823\",\"opacity\":0.71,\"disablePopu",
+      "url\":\"https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer\",\"itemId\":\"94f838a535334cf1aa061846514b77c7\",\"layerType\":\"ArcGISTiledMapServiceLayer\",\"minScale\":0,\"maxScale\":70.531074},{\"id\":\"ETJ_Urban_Service_Area_6823\",\"opacity\":0.71,\"disablePopup\":true,\"title\":\"Zebulon Planning Jurisdiction\",\"url\":\"https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/service",
+      "{\"operationalLayers\":[{\"id\":\"World_Transportation_2945\",\"showLegend\":false,\"opacity\":0.52,\"title\":\"Transportation from ESRI\",\"url\":\"https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer\",\"itemId\":\"94f838a535334cf1aa061846514b77c7\",\"layerType\":\"ArcGISTiledMapServiceLayer\",\"minScale\":0,\"maxScale\":70.531074},{\"id\":\"ETJ_Urb",
+      "0\",\"itemId\":\"f1b39f55d00e47149ebd0b592fa5d2c8\",\"layerType\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"drawingInfo\":{\"renderer\":{\"type\":\"simple\",\"symbol\":{\"type\":\"esriSFS\",\"color\":[194,194,194,191],\"outline\":{\"type\":\"esriSLS\",\"color\":null,\"width\":0.75,\"style\":\"esriSLSNull\"},\"style\":\"esriSFSSolid\"}}}}},{\"id\":\"Parcels_2474\",\"disablePopup\":true,\"title\":\"Parcels\",\"url\":\"https://services9.arcgis.com/xhpj9ITJY",
+      "ype\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"drawingInfo\":{\"renderer\":{\"type\":\"simple\",\"symbol\":{\"type\":\"esriSFS\",\"color\":[194,194,194,191],\"outline\":{\"type\":\"esriSLS\",\"color\":null,\"width\":0.75,\"style\":\"esriSLSNull\"},\"style\":\"esriSFSSolid\"}}}}},{\"id\":\"Parcels_2474\",\"disablePopup\":true,\"title\":\"Parcels\",\"url\":\"https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Parcels/FeatureServer/0\","
+    ],
+    "scripts": [],
+    "iframes": [],
+    "dash_layers": [
+      "https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Development/FeatureServer/0",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/ETJ_Urban_Service_Area/FeatureServer/0",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Parcels/FeatureServer/0",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Pending_Board_Action/FeatureServer/0",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Road_Work_Proposals/FeatureServer/0",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Street_Improvements/FeatureServer/0",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Street_Improvements/FeatureServer/1",
+      "https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Street_Improvements/FeatureServer/2"
+    ],
+    "dash_items": [
+      "407f37bc60ca4d318317cfa1aa09deed",
+      "7674ad7a5b734865b6f2fd00a625c44d",
+      "94f838a535334cf1aa061846514b77c7",
+      "a03c688dabb54d61a7cebcfb5d8b3877",
+      "ac64480428b84bd68895c12354b14a11",
+      "ad0f7ac198a94c4193019adf622c71cf",
+      "f1b39f55d00e47149ebd0b592fa5d2c8"
+    ],
+    "json_head": "{\"operationalLayers\":[{\"id\":\"World_Transportation_2945\",\"showLegend\":false,\"opacity\":0.52,\"title\":\"Transportation from ESRI\",\"url\":\"https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer\",\"itemId\":\"94f838a535334cf1aa061846514b77c7\",\"layerType\":\"ArcGISTiledMapServiceLayer\",\"minScale\":0,\"maxScale\":70.531074},{\"id\":\"ETJ_Urban_Service_Area_6823\",\"opacity\":0.71,\"disablePopup\":true,\"title\":\"Zebulon Planning Jurisdiction\",\"url\":\"https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/ETJ_Urban_Service_Area/FeatureServer/0\",\"itemId\":\"f1b39f55d00e47149ebd0b592fa5d2c8\",\"layerType\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"drawingInfo\":{\"renderer\":{\"type\":\"simple\",\"symbol\":{\"type\":\"esriSFS\",\"color\":[194,194,194,191],\"outline\":{\"type\":\"esriSLS\",\"color\":null,\"width\":0.75,\"style\":\"esriSLSNull\"},\"style\":\"esriSFSSolid\"}}}}},{\"id\":\"Parcels_2474\",\"disablePopup\":true,\"title\":\"Parcels\",\"url\":\"https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Parcels/FeatureServer/0\",\"itemId\":\"7674ad7a5b734865b6f2fd00a625c44d\",\"layerType\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"minScale\":25789,\"maxScale\":0,\"drawingInfo\":{\"renderer\":{\"type\":\"simple\",\"symbol\":{\"type\":\"esriSFS\",\"color\":null,\"outline\":{\"type\":\"esriSLS\",\"color\":[214,214,214,255],\"width\":0.75,\"style\":\"esriSLSSolid\"},\"style\":\"esriSFSSolid\"}}}}},{\"id\":\"Street_Improvements_8573\",\"title\":\"Street Improvements - Polygon layer\",\"url\":\"https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Street_Improvements/FeatureServer/2\",\"visibility\":false,\"itemId\":\"407f37bc60ca4d318317cfa1aa09deed\",\"layerType\":\"ArcGISFeatureLayer\",\"popupInfo\":{\"popupElements\":[{\"type\":\"fields\"},{\"type\":\"attachments\",\"displayType\":\"list\"}],\"showAttachments\":true,\"fieldInfos\":[{\"fieldName\":\"OBJECTID\",\"isEditable\":true,\"label\":\"OBJECTID\",\"tooltip\":\"\",\"visible\":false},{\"fieldName\":\"GlobalID\",\"isEditable\":true,\"label\":\"\",\"tooltip\":\"\",\"visible\":false},{\"fieldName\":\"Shape__Area\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":true,\"label\":\"Shape__Area\",\"tooltip\":\"\",\"visible\":false},{\"fieldName\":\"Shape__Length\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":true,\"label\":\"Shape__Length\",\"tooltip\":\"\",\"visible\":false},{\"fieldName\":\"CreationDate\",\"format\":{\"dateFormat\":\"shortDateShortTime\",\"digitSeparator\":false},\"isEditable\":true,\"label\":\"CreationDate\",\"tooltip\":\"\",\"visible\":false},{\"fieldName\":\"Creator\",\"isEditable\":true,\"label\":\"Creator\",\"tooltip\":\"\",\"visible\":false},{\"fieldName\":\"EditDate\",\"format\":{\"dateFormat\":\"shortDateShortTime\",\"digitSeparator\":false},\"isEditable\":true,\"label\":\"EditDate\",\"tooltip\":\"\",\"visible\":false},{\"fieldName\":\"Editor\",\"isEditable\":true,\"label\":\"Editor\",\"tooltip\":\"\",\"visible\":false}],\"title\":\"Polygon layer\"}},{\"id\":\"Street_Improvements_6606\",\"title\":\"Street Improvements - Line layer\",\"url\":\"https://services9.arcgis.com/xhpj9ITJYYzAh542/arcgis/rest/services/Street_Improvements/FeatureServer/1\",\"visibility\":false,\"itemId\":\"407f37bc60ca4d318317cf"
+  },
+  {
+    "url": "https://townofzebulonnc.sites.thrillshare.com/documents/government/agendas-and-minutes/23313799",
+    "status": 200,
+    "final_url": "https://townofzebulonnc.sites.thrillshare.com/documents/government/agendas-and-minutes/23313799",
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 1336893,
+    "title": "Documents | Town of Zebulon",
+    "links": [
+      "https://cmsv2-static-cdn-prod.apptegy.net/static_js/cac5e37186e15a46b388cb49eeb7488572f0d78c/_nuxt/builds/meta/0afb62f3-1810-4a01-9bd7-a8d8c1513feb.json",
+      "https://townofzebulonnc.sites.thrillshare.com/documents/government/agendas-and-minutes/23313799",
+      "https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "cf649124aacd41c2b2c327428eed2525"
+    ],
+    "snippets": [
+      ".6003 38.4006 17.6003C41.1215 17.6003 43.2003 19.6791 43.2003 22.3999C43.2003 25.1178 38.4006 31.9993 38.4006 31.9993Z'/></svg>\\\",\\\"link\\\":\\\"https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525\\\",\\\"name\\\":\\\"Map\\\",\\\"uuid\\\":\\\"f2b24a56-1ae3-497a-b83b-a3b5077b77cf\\\",\\\"title\\\":\\\"Interactive development map\\\",\\\"mailto\\\":false,\\\"icon_id\\\":1373,\\\"ipAddress\\\":false,\\\"opens_in_new_tab\\\":",
+      ".6003 38.4006 17.6003C41.1215 17.6003 43.2003 19.6791 43.2003 22.3999C43.2003 25.1178 38.4006 31.9993 38.4006 31.9993Z'/></svg>\\\",\\\"link\\\":\\\"https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525\\\",\\\"name\\\":\\\"Map\\\",\\\"uuid\\\":\\\"f2b24a56-1ae3-497a-b83b-a3b5077b77cf\\\",\\\"title\\\":\\\"Interactive development map\\\",\\\"mailto\\\":false,\\\"icon_id\\\":1373,\\\"ipAddress\\\":false,\\\"opens_in_new_tab\\\":",
+      "798 17.6003 38.4006 17.6003C41.1215 17.6003 43.2003 19.6791 43.2003 22.3999C43.2003 25.1178 38.4006 31.9993 38.4006 31.9993Z'/>\\u003C/svg>\",\"https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525\",\"Map\",\"f2b24a56-1ae3-497a-b83b-a3b5077b77cf\",\"Interactive development map\",1373,{\"icon\":1263,\"link\":1264,\"name\":1265,\"uuid\":1266,\"title\":1267,\"mailto\":71,\"icon_id\":1268,\"ipAddress\":71,\""
+    ],
+    "scripts": [
+      "https://cmsv2-static-cdn-prod.apptegy.net/static_js/cac5e37186e15a46b388cb49eeb7488572f0d78c/_nuxt/DMBxKf1K.js",
+      "https://cmsv2-shared-assets.apptegy.net/Global/Components/Custom-Classes/helpers.js"
+    ],
+    "iframes": [],
+    "text_head": "Documents | Town of Zebulon Skip to content Make a Payment Employment Contact Us Town of Zebulon - Make a Payment Employment Contact Us Menu Services Translate Menu Services Translate Town of Zebulon - Town of Zebulon Documents Government Agendas and Minutes Name Type Size Find Us Town of Zebulon 1003 N. Arendell Avenue Zebulon, NC 27597 Phone: 919-269-7455 Services Town of Zebulon Fire Department Police Department Parks and Recreation Public Works Planning Department Stay Connected Copyright \u00a9 2026 Town of Zebulon. All rights reserved. Powered By Apptegy Visit us to learn more"
+  },
+  {
+    "url": "https://www.townofzebulon.org/documents/government/agendas-and-minutes/23313799",
+    "status": 200,
+    "final_url": "https://www.townofzebulon.org/documents/government/agendas-and-minutes/23313799",
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 1337066,
+    "title": "Documents | Town of Zebulon",
+    "links": [
+      "https://cmsv2-static-cdn-prod.apptegy.net/static_js/cac5e37186e15a46b388cb49eeb7488572f0d78c/_nuxt/builds/meta/0afb62f3-1810-4a01-9bd7-a8d8c1513feb.json",
+      "https://townofzebulon.org/documents/government/agendas-and-minutes/23313799/",
+      "https://townofzebulonnc.sites.thrillshare.com/documents/government/agendas-and-minutes/23313799",
+      "https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "cf649124aacd41c2b2c327428eed2525"
+    ],
+    "snippets": [
+      ".6003 38.4006 17.6003C41.1215 17.6003 43.2003 19.6791 43.2003 22.3999C43.2003 25.1178 38.4006 31.9993 38.4006 31.9993Z'/></svg>\\\",\\\"link\\\":\\\"https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525\\\",\\\"name\\\":\\\"Map\\\",\\\"uuid\\\":\\\"f2b24a56-1ae3-497a-b83b-a3b5077b77cf\\\",\\\"title\\\":\\\"Interactive development map\\\",\\\"mailto\\\":false,\\\"icon_id\\\":1373,\\\"ipAddress\\\":false,\\\"opens_in_new_tab\\\":",
+      ".6003 38.4006 17.6003C41.1215 17.6003 43.2003 19.6791 43.2003 22.3999C43.2003 25.1178 38.4006 31.9993 38.4006 31.9993Z'/></svg>\\\",\\\"link\\\":\\\"https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525\\\",\\\"name\\\":\\\"Map\\\",\\\"uuid\\\":\\\"f2b24a56-1ae3-497a-b83b-a3b5077b77cf\\\",\\\"title\\\":\\\"Interactive development map\\\",\\\"mailto\\\":false,\\\"icon_id\\\":1373,\\\"ipAddress\\\":false,\\\"opens_in_new_tab\\\":",
+      "798 17.6003 38.4006 17.6003C41.1215 17.6003 43.2003 19.6791 43.2003 22.3999C43.2003 25.1178 38.4006 31.9993 38.4006 31.9993Z'/>\\u003C/svg>\",\"https://toznc.maps.arcgis.com/apps/dashboards/cf649124aacd41c2b2c327428eed2525\",\"Map\",\"f2b24a56-1ae3-497a-b83b-a3b5077b77cf\",\"Interactive development map\",1373,{\"icon\":1263,\"link\":1264,\"name\":1265,\"uuid\":1266,\"title\":1267,\"mailto\":71,\"icon_id\":1268,\"ipAddress\":71,\""
+    ],
+    "scripts": [
+      "https://cmsv2-static-cdn-prod.apptegy.net/static_js/cac5e37186e15a46b388cb49eeb7488572f0d78c/_nuxt/DMBxKf1K.js",
+      "https://cmsv2-shared-assets.apptegy.net/Global/Components/Custom-Classes/helpers.js"
+    ],
+    "iframes": [],
+    "text_head": "Documents | Town of Zebulon Skip to content Make a Payment Employment Contact Us Town of Zebulon - Make a Payment Employment Contact Us Menu Services Translate Menu Services Translate Town of Zebulon - Town of Zebulon Documents Government Agendas and Minutes Name Type Size Find Us Town of Zebulon 1003 N. Arendell Avenue Zebulon, NC 27597 Phone: 919-269-7455 Services Town of Zebulon Fire Department Police Department Parks and Recreation Public Works Planning Department Stay Connected Copyright \u00a9 2026 Town of Zebulon. All rights reserved. Powered By Apptegy Visit us to learn more"
+  }
+]
