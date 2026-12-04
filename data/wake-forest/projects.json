@@ -3119,36 +3119,6 @@
     "status_changed": null,
     "type": "Public project"
   },
-  "ad:99": {
-    "baseline": true,
-    "dates": {
-      "approved": null,
-      "completed": null,
-      "construction_start": null,
-      "proposed": "2026-03-05"
-    },
-    "description": "Development of four single-family lots associated with Sage on N Main Location: N. Main St..",
-    "first_seen": "2026-12-03",
-    "group": "homes",
-    "hearing_date": null,
-    "id": 99,
-    "key": "ad:99",
-    "kind": "Homes",
-    "lat": 35.999057,
-    "link": "https://wakeforest.geocivix.com/secure/project/?projectid=2054596",
-    "link_label": "Town project file",
-    "lon": -78.495954,
-    "lots": null,
-    "master_plan": null,
-    "mf_units": null,
-    "name": "Sage on N Main Phase 3 Rezoning",
-    "non_res_sq_ft": null,
-    "number": "RZ-26-03",
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
-    "type": "Homes"
-  },
   "ph:10": {
     "baseline": true,
     "dates": {

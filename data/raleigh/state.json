@@ -132,6 +132,18 @@
       "url": "https://pub-raleighnc.escribemeetings.com/FileStream.ashx?DocumentId=16879",
       "web_checked": true
     },
+    "es51e761e2-f610-425d-8437-141bd0e1e63b": {
+      "alt_url": "https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=51e761e2-f610-425d-8437-141bd0e1e63b&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-04",
+      "id": "es51e761e2-f610-425d-8437-141bd0e1e63b",
+      "items": [],
+      "meeting_date": "2026-12-14",
+      "title": "Board of Adjustment 2026-12-14",
+      "url": "https://pub-raleighnc.escribemeetings.com/FileStream.ashx?DocumentId=20865",
+      "web_checked": true
+    },
     "es6b36dfab-92ce-4140-b646-5ed49a9167ac": {
       "alt_url": "https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=6b36dfab-92ce-4140-b646-5ed49a9167ac&Agenda=Agenda&lang=English",
       "baseline": true,
@@ -512,6 +524,15 @@
       "time": "09:00",
       "title": "Planning Commission Regular Meeting",
       "url": "https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=e45de156-fb1b-44f3-b05b-769e578adc58&lang=English"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "category": "Board of Adjustment",
+      "date": "2026-12-14",
+      "time": "13:00",
+      "title": "Board of Adjustment",
+      "url": "https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=51e761e2-f610-425d-8437-141bd0e1e63b&lang=English"
     }
   ]
 }

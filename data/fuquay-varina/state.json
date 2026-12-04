@@ -1195,6 +1195,36 @@
       "meeting_date": "2026-11-16",
       "title": "Planning Board Regular Meeting Agenda (PDF)",
       "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_11162026-593"
+    },
+    "594": {
+      "baseline": false,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-04",
+      "id": "594",
+      "items": [
+        {
+          "acres": null,
+          "address": "5509 Hilltop Road",
+          "case": "ANX 2026-07",
+          "context": "Voluntary Annexation Petition - Ashworth Rentals LLC, 5509 Hilltop Road - PIN 0688224039 - ANX-2026-07 - (Davison) - Item 7. A",
+          "pins": [
+            "0688224039"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "2724 Piney Grove Wilbon Road",
+          "case": "REZ 2025-14",
+          "context": "Zoning Map Amendment - Bob Zumwalt, Kimley-Horn & Associates, Inc. - 2724 Piney Grove Wilbon Road - PIN 0646579321 - REZ-2025-14 - (Davison) - Item",
+          "pins": [
+            "0646579321"
+          ]
+        }
+      ],
+      "meeting_date": "2026-12-07",
+      "title": "Board of Commissioners Regular Meeting Agenda (PDF)",
+      "url": "https://www.fuquay-varina.org/AgendaCenter/ViewFile/Agenda/_12072026-594",
+      "web_checked": true
     }
   },
   "baseline": false,

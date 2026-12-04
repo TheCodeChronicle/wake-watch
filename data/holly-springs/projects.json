@@ -2909,6 +2909,37 @@
     "status_changed": null,
     "type": "Other development"
   },
+  "pn:26-rez-09": {
+    "baseline": false,
+    "dates": {
+      "approved": null,
+      "completed": null,
+      "construction_start": null,
+      "proposed": "2026-12-08"
+    },
+    "description": "Conditional Zoning District for 47.57 from RR to NR-CD at 5729 Sand Dune Way.",
+    "first_seen": "2026-12-04",
+    "group": "other",
+    "hearing_date": null,
+    "id": 2252,
+    "key": "pn:26-rez-09",
+    "kind": "Other development",
+    "lat": 35.620565,
+    "link": "https://hollyspringsnc.gov/DocumentCenter/View/55663/26REZ09--PLRZ202600202",
+    "link_label": "Project documents",
+    "lon": -78.837862,
+    "lots": null,
+    "master_plan": null,
+    "mf_units": null,
+    "name": "Wade Nash Assemblage",
+    "needs_hearing": "Yes",
+    "non_res_sq_ft": null,
+    "number": "26-REZ-09",
+    "previous_status": null,
+    "status": "Proposed",
+    "status_changed": null,
+    "type": "Other development"
+  },
   "pn:26-var-01": {
     "baseline": true,
     "dates": {
