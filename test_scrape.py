@@ -8,6 +8,7 @@ import wendellmap
 import knightdalemap
 import zebulonmap
 import rolesvillemap
+import chapelhillmap
 import claytonmap
 import boardbook
 import civicweb
@@ -792,6 +793,22 @@ class Clayton(unittest.TestCase):
     def test_case_numbers(self):
         items = scrape.extract_items("Item 6. Public hearing 2025-23-CZM Heavner Property rezoning")
         self.assertEqual([i["case"] for i in items], ["2025-23-CZM"])
+
+class ChapelHill(unittest.TestCase):
+    def test_projects(self):
+        def f(i, n, st, ty, **k):
+            return {"attributes": {"OBJECTID": i, "ProjectID": f"P{i}", "ProjectName": n, "ProjectOverallStatus": st, "ProjectType": ty,
+                                   "Application1": "Special Use Permit", "Application1ReviewStatus": "Approved",
+                                   "Application1ApprovalDate": 1750000000000, "StreetAddress": "1 Main St"},
+                    "geometry": {"x": -79.05, "y": 35.91}}
+        feats = [f(1, "Alpha", None, "Residential Development"), f(2, "Beta", "Zoning Compliance, Permitting and Construction", "Mixed-Use Development"),
+                 f(3, "Gamma", "Development Complete", "Office Development"), f(4, "Delta", "Withdrawn or Denied", "Residential Development")]
+        ps = {p["name"]: p for p in chapelhillmap.fetch_projects(lambda u: {"features": feats})}
+        self.assertEqual(sorted(ps), ["Alpha", "Beta", "Gamma"])
+        self.assertEqual((ps["Alpha"]["status"], ps["Alpha"]["group"]), ("Proposed", "homes"))
+        self.assertEqual((ps["Beta"]["status"], ps["Beta"]["group"]), ("Under Construction", "business"))
+        self.assertEqual(ps["Gamma"]["status"], "Completed")
+        self.assertEqual(ps["Alpha"]["dates"]["approved"], "2025-06-15")
 
 class BoardBook(unittest.TestCase):
     PAGE = ('<div>December 1, 2026</div><div>Call to Order - Town Council Meeting December 1, 2026</div><div>Meeting Type: Regular</div>'

@@ -37,6 +37,7 @@ import wendellmap
 import knightdalemap
 import zebulonmap
 import rolesvillemap
+import chapelhillmap
 import claytonmap
 import boardbook
 import civicweb
@@ -639,6 +640,7 @@ def run_town(slug, today):
                    "zebulon_arcgis": lambda: zebulonmap.fetch_projects(),
                    "rolesville_arcgis": lambda: rolesvillemap.fetch_projects(),
                    "clayton_arcgis": lambda: claytonmap.fetch_projects(),
+                   "chapelhill_arcgis": lambda: chapelhillmap.fetch_projects(),
                    "durham_arcgis": lambda: durhammap.fetch_projects(today=today)}.get(pj, lambda: hollymap.fetch_projects(today))()
         merged, changes = devmap.merge(prev, current, today)
         from collections import Counter

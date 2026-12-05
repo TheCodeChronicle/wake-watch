@@ -1,0 +1,48 @@
+{
+  "slug": "chapel-hill",
+  "name": "Chapel Hill",
+  "county": "Orange",
+  "base": "https://www.chapelhillnc.gov",
+  "agendas": {
+    "type": "legistar",
+    "client": "chapelhill"
+  },
+  "meetings": {
+    "type": "legistar"
+  },
+  "projects": {
+    "type": "chapelhill_arcgis"
+  },
+  "display": {
+    "agenda_center": "https://chapelhill.legistar.com/Calendar.aspx",
+    "agenda_note": null,
+    "map_page": "https://www.chapelhillnc.gov/Business-and-Development/Development-Activity",
+    "map_label": "Development Activity",
+    "contact": "Chapel Hill Planning",
+    "meeting_place": "Chapel Hill Town Hall, 405 Martin Luther King Jr. Blvd",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [
+      [
+        "council",
+        "Town Council"
+      ],
+      [
+        "planning",
+        "Planning Commission"
+      ],
+      [
+        "historic",
+        "Historic District Commission"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ],
+      [
+        "design",
+        "Community Design Commission"
+      ]
+    ]
+  }
+}
