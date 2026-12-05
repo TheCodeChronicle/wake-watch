@@ -8,7 +8,7 @@ from datetime import date
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 HREF_RE = re.compile(r'href="([^"]+?\.pdf)"', re.I)
 NUM_RE = re.compile(r"(?<!\d)(\d{1,2})\.(\d{1,2})\.(\d{2}|\d{4})(?!\d)")
-WORD_RE = re.compile(r"(?i)(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[_ \-]+(\d{1,2})(?:st|nd|rd|th)?[_ ,\-]+(20\d{2})")
+WORD_RE = re.compile(r"(?i)(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[_ \-]*(\d{1,2})(?:st|nd|rd|th)?[_ ,\-]+(20\d{2})")
 
 
 def name_date(name):

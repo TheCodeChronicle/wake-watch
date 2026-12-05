@@ -1,0 +1,33 @@
+{
+  "slug": "kenly",
+  "name": "Kenly",
+  "county": "Johnston",
+  "base": "https://townofkenly.com",
+  "agendas": {
+    "type": "pdflist",
+    "page": "https://townofkenly.com/government/town-council/minutes/",
+    "board": "Town Council"
+  },
+  "meetings": {
+    "type": "pdflist"
+  },
+  "projects": {
+    "type": "none"
+  },
+  "display": {
+    "agenda_center": "https://townofkenly.com/government/town-council/minutes/",
+    "map_page": "https://townofkenly.com/",
+    "map_label": "Town of Kenly",
+    "contact": "Kenly Town Hall",
+    "meeting_place": "Kenly Town Hall, 305 W. Second Street",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [
+      [
+        "council",
+        "Town Council"
+      ]
+    ],
+    "agenda_note": null
+  }
+}

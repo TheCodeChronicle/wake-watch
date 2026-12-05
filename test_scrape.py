@@ -839,11 +839,11 @@ class PdfList(unittest.TestCase):
         page = ''.join(f'<a href="{h}">x</a>' for h in [
             "/documents/646/ORC_9.21.26_Agenda.pdf", "/documents/646/ORC_April_21_2025_Agenda.pdf",
             "/documents/646/ORC_December_15_2025_Minutes.pdf", "/documents/646/ORC_May_20_Agenda.pdf",
-            "/documents/646/ORC_12.01.25_SPECIAL_MEETING_AGENDA.pdf"])
+            "/documents/646/ORC_12.01.25_SPECIAL_MEETING_AGENDA.pdf", "/wp/May12-2025-Condensed-Agenda.pdf"])
         ls = pdflist.listings(page, "https://fouroaks-nc.com")
         self.assertEqual([(a["meeting_date"], a["board"]) for a in ls],
                          [("2026-09-21", "Board of Commissioners"), ("2025-04-21", "Board of Commissioners"),
-                          ("2025-12-01", "Board of Commissioners Special Meeting")])
+                          ("2025-12-01", "Board of Commissioners Special Meeting"), ("2025-05-12", "Board of Commissioners")])
         self.assertEqual(ls[0]["url"], "https://fouroaks-nc.com/documents/646/ORC_9.21.26_Agenda.pdf")
         self.assertEqual([m["date"] for m in pdflist.upcoming(ls, date(2026, 1, 1))], ["2026-09-21"])
 
