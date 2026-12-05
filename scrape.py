@@ -530,7 +530,7 @@ def run_town(slug, today):
             print(f"! civicweb failed: {e}", file=sys.stderr)
     elif ag["type"] == "boardbook":
         try:
-            listings = boardbook.listings(fetch(ag["org_url"]).decode("utf-8", "replace"))
+            listings = boardbook.listings(fetch(ag["org_url"]).decode("utf-8", "replace"), prefix=ag.get("board_prefix", ""))
             print(f"boardbook: {len(listings)} meetings")
         except Exception as e:
             print(f"! boardbook failed: {e}", file=sys.stderr)

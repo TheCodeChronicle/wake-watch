@@ -1,0 +1,45 @@
+{
+  "slug": "benson",
+  "name": "Benson",
+  "county": "Johnston",
+  "base": "https://townofbenson.com",
+  "agendas": {
+    "type": "boardbook",
+    "org_url": "https://meetings.boardbook.org/Public/Organization/1593",
+    "board_prefix": "Town Council"
+  },
+  "meetings": {
+    "type": "boardbook"
+  },
+  "projects": {
+    "type": "none"
+  },
+  "display": {
+    "agenda_center": "https://meetings.boardbook.org/Public/Organization/1593",
+    "map_page": "https://townofbenson.com/",
+    "map_label": "Town of Benson",
+    "contact": "the Benson Planning Department",
+    "meeting_place": "Benson Conference Center, 303 E. Church Street",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [
+      [
+        "work session",
+        "Town Council Work Session"
+      ],
+      [
+        "council",
+        "Town Council"
+      ],
+      [
+        "planning",
+        "Planning Board"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ]
+    ],
+    "agenda_note": null
+  }
+}

@@ -817,6 +817,13 @@ class CivicWeb(unittest.TestCase):
         page = '<a href="/document/1/Minutes%20Nov.pdf?handle=A">m</a><a href="/document/2/Agenda%20Dec.pdf?handle=B">a</a>'
         self.assertEqual(civicweb.agenda_link(page, "https://s.civicweb.net"), "https://s.civicweb.net/document/2/Agenda%20Dec.pdf?handle=B")
 
+class BoardBookTimes(unittest.TestCase):
+    def test_time_and_prefix(self):
+        page = ('<div>December 8, 2026 at 7:00 PM - Work Session</div><div>Meeting Type: Working</div>'
+                '<a href="/Public/Agenda/1593?meeting=781374">Agenda</a>')
+        a = boardbook.listings(page, prefix="Town Council")[0]
+        self.assertEqual((a["board"], a["meeting_date"], a["time"]), ("Town Council Work Session", "2026-12-08", "19:00"))
+
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):
         def p(name, status, d=None):
