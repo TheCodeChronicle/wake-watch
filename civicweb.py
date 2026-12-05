@@ -6,7 +6,7 @@ from datetime import date, timedelta
 
 MONTHS = {m: i for i, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}
 LINK_RE = re.compile(r'(?is)<a[^>]+href="([^"]*MeetingInformation\.aspx\?Id=(\d+))"[^>]*>(.*?)</a>')
-TITLE_RE = re.compile(r"^(.*?)\s+-\s+(\d{1,2}) ([A-Z][a-z]{2}) (\d{4})$")
+TITLE_RE = re.compile(r"^(.*?)\s+-\s+(?:[A-Z][a-z]+, )?(\d{1,2}) ([A-Z][a-z]{2}) (\d{4})(?:\s+-\s+.*)?$")
 DOC_RE = re.compile(r'href="(/document/\d+/[^"]+?\.pdf[^"]*)"', re.I)
 
 

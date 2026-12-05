@@ -847,6 +847,16 @@ class PdfList(unittest.TestCase):
         self.assertEqual(ls[0]["url"], "https://fouroaks-nc.com/documents/646/ORC_9.21.26_Agenda.pdf")
         self.assertEqual([m["date"] for m in pdflist.upcoming(ls, date(2026, 1, 1))], ["2026-09-21"])
 
+class CivicWebTitles(unittest.TestCase):
+    def test_titles(self):
+        page = ''.join(f'<a href="/Portal/MeetingInformation.aspx?Id={i}">{x}</a>' for i, x in enumerate([
+            "Budget Planning Retreat - Monday, 17 Mar 2025", "Special Meeting - 26 Oct 2026 - Strategic Plan",
+            "Planning Board Special Meeting - 18 Aug 2026"], 1))
+        ls = civicweb.listings(page, "https://x")
+        self.assertEqual([(a["board"], a["meeting_date"]) for a in ls],
+                         [("Budget Planning Retreat", "2025-03-17"), ("Special Meeting", "2026-10-26"),
+                          ("Planning Board Special Meeting", "2026-08-18")])
+
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):
         def p(name, status, d=None):

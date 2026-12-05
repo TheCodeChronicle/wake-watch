@@ -1,0 +1,52 @@
+{
+  "slug": "archer-lodge",
+  "name": "Archer Lodge",
+  "county": "Johnston",
+  "base": "https://www.archerlodgenc.gov",
+  "agendas": {
+    "type": "civicweb",
+    "portal": "https://townofarcherlodge.civicweb.net"
+  },
+  "meetings": {
+    "type": "civicweb"
+  },
+  "projects": {
+    "type": "none"
+  },
+  "display": {
+    "agenda_center": "https://townofarcherlodge.civicweb.net/Portal/MeetingTypeList.aspx",
+    "map_page": "https://www.archerlodgenc.gov/meetings",
+    "map_label": "Meetings & Agendas",
+    "contact": "the Archer Lodge Planning Department",
+    "meeting_place": "Archer Lodge Town Hall, 14094 Buffalo Road",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [
+      [
+        "planning board",
+        "Planning Board"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ],
+      [
+        "work session",
+        "Council Work Session"
+      ],
+      [
+        "regular council",
+        "Town Council"
+      ],
+      [
+        "special",
+        "Special Meeting"
+      ],
+      [
+        "retreat",
+        "Budget Planning Retreat"
+      ]
+    ],
+    "agenda_note": null
+  }
+}
