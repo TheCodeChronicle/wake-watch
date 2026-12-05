@@ -1,5 +1,5 @@
 import unittest
-from datetime import date
+from datetime import timezone, datetime, date
 
 import apexmap
 import carymap
@@ -12,6 +12,7 @@ import claytonmap
 import boardbook
 import civicweb
 import pdflist
+import durhammap
 import opencities
 import raleighmap
 import civicclerk
@@ -856,6 +857,21 @@ class CivicWebTitles(unittest.TestCase):
         self.assertEqual([(a["board"], a["meeting_date"]) for a in ls],
                          [("Budget Planning Retreat", "2025-03-17"), ("Special Meeting", "2026-10-26"),
                           ("Planning Board Special Meeting", "2026-08-18")])
+
+class Durham(unittest.TestCase):
+    def test_projects(self):
+        ms = lambda d: int(datetime(*d, tzinfo=timezone.utc).timestamp() * 1000)
+        def f(i, n, ty, st, a=(2026, 5, 1), s=(2026, 6, 1), d=None):
+            return {"attributes": {"OBJECTID": i, "A_NUMBER": f"Z{i}", "A_PROJECT_NAME": n, "AppType": ty, "AppStatus": st,
+                                   "A_DATE": ms(a), "A_STATUS_DATE": ms(s), "A_DESCRIPTION": d, "CasePlanner": None},
+                    "geometry": {"x": -78.9, "y": 36.0}}
+        feats = [f(1, "Rezone A", "Zoning Map Change", "Under Review"), f(2, "Old Plan", "Level 4 - Administrative Site Plan", "Approved", s=(2025, 1, 1)),
+                 f(3, "New Plan", "Level 4 - Administrative Site Plan", "Approved", s=(2026, 9, 1), d="120 townhomes"),
+                 f(4, "Gone", "Zoning Map Change", "Withdrawn/Cancelled")]
+        ps = {p["name"]: p for p in durhammap.fetch_projects(lambda u: {"features": feats}, date(2026, 12, 5))}
+        self.assertEqual(sorted(ps), ["New Plan", "Rezone A"])
+        self.assertEqual((ps["Rezone A"]["group"], ps["Rezone A"]["status"], ps["Rezone A"]["number"]), ("other", "Proposed", "Z1"))
+        self.assertEqual((ps["New Plan"]["status"], ps["New Plan"]["dates"]["approved"]), ("Approved", "2026-09-01"))
 
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):
