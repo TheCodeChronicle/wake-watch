@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What's Coming to Selma</title>
+<meta name="description" content="New businesses, homes, rezonings and developments headed to Selma, and where each one stands in the approval process.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4ee;--surface:#fff;--ink:#1c2a26;--mute:#5a6762;--line:#e3dfd2;--brand:#1f6b4f;--brand-soft:#e3f1ea;
+--new:#c2410c;--shadow:0 1px 2px rgba(28,42,38,.06),0 4px 14px rgba(28,42,38,.05);
+--rezoning:#1d4f9c;--rezoning-bg:#e5edfa;--annexation:#74379a;--annexation-bg:#f0e6f7;
+--building:#9a5200;--building-bg:#fcefd9;--permit:#0b6f69;--permit-bg:#dcf2f0;--other:#4f5a56;--other-bg:#ecece6}
+@media (prefers-color-scheme:dark){:root{--bg:#121816;--surface:#1b2420;--ink:#e9efec;--mute:#9db0a8;--line:#2d3a35;
+--brand:#5fc79a;--brand-soft:#1d3329;--new:#fb923c;--shadow:none;
+--rezoning:#8db4f2;--rezoning-bg:#1c2b44;--annexation:#cfa2ea;--annexation-bg:#2e2040;
+--building:#f2bd73;--building-bg:#3b2b12;--permit:#6fd6cf;--permit-bg:#113634;--other:#b5c0bb;--other-bg:#26302c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--brand)}
+.wrap{max-width:920px;margin:0 auto;padding:0 16px 56px}
+header{padding:40px 0 20px}
+.kicker{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);font-weight:700;margin:0 0 8px}
+h1{font:700 clamp(2rem,6vw,3.2rem)/1.08 Fraunces,Georgia,serif;margin:0 0 12px;letter-spacing:-.01em}
+.lede{font-size:1.12rem;color:var(--mute);max-width:640px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0 6px;max-width:440px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:var(--shadow)}
+.stat b{display:block;font:700 1.7rem/1.1 Fraunces,Georgia,serif;color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--mute)}
+.checked{font-size:.85rem;color:var(--mute);margin:8px 0 0}
+h2{font:700 1.5rem/1.2 Fraunces,Georgia,serif;margin:40px 0 4px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:.95rem}
+details.how{background:var(--brand-soft);border-radius:14px;padding:14px 18px;margin-top:20px}
+details.how summary{cursor:pointer;font-weight:600}
+details.how ol{margin:12px 0 4px;padding-left:20px} details.how li{margin:6px 0}
+.meetings{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.meeting{display:grid;justify-items:center;text-align:center;background:var(--surface);border:1px solid var(--line);
+border-radius:14px;padding:14px 10px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
+.meeting:hover{border-color:var(--brand)}
+.day{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+.num{font:700 2rem/1 Fraunces,Georgia,serif;color:var(--brand)} .mon{font-size:.85rem;color:var(--mute)}
+.mname{font-weight:600;margin-top:6px} .mtime{font-size:.85rem;color:var(--mute)}
+.mstatus{font-size:.78rem;margin-top:8px;border-radius:999px;padding:2px 10px}
+.mstatus.ok{background:var(--brand-soft);color:var(--brand);font-weight:600} .mstatus.wait{background:var(--other-bg);color:var(--other)}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:14px;padding:16px 18px;color:var(--mute);margin:0}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 18px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:inherit;font-size:.92rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+border-radius:999px;padding:7px 14px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{flex:1;min-width:200px;font:inherit;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+border-radius:999px;padding:8px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}
+.card[hidden]{display:none}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.chip{font-size:.78rem;font-weight:700;border-radius:999px;padding:3px 11px}
+.t-rezoning{background:var(--rezoning-bg);color:var(--rezoning)} .t-annexation{background:var(--annexation-bg);color:var(--annexation)}
+.t-building{background:var(--building-bg);color:var(--building)} .t-permit{background:var(--permit-bg);color:var(--permit)}
+.t-other{background:var(--other-bg);color:var(--other)}
+.new{background:var(--new);color:#fff;font-size:.72rem;font-weight:700;border-radius:6px;padding:2px 8px;text-transform:uppercase;letter-spacing:.05em}
+.case{margin-left:auto;font:.8rem ui-monospace,Menlo,monospace;color:var(--mute)}
+.card h3{font:700 1.3rem/1.25 Fraunces,Georgia,serif;margin:0 0 2px}
+.map{font-size:.88rem}
+.facts{margin:10px 0 12px;color:var(--ink)}
+.steps{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid var(--line);display:grid;gap:8px}
+.steps li{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:.92rem}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--brand);flex:none;align-self:center}
+.when{color:var(--mute);min-width:86px} .what{font-weight:600}
+.steps a{margin-left:auto;font-size:.85rem}
+.pins{margin:12px 0 0;font-size:.78rem;color:var(--mute);word-break:break-word}
+.none{display:none;text-align:center;color:var(--mute);padding:28px 0}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:.88rem}
+@media (max-width:520px){body{font-size:16px}header{padding-top:28px}.steps a{margin-left:0}}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.nav a{border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;border-radius:999px;padding:6px 14px;font-size:.92rem}
+.nav a:hover{border-color:var(--brand)}
+.status{font-size:.78rem;font-weight:700;border-radius:999px;padding:3px 11px;background:var(--other-bg);color:var(--other)}
+.s-proposed{background:var(--building-bg);color:var(--building)} .s-approved{background:var(--rezoning-bg);color:var(--rezoning)}
+.s-under-construction{background:var(--brand-soft);color:var(--brand)} .s-completed{background:var(--permit-bg);color:var(--permit)}
+.stages{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin:6px 0 12px;padding:0;gap:4px}
+.stages li{display:grid;justify-items:center;text-align:center;position:relative;font-size:.78rem;color:var(--mute);padding-top:2px}
+.stages li:not(:last-child)::after{content:"";position:absolute;top:9px;left:calc(50% + 10px);right:calc(-50% + 10px);height:2px;background:var(--line)}
+.stages li.done:not(:last-child)::after{background:var(--brand)}
+.mk{width:16px;height:16px;border-radius:50%;border:2px solid var(--line);background:var(--surface);position:relative;z-index:1}
+.stages li.done .mk{background:var(--brand);border-color:var(--brand)}
+.stages li.current .mk{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);background:var(--surface)}
+.stages li.current .sl{color:var(--ink);font-weight:700} .stages li.done .sl{color:var(--ink)}
+.sl{margin-top:4px;line-height:1.2} .sd{font-size:.7rem;color:var(--mute);margin-top:2px}
+.desc{margin:6px 0 4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.desc.open{display:block}
+.more{font:inherit;font-size:.85rem;background:none;border:0;color:var(--brand);padding:0;cursor:pointer;text-decoration:underline}
+.links{margin:12px 0 0;font-size:.88rem}
+.changes{background:var(--brand-soft);border-radius:14px;padding:12px 18px;margin:20px 0 0}
+.changes h3{margin:0 0 6px;font-size:1rem} .changes ul{margin:0;padding-left:18px} .changes .when{color:var(--mute);font-size:.85rem}
+</style></head><body><div class="wrap">
+<header>
+<p class="kicker"><a href="../" style="text-decoration:none">&larr; All towns</a> &nbsp;&middot;&nbsp; Selma, North Carolina</p>
+<h1>What&rsquo;s coming to Selma</h1>
+<p class="lede">New businesses, neighborhoods, and zoning changes show up in town records long before anything opens. This page gathers them in one place and shows how far along each one is.</p>
+<div class="stats"><div class="stat"><b>4</b><span>projects on recent agendas</span></div><div class="stat"><b>4</b><span>upcoming meetings</span></div></div>
+<p class="checked">Last checked Dec 5, 2026. Updated every morning.</p>
+<nav class="nav" aria-label="Sections"><a href="#meetings">Meetings</a><a href="#agendas">Rezonings &amp; agenda items</a></nav>
+
+<details class="how"><summary>How does a project get approved?</summary>
+<ol><li><b>In review.</b> A property owner or business applies to the town with a site plan, rezoning, or development plan.</li>
+<li><b>Approved.</b> Planning staff, the Planning Board, or the Town Council approves it. Larger changes like rezonings get a public hearing.</li>
+<li><b>Building.</b> Construction starts after permits are issued.</li>
+<li><b>Done.</b> The project is finished and open.</li></ol>
+<p>Meetings are at Selma Town Hall, 110 E. Anderson Street. Residents can speak at public hearings.</p></details>
+</header>
+
+
+
+
+
+<section id="meetings"><h2>Upcoming meetings</h2>
+<p class="sub">Tap a meeting to open its agenda, or the town calendar entry if the agenda isn&rsquo;t posted yet.</p>
+<div class="meetings"><a class="meeting" href="https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11809" target="_blank" rel="noopener"><span class="day">Mon</span><span class="num">7</span><span class="mon">Dec</span><span class="mname">Appearance Commission</span><span class="mstatus ok">Agenda posted &middot; 0 development items</span></a><a class="meeting" href="https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11809" target="_blank" rel="noopener"><span class="day">Mon</span><span class="num">7</span><span class="mon">Dec</span><span class="mname">Special Appearance Commission</span><span class="mstatus wait">Agenda not posted yet</span></a><a class="meeting" href="https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11808" target="_blank" rel="noopener"><span class="day">Tue</span><span class="num">8</span><span class="mon">Dec</span><span class="mname">Town Council</span><span class="mstatus ok">Agenda posted &middot; 2 development items</span></a><a class="meeting" href="https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11808" target="_blank" rel="noopener"><span class="day">Tue</span><span class="num">8</span><span class="mon">Dec</span><span class="mname">Town Council Meeting Two</span><span class="mstatus wait">Agenda not posted yet</span></a></div></section>
+
+<section class="fsec" id="agendas"><h2>Rezonings &amp; agenda items</h2>
+<p class="sub">Requests heading to the Planning Board and Town Council, one card each. The list on each card shows every meeting where it has appeared, newest first.</p>
+<div class="tools"><div class="filters"><button type="button" data-group="all" aria-pressed="true">All</button><button type="button" data-group="rezoning" aria-pressed="false">Rezonings</button><button type="button" data-group="annexation" aria-pressed="false">Annexations</button><button type="button" data-group="building" aria-pressed="false">New development</button><button type="button" data-group="permit" aria-pressed="false">Permits &amp; exceptions</button></div>
+<input class="search" type="search" placeholder="Search by street or name" aria-label="Search agenda items"></div>
+<h3 class="sub" style="font-weight:700;margin-top:8px">On agendas in the last 60 days</h3>
+<div class="grid"><article class="card" data-group="other" data-search=" a01-02 "><div class="row"><span class="chip t-other">Other</span><span class="case">A01-02</span></div><h3>Address not listed</h3><p class="facts">A development item on a town agenda.</p><ol class="steps"><li><span class="dot"></span><span class="when">Dec 8, 2026</span><span class="what">Town Council</span><a href="https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11808" target="_blank" rel="noopener">Agenda &#8599;</a></li><li><span class="dot"></span><span class="when">Oct 26, 2026</span><span class="what">Planning Board</span><a href="https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11800" target="_blank" rel="noopener">Agenda &#8599;</a></li></ol></article><article class="card" data-group="other" data-search=" a01-01 "><div class="row"><span class="chip t-other">Other</span><span class="case">A01-01</span></div><h3>Address not listed</h3><p class="facts">A development item on a town agenda.</p><ol class="steps"><li><span class="dot"></span><span class="when">Dec 8, 2026</span><span class="what">Town Council</span><a href="https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11808" target="_blank" rel="noopener">Agenda &#8599;</a></li><li><span class="dot"></span><span class="when">Oct 26, 2026</span><span class="what">Planning Board</span><a href="https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11800" target="_blank" rel="noopener">Agenda &#8599;</a></li></ol></article><article class="card" data-group="other" data-search="102 e. waddell street 2026-195-coa "><div class="row"><span class="chip t-other">Other</span><span class="case">2026-195-COA</span></div><h3>102 E. Waddell Street</h3><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=102%20E.%20Waddell%20Street%2C%20Selma%2C%20NC" target="_blank" rel="noopener">View on map &#8599;</a><p class="facts">A development item on a town agenda.</p><ol class="steps"><li><span class="dot"></span><span class="when">Nov 16, 2026</span><span class="what">Appearance Commission</span><a href="https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11803" target="_blank" rel="noopener">Agenda &#8599;</a></li></ol></article><article class="card" data-group="other" data-search="113 n. raiford street 2026-194-coa "><div class="row"><span class="chip t-other">Other</span><span class="case">2026-194-COA</span></div><h3>113 N. Raiford Street</h3><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=113%20N.%20Raiford%20Street%2C%20Selma%2C%20NC" target="_blank" rel="noopener">View on map &#8599;</a><p class="facts">A development item on a town agenda.</p><ol class="steps"><li><span class="dot"></span><span class="when">Oct 19, 2026</span><span class="what">Appearance Commission</span><a href="https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11798" target="_blank" rel="noopener">Agenda &#8599;</a></li></ol></article></div>
+
+<p class="none">No projects match. Try a different filter or search.</p></section>
+
+<footer>
+<p>Built automatically from public records: the town&rsquo;s <a href="https://selma-nc.com/economic-development/unified-development-ordinance">Development Ordinance</a>, its meeting calendar, and agendas on its <a href="https://selma.civicweb.net/Portal/MeetingTypeList.aspx">agenda site</a>. Unofficial, and the town&rsquo;s data can lag or contain mistakes, so confirm details with the Selma Planning Department.</p>
+</footer>
+</div><script>
+(function(){
+  [].slice.call(document.querySelectorAll('.fsec')).forEach(function(sec){
+    var cards=[].slice.call(sec.querySelectorAll('.card')),btns=[].slice.call(sec.querySelectorAll('.filters button')),
+        q=sec.querySelector('.search'),none=sec.querySelector('.none'),group='all';
+    function apply(){
+      var t=(q.value||'').toLowerCase().trim(),shown=0;
+      cards.forEach(function(c){
+        var ok=(group==='all'||c.dataset.group===group)&&(!t||c.dataset.search.indexOf(t)>-1);
+        c.hidden=!ok; if(ok)shown++;
+      });
+      none.style.display=shown?'none':'block';
+    }
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      group=b.dataset.group; btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)}); apply();});});
+    q.addEventListener('input',apply);
+  });
+  [].slice.call(document.querySelectorAll('.more')).forEach(function(b){
+    b.addEventListener('click',function(){
+      var d=b.previousElementSibling,open=d.classList.toggle('open');b.textContent=open?'Show less':'Read more';});
+  });
+})();
+</script></body></html>
