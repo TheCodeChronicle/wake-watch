@@ -38,6 +38,7 @@ import knightdalemap
 import zebulonmap
 import rolesvillemap
 import claytonmap
+import boardbook
 import opencities
 import raleighmap
 import iqm2
@@ -514,6 +515,12 @@ def run_town(slug, today):
             print(f"wakeforest: {len(listings)} agendas")
         except Exception as e:
             print(f"! wakeforest failed: {e}", file=sys.stderr)
+    elif ag["type"] == "boardbook":
+        try:
+            listings = boardbook.listings(fetch(ag["org_url"]).decode("utf-8", "replace"))
+            print(f"boardbook: {len(listings)} meetings")
+        except Exception as e:
+            print(f"! boardbook failed: {e}", file=sys.stderr)
     elif ag["type"] == "wendell":
         try:
             feed = fetch(ag["feed_url"]).decode("utf-8", "replace")
@@ -544,6 +551,8 @@ def run_town(slug, today):
         meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
     elif mt["type"] == "wakeforest":
         meetings += wakeforest.upcoming(listings, today)
+    elif mt["type"] == "boardbook":
+        meetings += boardbook.upcoming(listings, today)
     elif mt["type"] == "wendell":
         meetings += wendellmap.upcoming(listings, today)
     elif mt["type"] == "opencities":

@@ -1,0 +1,32 @@
+{
+  "slug": "smithfield",
+  "name": "Smithfield",
+  "county": "Johnston",
+  "base": "https://www.smithfield-nc.com",
+  "agendas": {
+    "type": "boardbook",
+    "org_url": "https://meetings.boardbook.org/Public/Organization/3901"
+  },
+  "meetings": {
+    "type": "boardbook"
+  },
+  "projects": {
+    "type": "none"
+  },
+  "display": {
+    "agenda_center": "https://meetings.boardbook.org/Public/Organization/3901",
+    "map_page": "https://www.smithfield-nc.com/page/planning_department",
+    "map_label": "Planning Department",
+    "contact": "the Smithfield Planning Department",
+    "meeting_place": "Smithfield Town Hall, 350 E. Market Street",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [
+      [
+        "town council",
+        "Town Council"
+      ]
+    ],
+    "agenda_note": null
+  }
+}

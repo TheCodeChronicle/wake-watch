@@ -9,6 +9,7 @@ import knightdalemap
 import zebulonmap
 import rolesvillemap
 import claytonmap
+import boardbook
 import opencities
 import raleighmap
 import civicclerk
@@ -786,6 +787,19 @@ class Clayton(unittest.TestCase):
     def test_case_numbers(self):
         items = scrape.extract_items("Item 6. Public hearing 2025-23-CZM Heavner Property rezoning")
         self.assertEqual([i["case"] for i in items], ["2025-23-CZM"])
+
+class BoardBook(unittest.TestCase):
+    PAGE = ('<div>December 1, 2026</div><div>Call to Order - Town Council Meeting December 1, 2026</div><div>Meeting Type: Regular</div>'
+            '<a href="/Public/Agenda/3901?meeting=780093">Agenda</a>'
+            '<div>October 6, 2026</div><div>Call to Order - Planning Board Meeting October 6, 2026</div><div>Meeting Type: Regular</div>'
+            '<a href="/Public/Agenda/3901?meeting=775515">Agenda</a>')
+
+    def test_listings(self):
+        ls = boardbook.listings(self.PAGE)
+        self.assertEqual([(a["id"], a["meeting_date"], a["board"]) for a in ls],
+                         [("bb780093", "2026-12-01", "Town Council"), ("bb775515", "2026-10-06", "Planning Board")])
+        self.assertTrue(ls[0]["url"].endswith("/Public/Agenda/3901?meeting=780093"))
+        self.assertEqual([m["date"] for m in boardbook.upcoming(ls, date(2026, 11, 1))], ["2026-12-01"])
 
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):

@@ -1,0 +1,40 @@
+"""BoardBook Premier public view (meetings.boardbook.org/Public/Organization/<id>).
+The organization page lists meetings (date, title, 'Agenda' link); each agenda page is plain HTML."""
+import html
+import re
+from datetime import date
+
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+DATE_RE = r"(?:%s) \d{1,2}, \d{4}" % "|".join(MONTHS)
+MEETING_RE = re.compile(rf"({DATE_RE})\s+(.*?)\s+Meeting Type:")
+LINK_RE = re.compile(r'href="(/Public/Agenda/(\d+)\?meeting=(\d+))"')
+
+
+def parse_date(s):
+    m = re.match(r"(\w+) (\d{1,2}), (\d{4})", s)
+    return date(int(m.group(3)), MONTHS.index(m.group(1)) + 1, int(m.group(2))).isoformat()
+
+
+def clean_title(t, d):
+    t = re.sub(rf"\s*{re.escape(d)}\s*$", "", t.strip())
+    t = re.sub(r"^Call to Order\s*-\s*", "", t)
+    t = re.sub(r"\s+Meeting$", "", t)
+    return t.strip() or "Town Council"
+
+
+def listings(page, base="https://meetings.boardbook.org"):
+    """Meetings on the organization page, paired with their agenda links in page order."""
+    links = LINK_RE.findall(page)
+    text = html.unescape(re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", page)))
+    out = []
+    for (href, org, mid), m in zip(links, MEETING_RE.finditer(text)):
+        d = parse_date(m.group(1))
+        board = clean_title(m.group(2), m.group(1))
+        out.append({"id": f"bb{mid}", "board": board, "meeting_date": d, "title": f"{board} {d}", "url": base + html.unescape(href)})
+    return out
+
+
+def upcoming(items, today):
+    return sorted(({"date": a["meeting_date"], "time": None, "title": a["board"], "board": a["board"],
+                    "url": a["url"], "canceled": False} for a in items if a["meeting_date"] >= today.isoformat()),
+                  key=lambda m: m["date"])
