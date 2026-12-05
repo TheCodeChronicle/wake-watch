@@ -1,0 +1,56 @@
+{
+  "slug": "selma",
+  "name": "Selma",
+  "county": "Johnston",
+  "base": "https://selma-nc.com",
+  "agendas": {
+    "type": "civicweb",
+    "portal": "https://selma.civicweb.net"
+  },
+  "meetings": {
+    "type": "civicweb"
+  },
+  "projects": {
+    "type": "none"
+  },
+  "display": {
+    "agenda_center": "https://selma.civicweb.net/Portal/MeetingTypeList.aspx",
+    "map_page": "https://selma-nc.com/economic-development/unified-development-ordinance",
+    "map_label": "Development Ordinance",
+    "contact": "the Selma Planning Department",
+    "meeting_place": "Selma Town Hall, 110 E. Anderson Street",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [
+      [
+        "agenda review",
+        "Agenda Review"
+      ],
+      [
+        "council",
+        "Town Council"
+      ],
+      [
+        "planning board",
+        "Planning Board"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ],
+      [
+        "appearance",
+        "Appearance Commission"
+      ],
+      [
+        "recreation",
+        "Recreation Advisory Board"
+      ],
+      [
+        "open forum",
+        "Open Forum"
+      ]
+    ],
+    "agenda_note": null
+  }
+}

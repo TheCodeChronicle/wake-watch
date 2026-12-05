@@ -10,6 +10,7 @@ import zebulonmap
 import rolesvillemap
 import claytonmap
 import boardbook
+import civicweb
 import opencities
 import raleighmap
 import civicclerk
@@ -800,6 +801,21 @@ class BoardBook(unittest.TestCase):
                          [("bb780093", "2026-12-01", "Town Council"), ("bb775515", "2026-10-06", "Planning Board")])
         self.assertTrue(ls[0]["url"].endswith("/Public/Agenda/3901?meeting=780093"))
         self.assertEqual([m["date"] for m in boardbook.upcoming(ls, date(2026, 11, 1))], ["2026-12-01"])
+
+class CivicWeb(unittest.TestCase):
+    PAGE = ('<a href="/Portal/MeetingInformation.aspx?Id=11807">Town Council Meeting One - 03 Dec 2026</a>'
+            '<a href="/Portal/MeetingInformation.aspx?type=10">Town Council Meeting One</a>'
+            '<a href="/Portal/MeetingInformation.aspx?Id=11796">Town Council Meeting One - 08 Oct 2026</a>')
+
+    def test_listings(self):
+        ls = civicweb.listings(self.PAGE, "https://s.civicweb.net")
+        self.assertEqual([(a["id"], a["meeting_date"], a["board"]) for a in ls],
+                         [("cw11807", "2026-12-03", "Town Council Meeting One"), ("cw11796", "2026-10-08", "Town Council Meeting One")])
+        self.assertEqual([m["date"] for m in civicweb.upcoming(ls, date(2026, 11, 1))], ["2026-12-03"])
+
+    def test_agenda_link(self):
+        page = '<a href="/document/1/Minutes%20Nov.pdf?handle=A">m</a><a href="/document/2/Agenda%20Dec.pdf?handle=B">a</a>'
+        self.assertEqual(civicweb.agenda_link(page, "https://s.civicweb.net"), "https://s.civicweb.net/document/2/Agenda%20Dec.pdf?handle=B")
 
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):

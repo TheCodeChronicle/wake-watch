@@ -39,6 +39,7 @@ import zebulonmap
 import rolesvillemap
 import claytonmap
 import boardbook
+import civicweb
 import opencities
 import raleighmap
 import iqm2
@@ -515,6 +516,13 @@ def run_town(slug, today):
             print(f"wakeforest: {len(listings)} agendas")
         except Exception as e:
             print(f"! wakeforest failed: {e}", file=sys.stderr)
+    elif ag["type"] == "civicweb":
+        try:
+            page = fetch(ag["portal"] + "/Portal/MeetingTypeList.aspx").decode("utf-8", "replace")
+            listings = civicweb.attach_files(civicweb.listings(page, ag["portal"]), fetch, ag["portal"], today)
+            print(f"civicweb: {len(listings)} meetings, {sum(1 for a in listings if a.get('file_url'))} with agenda files")
+        except Exception as e:
+            print(f"! civicweb failed: {e}", file=sys.stderr)
     elif ag["type"] == "boardbook":
         try:
             listings = boardbook.listings(fetch(ag["org_url"]).decode("utf-8", "replace"))
@@ -551,6 +559,8 @@ def run_town(slug, today):
         meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
     elif mt["type"] == "wakeforest":
         meetings += wakeforest.upcoming(listings, today)
+    elif mt["type"] == "civicweb":
+        meetings += civicweb.upcoming(listings, today)
     elif mt["type"] == "boardbook":
         meetings += boardbook.upcoming(listings, today)
     elif mt["type"] == "wendell":
