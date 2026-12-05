@@ -1,0 +1,250 @@
+[
+  {
+    "url": "https://www.arcgis.com/sharing/rest/content/items/3271f6d72ba74dd9b49a1f8c2de78cdf/data?f=json",
+    "status": 200,
+    "final_url": "https://www.arcgis.com/sharing/rest/content/items/3271f6d72ba74dd9b49a1f8c2de78cdf/data?f=json",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 18951,
+    "title": null,
+    "links": [
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/AGOL_Service_LUZoning/FeatureServer/1",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/4",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/3",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/2",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/1",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/0",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/AGOL_Service_LUZoning/FeatureServer/0",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/HillsboroughLandUseII/FeatureServer/0",
+      "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "8e4c361def6b472694f1db009b77b2e8",
+      "caf9735c39c249d1a1a2534388db3c33",
+      "e292b08096c34e3d95a4095c2b4f0693"
+    ],
+    "snippets": [
+      "{\"operationalLayers\":[{\"id\":\"ZoningLayers_6739\",\"opacity\":1,\"title\":\"Parcels\",\"url\":\"https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/AGOL_Service_LUZoning/FeatureServer/1\",\"visibility\":true,\"itemId\":\"e292b08096c34e3d95a4095c2b4f0693\",\"layerType\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"fieldConfigurations\":[{\"name\":\"Shape__Area\"",
+      "{\"operationalLayers\":[{\"id\":\"ZoningLayers_6739\",\"opacity\":1,\"title\":\"Parcels\",\"url\":\"https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/AGOL_Service_LUZoning/FeatureServer/1\",\"visibility\":true,\"itemId\":\"e292b08096c34e3d95a4095c2b4f0693\",\"layerType\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"fieldConfigurations\":[{\"name\":\"Shape__Area\",\"fieldFormat\":{\"type\":\"numb",
+      "gis.com/m711BZ7Df3seMOYp/arcgis/rest/services/AGOL_Service_LUZoning/FeatureServer/1\",\"visibility\":true,\"itemId\":\"e292b08096c34e3d95a4095c2b4f0693\",\"layerType\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"fieldConfigurations\":[{\"name\":\"Shape__Area\",\"fieldFormat\":{\"type\":\"number\",\"minimumFractionDigits\":2,\"useGrouping\":\"always\"}},{\"name\":\"Shape__Length\",\"fieldFormat\":{\"type\":\"number\",\"minimumFractionDigits\":2",
+      "ouping\":\"never\"}}],\"drawingInfo\":{\"labelingInfo\":[{\"labelExpression\":\"[Address]\",\"labelExpressionInfo\":{\"expression\":\"$feature[\\\"Address\\\"]\"},\"labelPlacement\":\"esriServerPointLabelPlacementAboveRight\",\"maxScale\":0,\"minScale\":45172,\"repeatLabel\":true,\"symbol\":{\"type\":\"esriTS\",\"color\":[0,0,0,255],\"font\":{\"family\":\"Arial\",\"size\":8.25},\"horizontalAlignment\":\"center\",\"kerning\":true,\"haloSize\":0,\"rightToLef",
+      "ression\":\"$feature[\\\"Address\\\"]\"},\"labelPlacement\":\"esriServerPointLabelPlacementAboveRight\",\"maxScale\":0,\"minScale\":45172,\"repeatLabel\":true,\"symbol\":{\"type\":\"esriTS\",\"color\":[0,0,0,255],\"font\":{\"family\":\"Arial\",\"size\":8.25},\"horizontalAlignment\":\"center\",\"kerning\":true,\"haloSize\":0,\"rightToLeft\":false,\"rotated\":false,\"text\":\"\",\"verticalAlignment\":\"bottom\",\"xoffset\":0,\"yoffset\":0,\"angle\":0},\"useCoded",
+      "erticalAlignment\":\"bottom\",\"xoffset\":0,\"yoffset\":0,\"angle\":0},\"useCodedValues\":true}],\"renderer\":{\"type\":\"simple\",\"description\":\"\",\"label\":\"\",\"symbol\":{\"type\":\"esriSMS\",\"color\":[79,0,176,255],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":4,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[0,0,0,255],\"width\":1,\"style\":\"esriSLSSolid\"}}}}},\"showLabels\":true,\"popupInfo\":{\"popupElements\":[{\"type\":\"fi"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "dash_layers": [
+      "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/AGOL_Service_LUZoning/FeatureServer/0",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/AGOL_Service_LUZoning/FeatureServer/1",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/HillsboroughLandUseII/FeatureServer/0",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/0",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/1",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/2",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/3",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/4"
+    ],
+    "dash_items": [
+      "8e4c361def6b472694f1db009b77b2e8",
+      "caf9735c39c249d1a1a2534388db3c33",
+      "e292b08096c34e3d95a4095c2b4f0693"
+    ],
+    "svc_urls": [
+      "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/AGOL_Service_LUZoning/FeatureServer/0",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/AGOL_Service_LUZoning/FeatureServer/1",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/HillsboroughLandUseII/FeatureServer/0",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/0",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/1",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/2",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/3",
+      "https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/4"
+    ],
+    "item_titles": [
+      "Parcels",
+      "Parcels: {PIN}",
+      "ZoningLayersIII",
+      "Orange County",
+      "{NAME}",
+      "Zoning",
+      "{ZoningType}",
+      "Zoning Overlays",
+      "{ZoningType}",
+      "Hillsborough Town Limits",
+      "{NAME}",
+      "Hillsborough ETJ",
+      "{Name}",
+      "Addresses",
+      "Addresses:{Add_St}"
+    ],
+    "json_head": "{\"operationalLayers\":[{\"id\":\"ZoningLayers_6739\",\"opacity\":1,\"title\":\"Parcels\",\"url\":\"https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/AGOL_Service_LUZoning/FeatureServer/1\",\"visibility\":true,\"itemId\":\"e292b08096c34e3d95a4095c2b4f0693\",\"layerType\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"fieldConfigurations\":[{\"name\":\"Shape__Area\",\"fieldFormat\":{\"type\":\"number\",\"minimumFractionDigits\":2,\"useGrouping\":\"always\"}},{\"name\":\"Shape__Length\",\"fieldFormat\":{\"type\":\"number\",\"minimumFractionDigits\":2,\"useGrouping\":\"always\"}},{\"name\":\"SIZE_\",\"fieldFormat\":{\"type\":\"number\",\"useGrouping\":\"always\"}},{\"name\":\"CALC_ACRES\",\"fieldFormat\":{\"type\":\"number\",\"useGrouping\":\"always\"}},{\"name\":\"YearBlt\",\"fieldFormat\":{\"type\":\"number\",\"maximumFractionDigits\":0,\"useGrouping\":\"always\"}},{\"name\":\"FinArea\",\"fieldFormat\":{\"type\":\"number\",\"useGrouping\":\"always\"}}]},\"popupInfo\":{\"popupElements\":[{\"type\":\"fields\",\"description\":\"\",\"fieldInfos\":[{\"fieldName\":\"PIN\",\"isEditable\":true,\"label\":\"PIN\",\"tooltip\":\"\",\"visible\":true}],\"title\":\"\"}],\"fieldInfos\":[{\"fieldName\":\"OBJECTID\",\"isEditable\":false,\"label\":\"OBJECTID\",\"tooltip\":\"\",\"visible\":false},{\"fieldName\":\"PIN\",\"isEditable\":true,\"label\":\"PIN\",\"tooltip\":\"\",\"visible\":true},{\"fieldName\":\"Shape__Area\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":false,\"label\":\"Shape__Area\",\"tooltip\":\"\",\"visible\":false},{\"fieldName\":\"Shape__Length\",\"format\":{\"digitSeparator\":true,\"places\":2},\"isEditable\":false,\"label\":\"Shape__Length\",\"tooltip\":\"\",\"visible\":false},{\"fieldName\":\"OWNER1_LAST\",\"isEditable\":true,\"label\":\"OWNER1_LAST\",\"visible\":false},{\"fieldName\":\"OWNER1_FIRST\",\"isEditable\":true,\"label\":\"OWNER1_FIRST\",\"visible\":false},{\"fieldName\":\"OWNER2_LAST\",\"isEditable\":true,\"label\":\"OWNER2_LAST\",\"visible\":false},{\"fieldName\":\"OWNER2_FIRST\",\"isEditable\":true,\"label\":\"OWNER2_FIRST\",\"visible\":false},{\"fieldName\":\"SIZE_\",\"isEditable\":true,\"label\":\"SIZE_\",\"visible\":false},{\"fieldName\":\"CALC_ACRES\",\"isEditable\":true,\"label\":\"CALC_ACRES\",\"visible\":false},{\"fieldName\":\"RATECODE1\",\"isEditable\":true,\"label\":\"RATECODE1\",\"visible\":false},{\"fieldName\":\"YearBlt\",\"isEditable\":true,\"label\":\"YearBlt\",\"visible\":false},{\"fieldName\":\"FinArea\",\"isEditable\":true,\"label\":\"FinArea\",\"visible\":false},{\"fieldName\":\"NBC\",\"isEditable\":true,\"label\":\"NBC\",\"visible\":false},{\"fieldName\":\"EH_Date\",\"isEditable\":true,\"label\":\"EH_Date\",\"visible\":false}],\"title\":\"Parcels: {PIN}\"}},{\"id\":\"19e4b2b3054-layer-9\",\"title\":\"ZoningLayersIII\",\"layers\":[{\"id\":\"19e4b2b31b3-layer-10\",\"title\":\"Orange County\",\"url\":\"https://services5.arcgis.com/m711BZ7Df3seMOYp/arcgis/rest/services/ZoningLayersIII/FeatureServer/4\",\"visibility\":false,\"itemId\":\"8e4c361def6b472694f1db009b77b2e8\",\"layerType\":\"ArcGISFeatureLayer\",\"layerDefinition\":{\"fieldConfigurations\":[{\"name\":\"NUMBER\",\"fieldFormat\":{\"type\":\"number\",\"useGrouping\":\"never\"}},{\"name\":\"SQMILES\",\"fieldFormat\":{\"type\":\"number\",\"maximumFractionDigits\":6,\"minimumFractionDigits\":6,\"useGrouping\":\"never\"}},{\"name\":\"Shape__Area\",\"fieldFormat"
+  },
+  {
+    "url": "https://www.hillsboroughnc.gov/about-us/mayor-and-board/agendas-and-minutes",
+    "status": 404,
+    "final_url": "https://www.hillsboroughnc.gov/about-us/mayor-and-board/agendas-and-minutes",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 50000,
+    "title": "| Town of Hillsborough, North Carolina",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/services/permits-and-licenses",
+      "https://www.orangecountync.gov/1082/Board-of-Elections-Members-Meetings",
+      "https://hillsborough-nc.municodemeetings.com/",
+      "https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "snippets": [
+      "ntar-u\",\"CategoryValues\":\"41\",\"Target\":\"_blank\"},{\"Name\":\"Fair Housing Program (county)\",\"Summary\":\"Orange County offers information on fair housing rights and tenant rights.\",\"Url\":\"https://orangecountync.gov/3383/Fair-Housing-Program\",\"CategoryValues\":\"3 44\",\"Target\":\"_blank\"},{\"Name\":\"Farmer\\u0027s Market Pavillion (county)\",\"Summary\":\"Reserve this event space through Orange County.\",\"Url\":\"https://w",
+      "ict-commission\",\"CategoryValues\":\"3 44\",\"Target\":\"_self\"},{\"Name\":\"Housing Services (county)\",\"Summary\":\"Orange County connects people, including landlords and tenants, with a variety of housing resources.\",\"Url\":\"https://www.orangecountync.gov/1101/Housing\",\"CategoryValues\":\"3 44 102\",\"Target\":\"_blank\"},{\"Name\":\"If My Home Receives Services\",\"Summary\":\"Learn if your property is eligible for town servic",
+      "on\",\"Summary\":\"Use the zoning map or tables to find the zoning of any property within Hillsborough\u2019s planning jurisdiction.\",\"Url\":\"https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf\",\"CategoryValues\":\"3\",\"Target\":\"_blank\"}]; var exc_div = $(\".flex-container, .flex-container.service-finder__col, .flex-container.service-finder__col.category"
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-XSLTF1S3VZ",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41"
+    ],
+    "iframes": [],
+    "text_head": "| Town of Hillsborough, North Carolina Please enable JavaScript in your browser for a better user experience. Skip to main content Town of Hillsborough, North Carolina Home Menu Contact Get News Jobs Search CLOSE Search Our Site Search Go Popular Searches Employment Garbage Collection News Pay or Donate Permits and Licenses Police Riverwalk Water and Sewer HOW DO I ... Close How Do I ... HOW DO I ... Category 1 Select Apply for Donate to Look up Order a Pay a Report Request Reserve Sign up for View Volunteer for APPLY FOR Find Animal Services (county) Anonymous Crime Tip Appointed Board Bee Hotel Maintenance Bid Postings Birth or Death Certificates (county) Building Inspection or Permit (county) Burial Records Business License Certificate of Appropriateness Code Enforcement Complaint Commu"
+  },
+  {
+    "url": "https://www.hillsboroughnc.gov/about-us/mayor-and-board",
+    "status": 200,
+    "final_url": "https://www.hillsboroughnc.gov/about-us/mayor-and-board",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 130389,
+    "title": "Mayor and Board of Commissioners | Town of Hillsborough, North Carolina",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/services/permits-and-licenses",
+      "/about-us/calendar",
+      "https://www.hillsboroughnc.gov/about-us/mayor-and-board/agenda-requests",
+      "/Home/Components/Calendar/Event/1150/436?backlist=%2fabout-us%2fmayor-and-board",
+      "/Home/Components/Calendar/Event/1771/436?backlist=%2fabout-us%2fmayor-and-board",
+      "/about-us/calendar/board-meetings-list",
+      "/about-us/mayor-and-board/agenda-requests",
+      "https://hillsborough-nc.municodemeetings.com/",
+      "https://www.hillsboroughnc.gov/about-us/calendar/board-meetings-list/-selcat-31",
+      "https://hillsboroughnc1.sharepoint.com/sites/InsideHillsborough",
+      "//www.granicus.com/",
+      "https://www.orangecountync.gov/1082/Board-of-Elections-Members-Meetings",
+      "https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "snippets": [
+      "ntar-u\",\"CategoryValues\":\"41\",\"Target\":\"_blank\"},{\"Name\":\"Fair Housing Program (county)\",\"Summary\":\"Orange County offers information on fair housing rights and tenant rights.\",\"Url\":\"https://orangecountync.gov/3383/Fair-Housing-Program\",\"CategoryValues\":\"3 44\",\"Target\":\"_blank\"},{\"Name\":\"Farmer\\u0027s Market Pavillion (county)\",\"Summary\":\"Reserve this event space through Orange County.\",\"Url\":\"https://w",
+      "ict-commission\",\"CategoryValues\":\"3 44\",\"Target\":\"_self\"},{\"Name\":\"Housing Services (county)\",\"Summary\":\"Orange County connects people, including landlords and tenants, with a variety of housing resources.\",\"Url\":\"https://www.orangecountync.gov/1101/Housing\",\"CategoryValues\":\"3 44 102\",\"Target\":\"_blank\"},{\"Name\":\"If My Home Receives Services\",\"Summary\":\"Learn if your property is eligible for town servic",
+      "on\",\"Summary\":\"Use the zoning map or tables to find the zoning of any property within Hillsborough\u2019s planning jurisdiction.\",\"Url\":\"https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf\",\"CategoryValues\":\"3\",\"Target\":\"_blank\"}]; var exc_div = $(\".flex-container, .flex-container.service-finder__col, .flex-container.service-finder__col.category"
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-XSLTF1S3VZ",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41",
+      "/Project/Contents/Main/mobile_nav_scripts.js",
+      "/Project/Contents/Main/scripts/zoomEvents.js",
+      "/Project/Contents/Main/sitelayout_scripts.js",
+      "/Scripts/ScriptBundleVisionFrontend.jsbnd?v=kOLvJxvaRqW88i7Euh3j82_cGDlZ7Nxl6nFvJUmoiz41",
+      "/Scripts/Components/ScriptsFEBundle.jsbnd?v=l8UTOcxy3OwKH7GrKOWKTbkwf3LhHKKLotfyojMtSYk1"
+    ],
+    "iframes": [],
+    "text_head": "Mayor and Board of Commissioners | Town of Hillsborough, North Carolina Please enable JavaScript in your browser for a better user experience. Skip to main content Town of Hillsborough, North Carolina Home Menu Contact Get News Jobs Search CLOSE Search Our Site Search Go Popular Searches Employment Garbage Collection News Pay or Donate Permits and Licenses Police Riverwalk Water and Sewer HOW DO I ... Close How Do I ... HOW DO I ... Category 1 Select Apply for Donate to Look up Order a Pay a Report Request Reserve Sign up for View Volunteer for APPLY FOR Find Animal Services (county) Anonymous Crime Tip Appointed Board Bee Hotel Maintenance Bid Postings Birth or Death Certificates (county) Building Inspection or Permit (county) Burial Records Business License Certificate of Appropriateness"
+  },
+  {
+    "url": "https://www.hillsboroughnc.gov/about-us/calendar",
+    "status": 200,
+    "final_url": "https://www.hillsboroughnc.gov/about-us/calendar",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 135332,
+    "title": "Town Calendar | Town of Hillsborough, North Carolina",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/services/permits-and-licenses",
+      "/about-us/calendar",
+      "mailto:?subject=Social%20Share&body=https%3A%2F%2Fwww.hillsboroughnc.gov%2Fabout-us%2Fcalendar",
+      "/about-us/calendar/curbside-collections",
+      "/about-us/calendar/meeting-calendar",
+      "/about-us/calendar/-selcat-36",
+      "/about-us/calendar/-selcat-31",
+      "/about-us/calendar/-selcat-132",
+      "/about-us/calendar/-selcat-34",
+      "/about-us/calendar/-selcat-37",
+      "/about-us/calendar/-selcat-46",
+      "/about-us/calendar/-selcat-126",
+      "/about-us/calendar/-selcat-84",
+      "/about-us/calendar/-selcat-98",
+      "/about-us/calendar/-selcat-88",
+      "/about-us/calendar/-selcat-93",
+      "/about-us/calendar/-selcat-33",
+      "/about-us/calendar/-selcat-32",
+      "/about-us/calendar/-selcat-48",
+      "/about-us/calendar/-selcat-47",
+      "/about-us/calendar/-selcat-121",
+      "/about-us/calendar/-selcat-38",
+      "/about-us/calendar/-selcat-138",
+      "/about-us/calendar/-curm-11/-cury-2026",
+      "/about-us/calendar/-curm-1/-cury-2027",
+      "/Home/Components/Calendar/Event/1736/75",
+      "/Home/Components/Calendar/Event/1330/75",
+      "/Home/Components/Calendar/Event/1747/75",
+      "/Home/Components/Calendar/Event/1745/75",
+      "/Home/Components/Calendar/Event/1308/75",
+      "/Home/Components/Calendar/Event/1725/75",
+      "/Home/Components/Calendar/Event/1288/75",
+      "/Home/Components/Calendar/Event/1264/75",
+      "/Home/Components/Calendar/Event/1150/75",
+      "/Home/Components/Calendar/Event/1735/75",
+      "/Home/Components/Calendar/Event/1743/75",
+      "/Home/Components/Calendar/Event/1734/75",
+      "/Home/Components/Calendar/Event/1112/75",
+      "/Home/Components/Calendar/Event/1733/75",
+      "https://hillsboroughnc1.sharepoint.com/sites/InsideHillsborough",
+      "//www.granicus.com/",
+      "https://www.orangecountync.gov/1082/Board-of-Elections-Members-Meetings",
+      "https://hillsborough-nc.municodemeetings.com/",
+      "https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf",
+      "http://www.facebook.com/sharer.php?u=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar&t=",
+      "http://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar&title=",
+      "https://twitter.com/intent/tweet?url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar&text=Town+Calendar+%7c+",
+      "https://secure.delicious.com/login?noui=yes&v=4&jump=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%26title%3D",
+      "http://www.myspace.com/Modules/PostTo/Pages/?u=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar&t=",
+      "http://www.google.com/bookmarks/mark?op=add&bkmk=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar&title=",
+      "http://www.stumbleupon.com/submit?url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar&title=",
+      "http://digg.com/submit/?url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar",
+      "https://www.tumblr.com/share/link?url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar&name=",
+      "http://www.reddit.com/submit?url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar&title="
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "snippets": [
+      "ntar-u\",\"CategoryValues\":\"41\",\"Target\":\"_blank\"},{\"Name\":\"Fair Housing Program (county)\",\"Summary\":\"Orange County offers information on fair housing rights and tenant rights.\",\"Url\":\"https://orangecountync.gov/3383/Fair-Housing-Program\",\"CategoryValues\":\"3 44\",\"Target\":\"_blank\"},{\"Name\":\"Farmer\\u0027s Market Pavillion (county)\",\"Summary\":\"Reserve this event space through Orange County.\",\"Url\":\"https://w",
+      "ict-commission\",\"CategoryValues\":\"3 44\",\"Target\":\"_self\"},{\"Name\":\"Housing Services (county)\",\"Summary\":\"Orange County connects people, including landlords and tenants, with a variety of housing resources.\",\"Url\":\"https://www.orangecountync.gov/1101/Housing\",\"CategoryValues\":\"3 44 102\",\"Target\":\"_blank\"},{\"Name\":\"If My Home Receives Services\",\"Summary\":\"Learn if your property is eligible for town servic",
+      "on\",\"Summary\":\"Use the zoning map or tables to find the zoning of any property within Hillsborough\u2019s planning jurisdiction.\",\"Url\":\"https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf\",\"CategoryValues\":\"3\",\"Target\":\"_blank\"}]; var exc_div = $(\".flex-container, .flex-container.service-finder__col, .flex-container.service-finder__col.category"
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-XSLTF1S3VZ",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41",
+      "/Project/Contents/Main/mobile_nav_scripts.js",
+      "/Project/Contents/Main/scripts/zoomEvents.js",
+      "/Project/Contents/Main/sitelayout_scripts.js",
+      "/Scripts/ScriptBundleVisionFrontend.jsbnd?v=kOLvJxvaRqW88i7Euh3j82_cGDlZ7Nxl6nFvJUmoiz41",
+      "/Scripts/Components/ScriptsFEBundle.jsbnd?v=l8UTOcxy3OwKH7GrKOWKTbkwf3LhHKKLotfyojMtSYk1"
+    ],
+    "iframes": [],
+    "text_head": "Town Calendar | Town of Hillsborough, North Carolina Please enable JavaScript in your browser for a better user experience. Skip to main content Town of Hillsborough, North Carolina Home Menu Contact Get News Jobs Search CLOSE Search Our Site Search Go Popular Searches Employment Garbage Collection News Pay or Donate Permits and Licenses Police Riverwalk Water and Sewer HOW DO I ... Close How Do I ... HOW DO I ... Category 1 Select Apply for Donate to Look up Order a Pay a Report Request Reserve Sign up for View Volunteer for APPLY FOR Find Animal Services (county) Anonymous Crime Tip Appointed Board Bee Hotel Maintenance Bid Postings Birth or Death Certificates (county) Building Inspection or Permit (county) Burial Records Business License Certificate of Appropriateness Code Enforcement C"
+  }
+]
