@@ -1,0 +1,214 @@
+[
+  {
+    "url": "https://www.hillsboroughnc.gov/about-us/calendar/meeting-calendar",
+    "status": 200,
+    "final_url": "https://www.hillsboroughnc.gov/about-us/calendar/meeting-calendar",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 128401,
+    "title": "Meeting Calendar | Town of Hillsborough, North Carolina",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/services/permits-and-licenses",
+      "/about-us/calendar",
+      "mailto:?subject=Social%20Share&body=https%3A%2F%2Fwww.hillsboroughnc.gov%2Fabout-us%2Fcalendar%2Fmeeting-calendar",
+      "/about-us/calendar/meeting-calendar",
+      "/about-us/calendar/meeting-calendar/-selcat-36",
+      "/about-us/calendar/meeting-calendar/-selcat-31",
+      "/about-us/calendar/meeting-calendar/-selcat-34",
+      "/about-us/calendar/meeting-calendar/-selcat-37",
+      "/about-us/calendar/meeting-calendar/-selcat-46",
+      "/about-us/calendar/meeting-calendar/-selcat-33",
+      "/about-us/calendar/meeting-calendar/-selcat-32",
+      "/about-us/calendar/meeting-calendar/-selcat-38",
+      "/about-us/calendar/meeting-calendar/-curm-11/-cury-2026",
+      "/about-us/calendar/meeting-calendar/-curm-1/-cury-2027",
+      "/Home/Components/Calendar/Event/1330/357",
+      "/Home/Components/Calendar/Event/1308/357",
+      "/Home/Components/Calendar/Event/1288/357",
+      "/Home/Components/Calendar/Event/1264/357",
+      "/Home/Components/Calendar/Event/1150/357",
+      "https://hillsboroughnc1.sharepoint.com/sites/InsideHillsborough",
+      "//www.granicus.com/",
+      "https://www.orangecountync.gov/1082/Board-of-Elections-Members-Meetings",
+      "https://hillsborough-nc.municodemeetings.com/",
+      "https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf",
+      "http://www.facebook.com/sharer.php?u=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%2fmeeting-calendar&t=",
+      "http://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%2fmeeting-calendar&title=",
+      "https://twitter.com/intent/tweet?url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%2fmeeting-calendar&text=Meeting+Calendar+%7c+",
+      "https://secure.delicious.com/login?noui=yes&v=4&jump=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%2fmeeting-calendar%26title%3D",
+      "http://www.myspace.com/Modules/PostTo/Pages/?u=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%2fmeeting-calendar&t=",
+      "http://www.google.com/bookmarks/mark?op=add&bkmk=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%2fmeeting-calendar&title=",
+      "http://www.stumbleupon.com/submit?url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%2fmeeting-calendar&title=",
+      "http://digg.com/submit/?url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%2fmeeting-calendar",
+      "https://www.tumblr.com/share/link?url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%2fmeeting-calendar&name=",
+      "http://www.reddit.com/submit?url=https%3a%2f%2fwww.hillsboroughnc.gov%2fabout-us%2fcalendar%2fmeeting-calendar&title="
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "snippets": [
+      "ntar-u\",\"CategoryValues\":\"41\",\"Target\":\"_blank\"},{\"Name\":\"Fair Housing Program (county)\",\"Summary\":\"Orange County offers information on fair housing rights and tenant rights.\",\"Url\":\"https://orangecountync.gov/3383/Fair-Housing-Program\",\"CategoryValues\":\"3 44\",\"Target\":\"_blank\"},{\"Name\":\"Farmer\\u0027s Market Pavillion (county)\",\"Summary\":\"Reserve this event space through Orange County.\",\"Url\":\"https://w",
+      "ict-commission\",\"CategoryValues\":\"3 44\",\"Target\":\"_self\"},{\"Name\":\"Housing Services (county)\",\"Summary\":\"Orange County connects people, including landlords and tenants, with a variety of housing resources.\",\"Url\":\"https://www.orangecountync.gov/1101/Housing\",\"CategoryValues\":\"3 44 102\",\"Target\":\"_blank\"},{\"Name\":\"If My Home Receives Services\",\"Summary\":\"Learn if your property is eligible for town servic",
+      "on\",\"Summary\":\"Use the zoning map or tables to find the zoning of any property within Hillsborough\u2019s planning jurisdiction.\",\"Url\":\"https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf\",\"CategoryValues\":\"3\",\"Target\":\"_blank\"}]; var exc_div = $(\".flex-container, .flex-container.service-finder__col, .flex-container.service-finder__col.category"
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-XSLTF1S3VZ",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41",
+      "/Project/Contents/Main/mobile_nav_scripts.js",
+      "/Project/Contents/Main/scripts/zoomEvents.js",
+      "/Project/Contents/Main/sitelayout_scripts.js",
+      "/Scripts/ScriptBundleVisionFrontend.jsbnd?v=kOLvJxvaRqW88i7Euh3j82_cGDlZ7Nxl6nFvJUmoiz41",
+      "/Scripts/Components/ScriptsFEBundle.jsbnd?v=l8UTOcxy3OwKH7GrKOWKTbkwf3LhHKKLotfyojMtSYk1"
+    ],
+    "iframes": [],
+    "text_head": "Meeting Calendar | Town of Hillsborough, North Carolina Please enable JavaScript in your browser for a better user experience. Skip to main content Town of Hillsborough, North Carolina Home Menu Contact Get News Jobs Search CLOSE Search Our Site Search Go Popular Searches Employment Garbage Collection News Pay or Donate Permits and Licenses Police Riverwalk Water and Sewer HOW DO I ... Close How Do I ... HOW DO I ... Category 1 Select Apply for Donate to Look up Order a Pay a Report Request Reserve Sign up for View Volunteer for APPLY FOR Find Animal Services (county) Anonymous Crime Tip Appointed Board Bee Hotel Maintenance Bid Postings Birth or Death Certificates (county) Building Inspection or Permit (county) Burial Records Business License Certificate of Appropriateness Code Enforcemen"
+  },
+  {
+    "url": "https://www.hillsboroughnc.gov/community/development-projects",
+    "status": 200,
+    "final_url": "https://www.hillsboroughnc.gov/community/development-projects",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 157973,
+    "title": "Development Projects | Town of Hillsborough, North Carolina",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/services/permits-and-licenses",
+      "/about-us/calendar",
+      "https://js.arcgis.com/4.25/esri/css/main.css",
+      "https://js.arcgis.com/4.25/",
+      "https://hillsboroughnc1.sharepoint.com/sites/InsideHillsborough",
+      "//www.granicus.com/",
+      "https://www.orangecountync.gov/1082/Board-of-Elections-Members-Meetings",
+      "https://hillsborough-nc.municodemeetings.com/",
+      "https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "snippets": [
+      "ntar-u\",\"CategoryValues\":\"41\",\"Target\":\"_blank\"},{\"Name\":\"Fair Housing Program (county)\",\"Summary\":\"Orange County offers information on fair housing rights and tenant rights.\",\"Url\":\"https://orangecountync.gov/3383/Fair-Housing-Program\",\"CategoryValues\":\"3 44\",\"Target\":\"_blank\"},{\"Name\":\"Farmer\\u0027s Market Pavillion (county)\",\"Summary\":\"Reserve this event space through Orange County.\",\"Url\":\"https://w",
+      "ict-commission\",\"CategoryValues\":\"3 44\",\"Target\":\"_self\"},{\"Name\":\"Housing Services (county)\",\"Summary\":\"Orange County connects people, including landlords and tenants, with a variety of housing resources.\",\"Url\":\"https://www.orangecountync.gov/1101/Housing\",\"CategoryValues\":\"3 44 102\",\"Target\":\"_blank\"},{\"Name\":\"If My Home Receives Services\",\"Summary\":\"Learn if your property is eligible for town servic",
+      "on\",\"Summary\":\"Use the zoning map or tables to find the zoning of any property within Hillsborough\u2019s planning jurisdiction.\",\"Url\":\"https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf\",\"CategoryValues\":\"3\",\"Target\":\"_blank\"}]; var exc_div = $(\".flex-container, .flex-container.service-finder__col, .flex-container.service-finder__col.category",
+      "; html+=\"</li>\"; return html; } </script> <div id=\"standard-esri-map-144_580_310\" class=\"vi-esri-map\"></div> <link rel=\"stylesheet\" href=\"https://js.arcgis.com/4.25/esri/css/main.css\"> <script defer src=\"https://js.arcgis.com/4.25/\"></script> <script> $(function(){ require(['esri/Map','esri/views/MapView','esri/widgets/Fullscreen','esri/symbols/SimpleMarkerSymbol','esri/Graphic','esri/la",
+      "d-esri-map-144_580_310\" class=\"vi-esri-map\"></div> <link rel=\"stylesheet\" href=\"https://js.arcgis.com/4.25/esri/css/main.css\"> <script defer src=\"https://js.arcgis.com/4.25/\"></script> <script> $(function(){ require(['esri/Map','esri/views/MapView','esri/widgets/Fullscreen','esri/symbols/SimpleMarkerSymbol','esri/Graphic','esri/layers/GraphicsLayer', 'esri/symbols/PictureMarkerSymbol','esri/layers",
+      "eservation && item.Availability && item.NeedFee){ } html+=\"</ol>\"; html+=\"</div>\"; html+=\"</li>\"; return html; } </script> <div id=\"standard-esri-map-144_580_310\" class=\"vi-esri-map\"></div> <link rel=\"stylesheet\" href=\"https://js.arcgis.com/4.25/esri/css/main.css\"> <script defer src=\"https://js.arcgis.com/4.25/\"></script> <script> $(function(){ require(['esri/Map','esri/views/",
+      "&& item.NeedFee){ } html+=\"</ol>\"; html+=\"</div>\"; html+=\"</li>\"; return html; } </script> <div id=\"standard-esri-map-144_580_310\" class=\"vi-esri-map\"></div> <link rel=\"stylesheet\" href=\"https://js.arcgis.com/4.25/esri/css/main.css\"> <script defer src=\"https://js.arcgis.com/4.25/\"></script> <script> $(function(){ require(['esri/Map','esri/views/MapView','esri/widgets/Fullscree",
+      ">\"; return html; } </script> <div id=\"standard-esri-map-144_580_310\" class=\"vi-esri-map\"></div> <link rel=\"stylesheet\" href=\"https://js.arcgis.com/4.25/esri/css/main.css\"> <script defer src=\"https://js.arcgis.com/4.25/\"></script> <script> $(function(){ require(['esri/Map','esri/views/MapView','esri/widgets/Fullscreen','esri/symbols/SimpleMarkerSymbol','esri/Graphic','esri/layers/GraphicsL"
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-XSLTF1S3VZ",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41",
+      "https://js.arcgis.com/4.25/",
+      "/Project/Contents/Main/mobile_nav_scripts.js",
+      "/Project/Contents/Main/scripts/zoomEvents.js",
+      "/Project/Contents/Main/sitelayout_scripts.js",
+      "/Scripts/ScriptBundleVisionFrontend.jsbnd?v=kOLvJxvaRqW88i7Euh3j82_cGDlZ7Nxl6nFvJUmoiz41",
+      "/Scripts/Components/ScriptsFEBundle.jsbnd?v=l8UTOcxy3OwKH7GrKOWKTbkwf3LhHKKLotfyojMtSYk1"
+    ],
+    "iframes": [],
+    "text_head": "Development Projects | Town of Hillsborough, North Carolina Please enable JavaScript in your browser for a better user experience. Skip to main content Town of Hillsborough, North Carolina Home Menu Contact Get News Jobs Search CLOSE Search Our Site Search Go Popular Searches Employment Garbage Collection News Pay or Donate Permits and Licenses Police Riverwalk Water and Sewer HOW DO I ... Close How Do I ... HOW DO I ... Category 1 Select Apply for Donate to Look up Order a Pay a Report Request Reserve Sign up for View Volunteer for APPLY FOR Find Animal Services (county) Anonymous Crime Tip Appointed Board Bee Hotel Maintenance Bid Postings Birth or Death Certificates (county) Building Inspection or Permit (county) Burial Records Business License Certificate of Appropriateness Code Enforc"
+  },
+  {
+    "url": "https://www.hillsboroughnc.gov/government/board-of-commissioners/",
+    "status": 200,
+    "final_url": "https://www.hillsboroughnc.gov/about-us/mayor-and-board",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 130416,
+    "title": "Mayor and Board of Commissioners | Town of Hillsborough, North Carolina",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/services/permits-and-licenses",
+      "/about-us/calendar",
+      "https://www.hillsboroughnc.gov/about-us/mayor-and-board/agenda-requests",
+      "/Home/Components/Calendar/Event/1150/436?backlist=%2fabout-us%2fmayor-and-board",
+      "/Home/Components/Calendar/Event/1771/436?backlist=%2fabout-us%2fmayor-and-board",
+      "/about-us/calendar/board-meetings-list",
+      "/about-us/mayor-and-board/agenda-requests",
+      "https://hillsborough-nc.municodemeetings.com/",
+      "https://www.hillsboroughnc.gov/about-us/calendar/board-meetings-list/-selcat-31",
+      "https://hillsboroughnc1.sharepoint.com/sites/InsideHillsborough",
+      "//www.granicus.com/",
+      "https://www.orangecountync.gov/1082/Board-of-Elections-Members-Meetings",
+      "https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "snippets": [
+      "ntar-u\",\"CategoryValues\":\"41\",\"Target\":\"_blank\"},{\"Name\":\"Fair Housing Program (county)\",\"Summary\":\"Orange County offers information on fair housing rights and tenant rights.\",\"Url\":\"https://orangecountync.gov/3383/Fair-Housing-Program\",\"CategoryValues\":\"3 44\",\"Target\":\"_blank\"},{\"Name\":\"Farmer\\u0027s Market Pavillion (county)\",\"Summary\":\"Reserve this event space through Orange County.\",\"Url\":\"https://w",
+      "ict-commission\",\"CategoryValues\":\"3 44\",\"Target\":\"_self\"},{\"Name\":\"Housing Services (county)\",\"Summary\":\"Orange County connects people, including landlords and tenants, with a variety of housing resources.\",\"Url\":\"https://www.orangecountync.gov/1101/Housing\",\"CategoryValues\":\"3 44 102\",\"Target\":\"_blank\"},{\"Name\":\"If My Home Receives Services\",\"Summary\":\"Learn if your property is eligible for town servic",
+      "on\",\"Summary\":\"Use the zoning map or tables to find the zoning of any property within Hillsborough\u2019s planning jurisdiction.\",\"Url\":\"https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf\",\"CategoryValues\":\"3\",\"Target\":\"_blank\"}]; var exc_div = $(\".flex-container, .flex-container.service-finder__col, .flex-container.service-finder__col.category"
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-XSLTF1S3VZ",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41",
+      "/Project/Contents/Main/mobile_nav_scripts.js",
+      "/Project/Contents/Main/scripts/zoomEvents.js",
+      "/Project/Contents/Main/sitelayout_scripts.js",
+      "/Scripts/ScriptBundleVisionFrontend.jsbnd?v=kOLvJxvaRqW88i7Euh3j82_cGDlZ7Nxl6nFvJUmoiz41",
+      "/Scripts/Components/ScriptsFEBundle.jsbnd?v=l8UTOcxy3OwKH7GrKOWKTbkwf3LhHKKLotfyojMtSYk1"
+    ],
+    "iframes": [],
+    "text_head": "Mayor and Board of Commissioners | Town of Hillsborough, North Carolina Please enable JavaScript in your browser for a better user experience. Skip to main content Town of Hillsborough, North Carolina Home Menu Contact Get News Jobs Search CLOSE Search Our Site Search Go Popular Searches Employment Garbage Collection News Pay or Donate Permits and Licenses Police Riverwalk Water and Sewer HOW DO I ... Close How Do I ... HOW DO I ... Category 1 Select Apply for Donate to Look up Order a Pay a Report Request Reserve Sign up for View Volunteer for APPLY FOR Find Animal Services (county) Anonymous Crime Tip Appointed Board Bee Hotel Maintenance Bid Postings Birth or Death Certificates (county) Building Inspection or Permit (county) Burial Records Business License Certificate of Appropriateness"
+  },
+  {
+    "url": "https://www.hillsboroughnc.gov/AgendaCenter",
+    "status": 404,
+    "final_url": "https://www.hillsboroughnc.gov/AgendaCenter",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 50000,
+    "title": "| Town of Hillsborough, North Carolina",
+    "links": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/services/permits-and-licenses",
+      "https://www.orangecountync.gov/1082/Board-of-Elections-Members-Meetings",
+      "https://hillsborough-nc.municodemeetings.com/",
+      "https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "3271f6d72ba74dd9b49a1f8c2de78cdf"
+    ],
+    "snippets": [
+      "ntar-u\",\"CategoryValues\":\"41\",\"Target\":\"_blank\"},{\"Name\":\"Fair Housing Program (county)\",\"Summary\":\"Orange County offers information on fair housing rights and tenant rights.\",\"Url\":\"https://orangecountync.gov/3383/Fair-Housing-Program\",\"CategoryValues\":\"3 44\",\"Target\":\"_blank\"},{\"Name\":\"Farmer\\u0027s Market Pavillion (county)\",\"Summary\":\"Reserve this event space through Orange County.\",\"Url\":\"https://w",
+      "ict-commission\",\"CategoryValues\":\"3 44\",\"Target\":\"_self\"},{\"Name\":\"Housing Services (county)\",\"Summary\":\"Orange County connects people, including landlords and tenants, with a variety of housing resources.\",\"Url\":\"https://www.orangecountync.gov/1101/Housing\",\"CategoryValues\":\"3 44 102\",\"Target\":\"_blank\"},{\"Name\":\"If My Home Receives Services\",\"Summary\":\"Learn if your property is eligible for town servic",
+      "on\",\"Summary\":\"Use the zoning map or tables to find the zoning of any property within Hillsborough\u2019s planning jurisdiction.\",\"Url\":\"https://hillsboroughnc.maps.arcgis.com/apps/mapviewer/index.html?webmap=3271f6d72ba74dd9b49a1f8c2de78cdf\",\"CategoryValues\":\"3\",\"Target\":\"_blank\"}]; var exc_div = $(\".flex-container, .flex-container.service-finder__col, .flex-container.service-finder__col.category"
+    ],
+    "scripts": [
+      "/Scripts/ScriptBundleFAllInOne.jsbnd?v=KhhHSTGC_uA1rMWCHfOAwYYHSs4aVk4MrSs4WlE5dWY1",
+      "/Scripts/ScriptBundleOthers.jsbnd?v=3Q7FhTQfRrKx8h7Kvdbh9bBluzlNlXKsFAERd4g8_TY1",
+      "https://www.googletagmanager.com/gtag/js?id=G-XSLTF1S3VZ",
+      "/Scripts/ScriptBundleAngularLib.jsbnd?v=UzH34i06KpoRz1wgzsu0ip9OSrjoix5TGdticx96VvE1",
+      "/Scripts/frontendCoreBundle.jsbnd?v=sNqLPgMYj78A8yU7uiqI1_6yVZTrDQHl-uK3Fy1ozZ41"
+    ],
+    "iframes": [],
+    "text_head": "| Town of Hillsborough, North Carolina Please enable JavaScript in your browser for a better user experience. Skip to main content Town of Hillsborough, North Carolina Home Menu Contact Get News Jobs Search CLOSE Search Our Site Search Go Popular Searches Employment Garbage Collection News Pay or Donate Permits and Licenses Police Riverwalk Water and Sewer HOW DO I ... Close How Do I ... HOW DO I ... Category 1 Select Apply for Donate to Look up Order a Pay a Report Request Reserve Sign up for View Volunteer for APPLY FOR Find Animal Services (county) Anonymous Crime Tip Appointed Board Bee Hotel Maintenance Bid Postings Birth or Death Certificates (county) Building Inspection or Permit (county) Burial Records Business License Certificate of Appropriateness Code Enforcement Complaint Commu"
+  },
+  {
+    "url": "https://www.hillsboroughnc.gov/RSSFeed.aspx?ModID=65&CID=All-0",
+    "status": 404,
+    "final_url": "https://www.hillsboroughnc.gov/RSSFeed.aspx?ModID=65&CID=All-0",
+    "content_type": "",
+    "bytes": 1741,
+    "title": "",
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "text_head": "Oops, the page you are looking for may have been removed, renamed, entered wrong or is temporarily unavailable!"
+  }
+]
