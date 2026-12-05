@@ -31,6 +31,7 @@ def listings(feed, base, keywords=None):
             if not m:
                 continue
             d, board = date(int(m.group(4)), MONTHS.index(m.group(2).lower()) + 1, int(m.group(3))), m.group(1)
+        board = board.strip(" ,;")
         board = re.sub(r"(?i)\s*(?:regular\s+)?(?:meeting\s+)?agenda\s*$", "", board).strip() or board
         if keywords and not any(k in board.lower() for k in keywords):
             continue
