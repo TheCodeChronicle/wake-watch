@@ -52,5 +52,6 @@
       ]
     ],
     "agenda_note": null
-  }
+  },
+  "ignore_cases": "^A\\d{2}-\\d{2}$"
 }

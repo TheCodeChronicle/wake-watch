@@ -163,6 +163,9 @@ def norm(text):
     return re.sub(r"[‐-―−]", "-", text)
 
 
+IGNORE_CASES = None  # per-town regex of case-like labels that are not real cases (set by run_town)
+
+
 def extract_items(text):
     """Find case numbers in agenda text, with address/acreage when nearby."""
     text = norm(text)
@@ -173,6 +176,8 @@ def extract_items(text):
     for rx in (HS_CASE_RE, HS_ANNEX_RE, GARNER_CASE_RE, RALEIGH_CASE_RE, CLAYTON_CASE_RE):
         found += [(m, m.group(0).upper()) for m in rx.finditer(text)]
     found += [(m, re.sub(r"^([A-Z]+)\s?", r"\1 ", m.group(0))) for m in ROLESVILLE_CASE_RE.finditer(text)]
+    if IGNORE_CASES:
+        found = [(m, c) for m, c in found if not IGNORE_CASES.search(c)]
     found.sort(key=lambda mc: mc[0].start())
     matches = [m for m, _ in found]
     starts = [m.end() for m in ITEM_RE.finditer(text)]  # where agenda items begin
@@ -544,6 +549,8 @@ def run_town(slug, today):
             print(f"opencities: {len(listings)} agenda packets")
         except Exception as e:
             print(f"! opencities failed: {e}", file=sys.stderr)
+    global IGNORE_CASES
+    IGNORE_CASES = re.compile(town["ignore_cases"]) if town.get("ignore_cases") else None
     new = update(state, listings, today)
     state["baseline"] = False
 
