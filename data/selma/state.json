@@ -1,1 +1,282 @@
-{"agendas": {}, "baseline": false, "meetings": [{"board": "Special Appearance Commission", "canceled": false, "date": "2026-12-07", "time": null, "title": "Special Appearance Commission", "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11809"}, {"board": "Town Council Meeting Two", "canceled": false, "date": "2026-12-08", "time": null, "title": "Town Council Meeting Two", "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11808"}]}
+{
+  "agendas": {
+    "cw11702": {
+      "baseline": true,
+      "board": "Open Forum",
+      "first_seen": "2026-12-05",
+      "id": "cw11702",
+      "items": [],
+      "meeting_date": "2025-08-09",
+      "title": "Open Forum - 09 Aug 2025",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11702",
+      "web_checked": true
+    },
+    "cw11726": {
+      "baseline": true,
+      "board": "Open Forum",
+      "first_seen": "2026-12-05",
+      "id": "cw11726",
+      "items": [],
+      "meeting_date": "2025-11-08",
+      "title": "Open Forum - 08 Nov 2025",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11726",
+      "web_checked": true
+    },
+    "cw11740": {
+      "baseline": true,
+      "board": "Open Forum",
+      "first_seen": "2026-12-05",
+      "id": "cw11740",
+      "items": [],
+      "meeting_date": "2026-02-14",
+      "title": "Open Forum - 14 Feb 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11740",
+      "web_checked": true
+    },
+    "cw11749": {
+      "baseline": true,
+      "board": "Special Recreation Advisory Board",
+      "first_seen": "2026-12-05",
+      "id": "cw11749",
+      "items": [],
+      "meeting_date": "2026-03-17",
+      "title": "Special Recreation Advisory Board - 17 Mar 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11749",
+      "web_checked": true
+    },
+    "cw11760": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-05",
+      "id": "cw11760",
+      "items": [],
+      "meeting_date": "2026-05-21",
+      "title": "Board of Adjustment - 21 May 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11760",
+      "web_checked": true
+    },
+    "cw11761": {
+      "baseline": true,
+      "board": "Recreation Advisory Board",
+      "first_seen": "2026-12-05",
+      "id": "cw11761",
+      "items": [],
+      "meeting_date": "2026-05-19",
+      "title": "Recreation Advisory Board - 19 May 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11761",
+      "web_checked": true
+    },
+    "cw11784": {
+      "baseline": true,
+      "board": "Recreation Advisory Board",
+      "first_seen": "2026-12-05",
+      "id": "cw11784",
+      "items": [],
+      "meeting_date": "2026-08-18",
+      "title": "Recreation Advisory Board - 18 Aug 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11784",
+      "web_checked": true
+    },
+    "cw11785": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-05",
+      "id": "cw11785",
+      "items": [],
+      "meeting_date": "2026-08-20",
+      "title": "Board of Adjustment - 20 Aug 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11785",
+      "web_checked": true
+    },
+    "cw11794": {
+      "baseline": true,
+      "board": "Planning Board",
+      "first_seen": "2026-12-05",
+      "id": "cw11794",
+      "items": [],
+      "meeting_date": "2026-09-28",
+      "title": "Planning Board - 28 Sep 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11794",
+      "web_checked": true
+    },
+    "cw11796": {
+      "baseline": true,
+      "board": "Town Council Meeting One",
+      "file_url": "https://selma.civicweb.net/document/136994/Town%20Council%20Meeting%20One%20-%2008%20Oct%202026.pdf?handle=0FDDF0E22CD7481298292ADD07A53840",
+      "first_seen": "2026-12-05",
+      "id": "cw11796",
+      "items": [],
+      "meeting_date": "2026-10-08",
+      "title": "Town Council Meeting One - 08 Oct 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11796",
+      "web_checked": true
+    },
+    "cw11798": {
+      "baseline": true,
+      "board": "Appearance Commission",
+      "file_url": "https://selma.civicweb.net/document/137085/Appearance%20Commission%20-%2019%20Oct%202026.pdf?handle=5C0753A71A3A4D47BD13528518BDF677",
+      "first_seen": "2026-12-05",
+      "id": "cw11798",
+      "items": [
+        {
+          "acres": null,
+          "address": "113 N. Raiford Street",
+          "case": "2026-194-COA",
+          "context": "Request for COA: 113 N. Raiford Street 5 - 15 2026-194-COA 113 N. Raiford Street - Application",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-19",
+      "title": "Appearance Commission - 19 Oct 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11798",
+      "web_checked": true
+    },
+    "cw11800": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_url": "https://selma.civicweb.net/document/137109/Planning%20Board%20-%2026%20Oct%202026.pdf?handle=A9EC025CEEF245C4B5B0FFBE56D54A68",
+      "first_seen": "2026-12-05",
+      "id": "cw11800",
+      "items": [],
+      "meeting_date": "2026-10-26",
+      "title": "Planning Board - 26 Oct 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11800",
+      "web_checked": true
+    },
+    "cw11801": {
+      "baseline": true,
+      "board": "Town Council Meeting One",
+      "file_url": "https://selma.civicweb.net/document/137264/Town%20Council%20Meeting%20One%20-%2005%20Nov%202026.pdf?handle=F2D18CF4E7BD407796F896D59B1F91AD",
+      "first_seen": "2026-12-05",
+      "id": "cw11801",
+      "items": [],
+      "meeting_date": "2026-11-05",
+      "title": "Town Council Meeting One - 05 Nov 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11801",
+      "web_checked": true
+    },
+    "cw11802": {
+      "baseline": true,
+      "board": "Town Council Meeting Two",
+      "file_url": "https://selma.civicweb.net/document/137267/Town%20Council%20Meeting%20Two%20-%2010%20Nov%202026.pdf?handle=A0237CC038AA44B0BFE4F0D154FC96E3",
+      "first_seen": "2026-12-05",
+      "id": "cw11802",
+      "items": [],
+      "meeting_date": "2026-11-10",
+      "title": "Town Council Meeting Two - 10 Nov 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11802",
+      "web_checked": true
+    },
+    "cw11803": {
+      "baseline": true,
+      "board": "Appearance Commission",
+      "file_url": "https://selma.civicweb.net/document/137308/Appearance%20Commission%20-%2016%20Nov%202026.pdf?handle=678D15262808425AA0DD3A3D6170A841",
+      "first_seen": "2026-12-05",
+      "id": "cw11803",
+      "items": [
+        {
+          "acres": null,
+          "address": "102 E. Waddell Street",
+          "case": "2026-195-COA",
+          "context": "Request for COA: 102 E. Waddell Street 5-9 2026-195-COA 102 E. Waddell Street - Application",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-16",
+      "title": "Appearance Commission - 16 Nov 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11803",
+      "web_checked": true
+    },
+    "cw11804": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "file_url": "https://selma.civicweb.net/document/137354/Board%20of%20Adjustment%20-%2019%20Nov%202026.pdf?handle=A3BDC05A25BD42B5B07E6A880AD3371A",
+      "first_seen": "2026-12-05",
+      "id": "cw11804",
+      "items": [],
+      "meeting_date": "2026-11-19",
+      "title": "Board of Adjustment - 19 Nov 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11804",
+      "web_checked": true
+    },
+    "cw11805": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_url": "https://selma.civicweb.net/document/137443/Planning%20Board%20-%2023%20Nov%202026.pdf?handle=7CA488B32A3F478D861E4F58E966C3AA",
+      "first_seen": "2026-12-05",
+      "id": "cw11805",
+      "items": [],
+      "meeting_date": "2026-11-23",
+      "title": "Planning Board - 23 Nov 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11805",
+      "web_checked": true
+    },
+    "cw11806": {
+      "baseline": true,
+      "board": "Special Council Meeting",
+      "file_url": "https://selma.civicweb.net/document/137432/Special%20Council%20Meeting%20-%2017%20Nov%202026.pdf?handle=E6ACF1C26C1D4D9DB076A3786B404FE5",
+      "first_seen": "2026-12-05",
+      "id": "cw11806",
+      "items": [],
+      "meeting_date": "2026-11-17",
+      "title": "Special Council Meeting - 17 Nov 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11806",
+      "web_checked": true
+    },
+    "cw11807": {
+      "baseline": true,
+      "board": "Town Council Meeting One",
+      "file_url": "https://selma.civicweb.net/document/137587/Town%20Council%20Meeting%20One%20-%2003%20Dec%202026.pdf?handle=BE57AA9C921847A598EBD983C06EB40B",
+      "first_seen": "2026-12-05",
+      "id": "cw11807",
+      "items": [],
+      "meeting_date": "2026-12-03",
+      "title": "Town Council Meeting One - 03 Dec 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11807",
+      "web_checked": true
+    },
+    "cw11808": {
+      "baseline": true,
+      "board": "Town Council Meeting Two",
+      "file_url": "https://selma.civicweb.net/document/137590/Town%20Council%20Meeting%20Two%20-%2008%20Dec%202026.pdf?handle=43DD08CECEAE4F1BA249157A61ECDBAF",
+      "first_seen": "2026-12-05",
+      "id": "cw11808",
+      "items": [],
+      "meeting_date": "2026-12-08",
+      "title": "Town Council Meeting Two - 08 Dec 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11808",
+      "web_checked": true
+    },
+    "cw11809": {
+      "baseline": true,
+      "board": "Special Appearance Commission",
+      "file_url": "https://selma.civicweb.net/document/137612/Special%20Appearance%20Commission%20-%2007%20Dec%202026.pdf?handle=17AE3B5EB404493797BBB55F1C1AAEC0",
+      "first_seen": "2026-12-05",
+      "id": "cw11809",
+      "items": [],
+      "meeting_date": "2026-12-07",
+      "title": "Special Appearance Commission - 07 Dec 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11809",
+      "web_checked": true
+    }
+  },
+  "baseline": false,
+  "meetings": [
+    {
+      "board": "Special Appearance Commission",
+      "canceled": false,
+      "date": "2026-12-07",
+      "time": null,
+      "title": "Special Appearance Commission",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11809"
+    },
+    {
+      "board": "Town Council Meeting Two",
+      "canceled": false,
+      "date": "2026-12-08",
+      "time": null,
+      "title": "Town Council Meeting Two",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11808"
+    }
+  ]
+}
