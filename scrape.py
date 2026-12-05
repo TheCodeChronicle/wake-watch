@@ -40,6 +40,7 @@ import rolesvillemap
 import claytonmap
 import boardbook
 import civicweb
+import pdflist
 import opencities
 import raleighmap
 import iqm2
@@ -523,6 +524,12 @@ def run_town(slug, today):
             print(f"wakeforest: {len(listings)} agendas")
         except Exception as e:
             print(f"! wakeforest failed: {e}", file=sys.stderr)
+    elif ag["type"] == "pdflist":
+        try:
+            listings = pdflist.listings(fetch(ag["page"]).decode("utf-8", "replace"), town["base"], ag.get("board", "Board"))
+            print(f"pdflist: {len(listings)} agendas")
+        except Exception as e:
+            print(f"! pdflist failed: {e}", file=sys.stderr)
     elif ag["type"] == "civicweb":
         try:
             page = fetch(ag["portal"] + "/Portal/MeetingTypeList.aspx").decode("utf-8", "replace")
@@ -568,6 +575,8 @@ def run_town(slug, today):
         meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
     elif mt["type"] == "wakeforest":
         meetings += wakeforest.upcoming(listings, today)
+    elif mt["type"] == "pdflist":
+        meetings += pdflist.upcoming(listings, today)
     elif mt["type"] == "civicweb":
         meetings += civicweb.upcoming(listings, today)
     elif mt["type"] == "boardbook":

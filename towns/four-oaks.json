@@ -1,0 +1,33 @@
+{
+  "slug": "four-oaks",
+  "name": "Four Oaks",
+  "county": "Johnston",
+  "base": "https://fouroaks-nc.com",
+  "agendas": {
+    "type": "pdflist",
+    "page": "https://fouroaks-nc.com/agendas",
+    "board": "Board of Commissioners"
+  },
+  "meetings": {
+    "type": "pdflist"
+  },
+  "projects": {
+    "type": "none"
+  },
+  "display": {
+    "agenda_center": "https://fouroaks-nc.com/agendas",
+    "map_page": "https://fouroaks-nc.com/",
+    "map_label": "Town of Four Oaks",
+    "contact": "Four Oaks Town Hall",
+    "meeting_place": "Four Oaks Town Hall, 4 E. Main Street",
+    "governing": "Board of Commissioners",
+    "agenda_due": null,
+    "canon": [
+      [
+        "commissioners",
+        "Board of Commissioners"
+      ]
+    ],
+    "agenda_note": null
+  }
+}
