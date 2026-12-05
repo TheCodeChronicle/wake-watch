@@ -1,0 +1,259 @@
+{
+  "agendas": {
+    "cw183": {
+      "baseline": true,
+      "board": "Town Council and Planning Board Joint Work Session",
+      "first_seen": "2026-12-05",
+      "id": "cw183",
+      "items": [],
+      "meeting_date": "2019-10-21",
+      "title": "Town Council and Planning Board Joint Work Session - 21 Oct 2019",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=183",
+      "web_checked": true
+    },
+    "cw215": {
+      "baseline": true,
+      "board": "Town Council and Planning Board Joint Work Session",
+      "first_seen": "2026-12-05",
+      "id": "cw215",
+      "items": [],
+      "meeting_date": "2020-11-16",
+      "title": "Town Council and Planning Board Joint Work Session - 16 Nov 2020",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=215",
+      "web_checked": true
+    },
+    "cw2360": {
+      "baseline": true,
+      "board": "Budget Planning Retreat",
+      "first_seen": "2026-12-05",
+      "id": "cw2360",
+      "items": [],
+      "meeting_date": "2025-03-17",
+      "title": "Budget Planning Retreat - Monday, 17 Mar 2025",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2360",
+      "web_checked": true
+    },
+    "cw2384": {
+      "baseline": true,
+      "board": "Regular Council",
+      "first_seen": "2026-12-05",
+      "id": "cw2384",
+      "items": [],
+      "meeting_date": "2026-10-05",
+      "title": "Regular Council - 05 Oct 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2384",
+      "web_checked": true
+    },
+    "cw2385": {
+      "baseline": true,
+      "board": "Regular Council",
+      "file_url": "https://townofarcherlodge.civicweb.net/document/72157/Regular%20Council%20-%2002%20Nov%202026.pdf?handle=A157EB2831CA42D9872F69A24A90D6E2",
+      "first_seen": "2026-12-05",
+      "id": "cw2385",
+      "items": [],
+      "meeting_date": "2026-11-02",
+      "title": "Regular Council - 02 Nov 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2385",
+      "web_checked": true
+    },
+    "cw2386": {
+      "baseline": true,
+      "board": "Regular Council",
+      "file_url": "https://townofarcherlodge.civicweb.net/document/72494/Regular%20Council%20-%2007%20Dec%202026.pdf?handle=B588C39F030547EBB4BA06A2BCE44474",
+      "first_seen": "2026-12-05",
+      "id": "cw2386",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP-27-11",
+          "context": "deny or approve the request for a Special Use Permit. Attachment: \u2022 Staff Report for Special Use Hearing 12.7.26 Page 68 of 162 TOWN OF ARCHER LODGE PLANNING AND ZONING DEPARTMENT STAFF REPORT SPECIAL USE PERMIT SUP-27-11 .A DECEMBER 7TH, 2026 OVERVIEW & BACKGROUND STAFF ANALYSIS FINDINGS STAFF RECO",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-07",
+      "title": "Regular Council - 07 Dec 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2386",
+      "web_checked": true
+    },
+    "cw2390": {
+      "baseline": true,
+      "board": "Work Session",
+      "first_seen": "2026-12-05",
+      "id": "cw2390",
+      "items": [],
+      "meeting_date": "2026-09-21",
+      "title": "Work Session - 21 Sep 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2390",
+      "web_checked": true
+    },
+    "cw2391": {
+      "baseline": true,
+      "board": "Work Session",
+      "file_url": "https://townofarcherlodge.civicweb.net/document/72019/Work%20Session%20-%2019%20Oct%202026.pdf?handle=E493D2DD1A2F416AAD71BED51C63DC4F",
+      "first_seen": "2026-12-05",
+      "id": "cw2391",
+      "items": [],
+      "meeting_date": "2026-10-19",
+      "title": "Work Session - 19 Oct 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2391",
+      "web_checked": true
+    },
+    "cw2392": {
+      "baseline": true,
+      "board": "Work Session",
+      "file_url": "https://townofarcherlodge.civicweb.net/document/72320/Work%20Session%20-%2016%20Nov%202026.pdf?handle=051885538219468E9249BD1BFDD5BB00",
+      "first_seen": "2026-12-05",
+      "id": "cw2392",
+      "items": [],
+      "meeting_date": "2026-11-16",
+      "title": "Work Session - 16 Nov 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2392",
+      "web_checked": true
+    },
+    "cw2393": {
+      "baseline": true,
+      "board": "Budget Planning Retreat",
+      "first_seen": "2026-12-05",
+      "id": "cw2393",
+      "items": [],
+      "meeting_date": "2026-02-16",
+      "title": "Budget Planning Retreat - 16 Feb 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2393",
+      "web_checked": true
+    },
+    "cw2394": {
+      "baseline": true,
+      "board": "Budget Planning Retreat",
+      "first_seen": "2026-12-05",
+      "id": "cw2394",
+      "items": [],
+      "meeting_date": "2026-03-16",
+      "title": "Budget Planning Retreat - 16 Mar 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2394",
+      "web_checked": true
+    },
+    "cw2400": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_url": "https://townofarcherlodge.civicweb.net/document/72352/Planning%20Board%20-%2017%20Nov%202026.pdf?handle=2749957E0E864CEFB0904F3CD711572B",
+      "first_seen": "2026-12-05",
+      "id": "cw2400",
+      "items": [],
+      "meeting_date": "2026-11-17",
+      "title": "Planning Board - 17 Nov 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2400",
+      "web_checked": true
+    },
+    "cw2402": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "file_url": "https://townofarcherlodge.civicweb.net/document/72354/Board%20of%20Adjustment%20-%2017%20Nov%202026.pdf?handle=36DD4D5FDB504BE2816353584912DD58",
+      "first_seen": "2026-12-05",
+      "id": "cw2402",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "26-VAR-01",
+          "context": "Chair of the Board - Call Case as Stated on the Agenda Chair Oglesby called the quasi-judicial public hearing on Variance Case No. 26-VAR-01 , a variance application submitted by Abdo Sharhan of Sharhan Properties LLC from the Perimeter Buffer standards (Ch. 30-Article 6- Division 5-Sec. 30-6",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-17",
+      "title": "Board of Adjustment - 17 Nov 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2402",
+      "web_checked": true
+    },
+    "cw2409": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "first_seen": "2026-12-05",
+      "id": "cw2409",
+      "items": [],
+      "meeting_date": "2026-02-24",
+      "title": "Board of Adjustment - 24 Feb 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2409",
+      "web_checked": true
+    },
+    "cw2415": {
+      "baseline": true,
+      "board": "Special Meeting",
+      "first_seen": "2026-12-05",
+      "id": "cw2415",
+      "items": [],
+      "meeting_date": "2026-06-23",
+      "title": "Special Meeting - 23 Jun 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2415",
+      "web_checked": true
+    },
+    "cw2416": {
+      "baseline": true,
+      "board": "Board of Adjustment Special Meeting",
+      "first_seen": "2026-12-05",
+      "id": "cw2416",
+      "items": [],
+      "meeting_date": "2026-07-21",
+      "title": "Board of Adjustment Special Meeting - 21 Jul 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2416",
+      "web_checked": true
+    },
+    "cw2417": {
+      "baseline": true,
+      "board": "Planning Board Special Meeting",
+      "first_seen": "2026-12-05",
+      "id": "cw2417",
+      "items": [],
+      "meeting_date": "2026-08-18",
+      "title": "Planning Board Special Meeting - 18 Aug 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2417",
+      "web_checked": true
+    },
+    "cw2418": {
+      "baseline": true,
+      "board": "Special Meeting",
+      "first_seen": "2026-12-05",
+      "id": "cw2418",
+      "items": [],
+      "meeting_date": "2026-09-15",
+      "title": "Special Meeting - 15 Sep 2026 - Strategic Planning Retreat",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2418",
+      "web_checked": true
+    },
+    "cw2419": {
+      "baseline": true,
+      "board": "Planning Board",
+      "file_url": "https://townofarcherlodge.civicweb.net/document/71959/Planning%20Board%20-%2013%20Oct%202026.pdf?handle=9F46949016774049B0B76F6BF640693C",
+      "first_seen": "2026-12-05",
+      "id": "cw2419",
+      "items": [],
+      "meeting_date": "2026-10-13",
+      "title": "Planning Board - 13 Oct 2026",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2419",
+      "web_checked": true
+    },
+    "cw2420": {
+      "baseline": true,
+      "board": "Special Meeting",
+      "file_url": "https://townofarcherlodge.civicweb.net/document/72085/Special%20Meeting%20-%2026%20Oct%202026%20-%20Strategic%20Plan.pdf?handle=24963EF2F5B54C058CAFD0963DAD679E",
+      "first_seen": "2026-12-05",
+      "id": "cw2420",
+      "items": [],
+      "meeting_date": "2026-10-26",
+      "title": "Special Meeting - 26 Oct 2026 - Strategic Plan",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2420",
+      "web_checked": true
+    }
+  },
+  "baseline": false,
+  "meetings": [
+    {
+      "board": "Regular Council",
+      "canceled": false,
+      "date": "2026-12-07",
+      "time": null,
+      "title": "Regular Council",
+      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2386"
+    }
+  ]
+}
