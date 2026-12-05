@@ -1,0 +1,36 @@
+{
+  "agendas": {
+    "bb775515": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-05",
+      "id": "bb775515",
+      "items": [],
+      "meeting_date": "2026-10-06",
+      "title": "Town Council 2026-10-06",
+      "url": "https://meetings.boardbook.org/Public/Agenda/3901?meeting=775515",
+      "web_checked": true
+    },
+    "bb780093": {
+      "baseline": true,
+      "board": "Town Council",
+      "first_seen": "2026-12-05",
+      "id": "bb780093",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "CZ-26-02",
+          "context": "Conditional Zoning Request - CZ-26-02 Neuse Bluffs Speaker(s): Planning Director - Brent Reck Description: The Town Council is respectfully",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-01",
+      "title": "Town Council 2026-12-01",
+      "url": "https://meetings.boardbook.org/Public/Agenda/3901?meeting=780093",
+      "web_checked": true
+    }
+  },
+  "baseline": false,
+  "meetings": []
+}

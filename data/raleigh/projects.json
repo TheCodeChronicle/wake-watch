@@ -1532,7 +1532,7 @@
   "pl:asr-0034-2026": {
     "baseline": true,
     "dates": {
-      "approved": null,
+      "approved": "2026-12-03",
       "completed": null,
       "construction_start": null,
       "proposed": "2026-04-28"
@@ -1554,9 +1554,9 @@
     "name": "Dslc -Raleigh Church Of Christ Parking Expansion",
     "non_res_sq_ft": null,
     "number": "ASR-0034-2026",
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Approved",
+    "status_changed": "2026-12-05",
     "type": "Commercial"
   },
   "pl:asr-0035-2026": {
@@ -1832,7 +1832,7 @@
   "pl:asr-0041-2026": {
     "baseline": true,
     "dates": {
-      "approved": "2026-12-02",
+      "approved": "2026-12-03",
       "completed": null,
       "construction_start": null,
       "proposed": "2026-05-21"
@@ -3782,7 +3782,7 @@
   "pl:asr-0080-2025": {
     "baseline": true,
     "dates": {
-      "approved": null,
+      "approved": "2026-12-03",
       "completed": null,
       "construction_start": null,
       "proposed": "2025-11-21"
@@ -3804,9 +3804,9 @@
     "name": "Dslc - Deerwood Subdivision",
     "non_res_sq_ft": null,
     "number": "ASR-0080-2025",
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Approved",
+    "status_changed": "2026-12-05",
     "type": "Homes"
   },
   "pl:asr-0081-2025": {

@@ -357,6 +357,41 @@
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6231",
       "web_checked": true
     },
+    "iq6232": {
+      "alt_url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6232",
+      "baseline": false,
+      "board": "Town Council",
+      "file_url": "https://carync.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2907",
+      "first_seen": "2026-12-05",
+      "id": "iq6232",
+      "items": [
+        {
+          "acres": null,
+          "address": "134 Sanger Drive",
+          "case": "22-REZ-14",
+          "context": "Planning and Community Development Executive Summary: The owner of properties located at 134 Sanger Drive, 121 Cransley Meadow Lane, 114 Sanger Drive, 7216 Carpenter Fire Station Road, and 7204 Carpenter Fire Station Road has petitioned for annexation to connect to Cary utilities. The site is part o",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "794 Pittard Sears Road",
+          "case": "26-REZ-05",
+          "context": "794 Pittard Sears Road Rezoning. 5.3 26-REZ-05 955 Earnest Jones Road Rezoning Speaker: Rachel Smith, Planning and Community Development Executive Summary: The applicant requests Cary consider applying initial Town of Cary zonin",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "794 Pittard Sears Road",
+          "case": "26-REZ-12",
+          "context": "PUBLIC HEARINGS The rules printed on the agenda for \u201cPublic Speaks Out\u201d apply to the remainder of the public hearings, except that speakers are allowed five minutes. Thank you for respecting the business meeting by refraining from speaking from the audience, applauding speakers, or other actions tha",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-10",
+      "title": "Town Council 2026-12-10",
+      "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6232",
+      "web_checked": true
+    },
     "iq6233": {
       "alt_url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6233",
       "baseline": false,
