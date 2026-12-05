@@ -824,6 +824,15 @@ class BoardBookTimes(unittest.TestCase):
         a = boardbook.listings(page, prefix="Town Council")[0]
         self.assertEqual((a["board"], a["meeting_date"], a["time"]), ("Town Council Work Session", "2026-12-08", "19:00"))
 
+class BensonCases(unittest.TestCase):
+    def test_cases_and_cancel(self):
+        items = scrape.extract_items("VIII.B. RZ-2024-04 and SUP 2024-01 Tanner")
+        self.assertEqual(sorted(i["case"] for i in items), ["RZ 2024-04", "SUP 2024-01"])
+        page = ('<div>November 19, 2026 at 7:00 PM - Regular Meeting Cancelled</div><div>Meeting Type: Regular</div>'
+                '<a href="/Public/Agenda/1593?meeting=1">Agenda</a>')
+        m = boardbook.upcoming(boardbook.listings(page, prefix="Town Council"), date(2026, 11, 1))[0]
+        self.assertEqual((m["title"], m["canceled"]), ("Town Council Regular Meeting", True))
+
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):
         def p(name, status, d=None):

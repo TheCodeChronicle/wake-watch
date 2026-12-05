@@ -71,6 +71,7 @@ HS_ANNEX_RE = re.compile(r"\bA\d{2}-\d{2}\b")
 GARNER_CASE_RE = re.compile(r"\b(?:CZ(?:-MP)?|SUP|REZ|RZ|SD|SP|SUB|VAR|ANX|AN|TA|MP|ZMA)-\d{2}-\d{2,3}\b", re.I)
 # Raleigh: Z-41-2026, TCZ-38-2026, AX-1-2024
 ROLESVILLE_CASE_RE = re.compile(r"\b(?:MA|ANX|SUP|SP|PR|CD|FP)\s?\d{2}-\d{2}\b")
+BENSON_CASE_RE = re.compile(r"\b(?:SUP|RZ|SUB|ZMA|CUP|CZ)[\s-]20\d{2}-\d{2}\b")
 CLAYTON_CASE_RE = re.compile(r"\b20\d{2}-\d{1,3}-[A-Z]{2,5}\b")
 RALEIGH_CASE_RE = re.compile(r"\b(?:TCZ|Z|AX)-\d{1,3}-\d{4}\b")
 PIN_RE = re.compile(r"\b\d{10}\b")
@@ -176,6 +177,7 @@ def extract_items(text):
     for rx in (HS_CASE_RE, HS_ANNEX_RE, GARNER_CASE_RE, RALEIGH_CASE_RE, CLAYTON_CASE_RE):
         found += [(m, m.group(0).upper()) for m in rx.finditer(text)]
     found += [(m, re.sub(r"^([A-Z]+)\s?", r"\1 ", m.group(0))) for m in ROLESVILLE_CASE_RE.finditer(text)]
+    found += [(m, re.sub(r"^([A-Z]+)[\s-]", r"\1 ", m.group(0))) for m in BENSON_CASE_RE.finditer(text)]
     if IGNORE_CASES:
         found = [(m, c) for m, c in found if not IGNORE_CASES.search(c)]
     found.sort(key=lambda mc: mc[0].start())

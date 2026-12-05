@@ -38,14 +38,16 @@ def listings(page, base="https://meetings.boardbook.org", prefix=""):
     for (href, org, mid), m in zip(links, MEETING_RE.finditer(text)):
         d = parse_date(m.group(1))
         board = clean_title(m.group(3), m.group(1))
+        canceled = bool(re.search(r"(?i)cancel", board))
+        board = re.sub(r"(?i)\s*cancel+ed\s*", " ", board).strip()
         if prefix and not re.search(r"(?i)board|council|commission|committee", board):
             board = f"{prefix} {board}"
-        out.append({"id": f"bb{mid}", "board": board, "meeting_date": d, "time": hhmm(m.group(2)), "title": f"{board} {d}",
+        out.append({"id": f"bb{mid}", "board": board, "meeting_date": d, "time": hhmm(m.group(2)), "canceled": canceled, "title": f"{board} {d}",
                     "url": base + html.unescape(href)})
     return out
 
 
 def upcoming(items, today):
     return sorted(({"date": a["meeting_date"], "time": a.get("time"), "title": a["board"], "board": a["board"],
-                    "url": a["url"], "canceled": False} for a in items if a["meeting_date"] >= today.isoformat()),
+                    "url": a["url"], "canceled": a.get("canceled", False)} for a in items if a["meeting_date"] >= today.isoformat()),
                   key=lambda m: m["date"])
