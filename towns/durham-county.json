@@ -1,0 +1,40 @@
+{
+  "slug": "durham-county",
+  "name": "Durham County",
+  "county": "Durham",
+  "base": "https://dconc.gov",
+  "agendas": {
+    "type": "legistar",
+    "client": "durhamcounty"
+  },
+  "meetings": {
+    "type": "legistar"
+  },
+  "projects": {
+    "type": "none"
+  },
+  "display": {
+    "agenda_center": "https://durhamcounty.legistar.com/Calendar.aspx",
+    "agenda_note": null,
+    "map_page": "https://dconc.gov/Board-of-Commissioners/Meetings-and-Announcements/BOCC-Agendas-and-Video-Library",
+    "map_label": "BOCC Agendas & Video",
+    "contact": "Durham County Planning",
+    "meeting_place": "Durham County Administration Building, 200 E. Main Street",
+    "governing": "Board of County Commissioners",
+    "agenda_due": null,
+    "canon": [
+      [
+        "county commissioners",
+        "Board of County Commissioners"
+      ],
+      [
+        "planning",
+        "Planning Commission"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ]
+    ]
+  }
+}

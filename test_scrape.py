@@ -14,6 +14,7 @@ import civicweb
 import pdflist
 import durhammap
 import civicplusrss
+import legistar
 import opencities
 import raleighmap
 import civicclerk
@@ -888,6 +889,19 @@ class CivicPlusRss(unittest.TestCase):
                           ("rss3606", "Durham Environmental Affairs Board", "2026-11-04")])
         self.assertEqual(ls[0]["url"], "https://d.gov/AgendaCenter/ViewFile/Agenda/_12102026-3658")
         self.assertEqual(len(civicplusrss.listings(self.FEED, "https://d.gov", ["city council"])), 1)
+
+class Legistar(unittest.TestCase):
+    EVENTS = [{"EventId": 7, "EventBodyName": "Board of County Commissioners", "EventDate": "2026-12-14T00:00:00", "EventTime": "7:00 PM",
+               "EventAgendaFile": "http://x.legistar1.com/a.pdf", "EventInSiteURL": "https://x.legistar.com/MeetingDetail.aspx?ID=1", "EventComment": None},
+              {"EventId": 8, "EventBodyName": "Planning Commission", "EventDate": "2026-12-01T00:00:00", "EventTime": "9:00 AM",
+               "EventAgendaFile": None, "EventInSiteURL": "https://x.legistar.com/MeetingDetail.aspx?ID=2", "EventComment": "CANCELED"}]
+
+    def test_listings(self):
+        ls = legistar.listings(self.EVENTS)
+        self.assertEqual((ls[0]["id"], ls[0]["time"], ls[0]["file_url"], ls[0]["canceled"]), ("lg7", "19:00", "https://x.legistar1.com/a.pdf", False))
+        self.assertTrue(ls[1]["canceled"] and "file_url" not in ls[1])
+        self.assertEqual([m["date"] for m in legistar.upcoming(ls, date(2026, 12, 5))], ["2026-12-14"])
+        self.assertEqual(len(legistar.listings(self.EVENTS, ["planning"])), 1)
 
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):

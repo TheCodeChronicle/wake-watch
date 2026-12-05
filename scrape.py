@@ -42,6 +42,7 @@ import boardbook
 import civicweb
 import pdflist
 import civicplusrss
+import legistar
 import durhammap
 import opencities
 import raleighmap
@@ -526,6 +527,12 @@ def run_town(slug, today):
             print(f"wakeforest: {len(listings)} agendas")
         except Exception as e:
             print(f"! wakeforest failed: {e}", file=sys.stderr)
+    elif ag["type"] == "legistar":
+        try:
+            listings = legistar.listings(legistar.fetch_events(ag["client"], today, fetch), ag.get("keywords"))
+            print(f"legistar: {len(listings)} meetings")
+        except Exception as e:
+            print(f"! legistar failed: {e}", file=sys.stderr)
     elif ag["type"] == "civicplus_rss":
         try:
             listings = civicplusrss.listings(fetch(ag["feed"]).decode("utf-8", "replace"), town["base"], ag.get("keywords"))
@@ -583,6 +590,8 @@ def run_town(slug, today):
         meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
     elif mt["type"] == "wakeforest":
         meetings += wakeforest.upcoming(listings, today)
+    elif mt["type"] == "legistar":
+        meetings += legistar.upcoming(listings, today)
     elif mt["type"] == "civicplus_rss":
         meetings += civicplusrss.upcoming(listings, today)
     elif mt["type"] == "pdflist":
