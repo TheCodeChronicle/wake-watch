@@ -1,0 +1,59 @@
+{
+  "slug": "durham",
+  "name": "Durham",
+  "county": "Durham",
+  "base": "https://www.durhamnc.gov",
+  "agendas": {
+    "type": "civicplus_rss",
+    "feed": "https://www.durhamnc.gov/RSSFeed.aspx?ModID=65&CID=All-0",
+    "keywords": [
+      "city council",
+      "planning commission",
+      "board of adjustment",
+      "historic preservation",
+      "joint city-county"
+    ]
+  },
+  "meetings": {
+    "type": "civicplus_rss"
+  },
+  "projects": {
+    "type": "durham_arcgis"
+  },
+  "display": {
+    "agenda_center": "https://www.durhamnc.gov/AgendaCenter",
+    "agenda_note": null,
+    "map_page": "https://www.durhamnc.gov/3034/Current-Plans-and-Projects",
+    "map_label": "Current Plans and Projects",
+    "contact": "the Durham Planning Department",
+    "meeting_place": "Durham City Hall, 101 City Hall Plaza",
+    "governing": "City Council",
+    "agenda_due": null,
+    "canon": [
+      [
+        "work session",
+        "City Council Work Session"
+      ],
+      [
+        "city council",
+        "City Council"
+      ],
+      [
+        "planning commission",
+        "Planning Commission"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ],
+      [
+        "historic",
+        "Historic Preservation Commission"
+      ],
+      [
+        "joint city-county",
+        "Joint City-County Planning Committee"
+      ]
+    ]
+  }
+}

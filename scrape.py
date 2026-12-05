@@ -41,6 +41,8 @@ import claytonmap
 import boardbook
 import civicweb
 import pdflist
+import civicplusrss
+import durhammap
 import opencities
 import raleighmap
 import iqm2
@@ -524,6 +526,12 @@ def run_town(slug, today):
             print(f"wakeforest: {len(listings)} agendas")
         except Exception as e:
             print(f"! wakeforest failed: {e}", file=sys.stderr)
+    elif ag["type"] == "civicplus_rss":
+        try:
+            listings = civicplusrss.listings(fetch(ag["feed"]).decode("utf-8", "replace"), town["base"], ag.get("keywords"))
+            print(f"civicplus rss: {len(listings)} agendas")
+        except Exception as e:
+            print(f"! civicplus rss failed: {e}", file=sys.stderr)
     elif ag["type"] == "pdflist":
         try:
             listings = pdflist.listings(fetch(ag["page"]).decode("utf-8", "replace"), town["base"], ag.get("board", "Board"))
@@ -575,6 +583,8 @@ def run_town(slug, today):
         meetings.sort(key=lambda m: (m["date"], m["board"], m["time"] or ""))
     elif mt["type"] == "wakeforest":
         meetings += wakeforest.upcoming(listings, today)
+    elif mt["type"] == "civicplus_rss":
+        meetings += civicplusrss.upcoming(listings, today)
     elif mt["type"] == "pdflist":
         meetings += pdflist.upcoming(listings, today)
     elif mt["type"] == "civicweb":
@@ -619,7 +629,8 @@ def run_town(slug, today):
                    "knightdale_arcgis": lambda: knightdalemap.fetch_projects(),
                    "zebulon_arcgis": lambda: zebulonmap.fetch_projects(),
                    "rolesville_arcgis": lambda: rolesvillemap.fetch_projects(),
-                   "clayton_arcgis": lambda: claytonmap.fetch_projects()}.get(pj, lambda: hollymap.fetch_projects(today))()
+                   "clayton_arcgis": lambda: claytonmap.fetch_projects(),
+                   "durham_arcgis": lambda: durhammap.fetch_projects(today=today)}.get(pj, lambda: hollymap.fetch_projects(today))()
         merged, changes = devmap.merge(prev, current, today)
         from collections import Counter
         print(f"development map: {len(current)} projects; groups={dict(Counter(p.get('group') for p in current))}; "

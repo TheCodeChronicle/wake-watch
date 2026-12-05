@@ -13,6 +13,7 @@ import boardbook
 import civicweb
 import pdflist
 import durhammap
+import civicplusrss
 import opencities
 import raleighmap
 import civicclerk
@@ -872,6 +873,21 @@ class Durham(unittest.TestCase):
         self.assertEqual(sorted(ps), ["New Plan", "Rezone A"])
         self.assertEqual((ps["Rezone A"]["group"], ps["Rezone A"]["status"], ps["Rezone A"]["number"]), ("other", "Proposed", "Z1"))
         self.assertEqual((ps["New Plan"]["status"], ps["New Plan"]["dates"]["approved"]), ("Approved", "2026-09-01"))
+
+class CivicPlusRss(unittest.TestCase):
+    FEED = ('<rss><channel><item><title>12/10/2026 Durham City Council Work Session</title>'
+            '<link>https://d.gov/AgendaCenter/PreviousVersions/3658</link></item>'
+            '<item><title>Oct 2026 Racial Equity Commission Minutes</title><link>https://d.gov/AgendaCenter/PreviousVersions/3657</link></item>'
+            '<item><title>Durham Environmental Affairs Board Meeting Agenda - November 4, 2026</title><link>https://d.gov/AgendaCenter/PreviousVersions/3606</link></item>'
+            '<item><title>12/10/2026 Durham City Council Work Session</title><link>https://d.gov/AgendaCenter/PreviousVersions/3658/639</link></item></channel></rss>')
+
+    def test_listings(self):
+        ls = civicplusrss.listings(self.FEED, "https://d.gov")
+        self.assertEqual([(a["id"], a["board"], a["meeting_date"]) for a in ls],
+                         [("rss3658", "Durham City Council Work Session", "2026-12-10"),
+                          ("rss3606", "Durham Environmental Affairs Board", "2026-11-04")])
+        self.assertEqual(ls[0]["url"], "https://d.gov/AgendaCenter/ViewFile/Agenda/_12102026-3658")
+        self.assertEqual(len(civicplusrss.listings(self.FEED, "https://d.gov", ["city council"])), 1)
 
 class SectionOrder(unittest.TestCase):
     def test_stage_then_newest_then_alpha(self):
