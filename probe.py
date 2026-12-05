@@ -141,6 +141,10 @@ def probe(url):
         rec["svc_urls"] = sorted(set(re.findall(r"https://[^\"'\\ ]*(?:rest/services|FeatureServer)[^\"'\\ ]*", text)))[:15]
         rec["item_ids"] = sorted(set(re.findall(r'"(?:itemId|webmap)":"([0-9a-f]{32})"', text)))[:10]
         rec["item_titles"] = re.findall(r'"title":"([^"]{3,80})"', text)[:15]
+    if "civicweb.net" in url:
+        flat = " ".join(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", text)).split())
+        rec["cw_text"] = flat[flat.find("Meetings") if "TypeList" in url else 700:][:3000]
+        rec["cw_links"] = sorted(set(re.findall(r'href="([^"]*(?:document|Document|FileDownload|\.pdf)[^"]*)"', text)))[:20]
     if "GetCalendarMeetings" in url and text.lstrip().startswith("{"):
         try:
             ms = json.loads(text)["d"]
