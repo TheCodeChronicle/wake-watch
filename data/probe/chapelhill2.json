@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://www.arcgis.com/sharing/rest/content/items/18ede8fba3b844cc9b2c6cce980e6456/data?f=json",
+    "status": 200,
+    "final_url": "https://www.arcgis.com/sharing/rest/content/items/18ede8fba3b844cc9b2c6cce980e6456/data?f=json",
+    "content_type": "application/json;charset=utf-8",
+    "bytes": 33360,
+    "title": null,
+    "links": [
+      "https://townofchapelhill.maps.arcgis.com",
+      "https://gisweb.townofchapelhill.org/arcgis/rest/services/CorporateData/JurisdictionalLimits/MapServer/0",
+      "https://www.arcgis.com"
+    ],
+    "agenda_file_links": 0,
+    "item_ids": [
+      "dbbc84a12aaa4bc889cf2bc30236a08e",
+      "ee62a6327d5d49a7b9f23e67330ba97c"
+    ],
+    "snippets": [
+      "203\",\"layouts\":{\"FIRST\":{\"LARGE\":\"layout_104\"},\"SECOND\":{\"LARGE\":\"layout_105\"}},\"style\":{\"border\":{\"type\":\"solid\",\"width\":\"0px\"}}},\"widget_205\":{\"uri\":\"widgets/arcgis/arcgis-map/\",\"version\":\"1.20.0\",\"label\":\"Map 2\",\"config\":{\"isUseCustomMapState\":true,\"initialMapState\":{\"viewPoint\":{\"rotation\":0,\"scale\":72223.819286,\"targetGeometry\":{\"spatialReference\":{\"latestWkid\":3857,\"wkid\":102100},\"x\":-8798730.4753",
+      "ayouts\":{\"FIRST\":{\"LARGE\":\"layout_104\"},\"SECOND\":{\"LARGE\":\"layout_105\"}},\"style\":{\"border\":{\"type\":\"solid\",\"width\":\"0px\"}}},\"widget_205\":{\"uri\":\"widgets/arcgis/arcgis-map/\",\"version\":\"1.20.0\",\"label\":\"Map 2\",\"config\":{\"isUseCustomMapState\":true,\"initialMapState\":{\"viewPoint\":{\"rotation\":0,\"scale\":72223.819286,\"targetGeometry\":{\"spatialReference\":{\"latestWkid\":3857,\"wkid\":102100},\"x\":-8798730.475361725,\"",
+      "ceId\":\"dataSource_add_from_url_entry\",\"fields\":[\"ProjectID\",\"ProjectName\",\"ProjectOverallStatus\",\"ProjectType\",\"StreetAddress\"]}]},\"widget_209\":{\"uri\":\"widgets/arcgis/feature-info/\",\"version\":\"1.20.0\",\"label\":\"Feature Info\",\"config\":{\"limitGraphics\":false,\"maxGraphics\":0,\"noDataMessage\":\"\\n\\n\\nSelect a project from the list of projects on the left of the page or click/touch a project icon on the map to",
+      "try\",\"dataViewId\":\"selection\"}],\"dataActions\":{\"showOnMap\":{\"config\":{\"isUseCustomSymbol\":true,\"isOperationalLayer\":true,\"symbolOption\":{\"pointSymbol\":{\"type\":\"esriSMS\",\"color\":[255,255,0,150],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":12,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":1,\"style\":\"esriSLSSolid\"}},\"polylineSymbol\":{\"type\":\"esriSLS\",\"color\":[255,255,0,15",
+      "ol\":true,\"isOperationalLayer\":true,\"symbolOption\":{\"pointSymbol\":{\"type\":\"esriSMS\",\"color\":[255,255,0,150],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":12,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":1,\"style\":\"esriSLSSolid\"}},\"polylineSymbol\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":0.75,\"style\":\"esriSLSSolid\"},\"polygonSymbol\":{\"type\":\"esriSFS\",\"color\":[255",
+      ",\"symbolOption\":{\"pointSymbol\":{\"type\":\"esriSMS\",\"color\":[255,255,0,150],\"angle\":0,\"xoffset\":0,\"yoffset\":0,\"size\":12,\"style\":\"esriSMSCircle\",\"outline\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":1,\"style\":\"esriSLSSolid\"}},\"polylineSymbol\":{\"type\":\"esriSLS\",\"color\":[255,255,0,150],\"width\":0.75,\"style\":\"esriSLSSolid\"},\"polygonSymbol\":{\"type\":\"esriSFS\",\"color\":[255,255,0,150],\"outline\":{\"type\":\"esr"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "dash_layers": [
+      "https://gisweb.townofchapelhill.org/arcgis/rest/services/CorporateData/JurisdictionalLimits/MapServer/0"
+    ],
+    "dash_items": [
+      "dbbc84a12aaa4bc889cf2bc30236a08e",
+      "ee62a6327d5d49a7b9f23e67330ba97c"
+    ],
+    "svc_urls": [
+      "https://gisweb.townofchapelhill.org/arcgis/rest/services/CorporateData/JurisdictionalLimits/MapServer/0"
+    ],
+    "item_titles": [],
+    "json_head": "{\"pages\":{\"page_1\":{\"id\":\"page_1\",\"mode\":\"FIT_WINDOW\",\"type\":\"NORMAL\",\"layout\":{\"LARGE\":\"layout_100\",\"MEDIUM\":\"layout_108\"},\"isDefault\":true,\"isVisible\":true,\"label\":\"Interactive Map\",\"header\":false,\"footer\":false}},\"layouts\":{\"layout_24\":{\"type\":\"FIXED\",\"order\":[\"0\",\"1\",\"2\"],\"content\":{\"0\":{\"type\":\"WIDGET\",\"bbox\":{\"left\":\"2.0%\",\"right\":\"94.6%\",\"top\":\"50%\",\"bottom\":\"10.0%\",\"width\":\"44px\",\"height\":\"44px\"},\"widgetId\":\"widget_70\",\"isPending\":false,\"setting\":{\"vCenter\":true,\"hCenter\":false,\"heightMode\":\"ratio\",\"aspectRatio\":1,\"autoProps\":{\"top\":true,\"bottom\":false,\"left\":false,\"right\":true}},\"parent\":\"layout_24\"},\"1\":{\"type\":\"WIDGET\",\"bbox\":{\"left\":\"6.00%\",\"right\":\"18.9598%\",\"top\":\"50%\",\"bottom\":\"9.0365%\",\"width\":\"75.0419%\",\"height\":\"81.9271%\"},\"widgetId\":\"widget_71\",\"setting\":{\"vCenter\":true,\"autoProps\":{\"top\":false,\"bottom\":true,\"height\":\"AUTO\",\"width\":\"CUSTOM\"}},\"parent\":\"layout_24\"},\"2\":{\"type\":\"WIDGET\",\"bbox\":{\"left\":\"79.4%\",\"right\":\"2.0%\",\"top\":\"50%\",\"bottom\":\"-6.7%\",\"width\":\"238px\",\"height\":\"68px\"},\"widgetId\":\"widget_125\",\"setting\":{\"autoProps\":{\"width\":false,\"height\":false,\"top\":true,\"bottom\":false,\"right\":false,\"left\":true},\"vCenter\":true,\"hCenter\":false},\"isPending\":false,\"parent\":\"layout_24\"}}},\"layout_100\":{\"type\":\"FIXED\",\"content\":{\"0\":{\"type\":\"WIDGET\",\"bbox\":{\"left\":\"0.0%\",\"right\":\"0.0%\",\"top\":\"6.6%\",\"bottom\":\"4.7%\",\"width\":\"100.0%\",\"height\":\"88.7%\"},\"widgetId\":\"widget_203\",\"setting\":{\"autoProps\":{\"left\":false,\"right\":true,\"top\":true,\"bottom\":false},\"vCenter\":false,\"hCenter\":false},\"isPending\":false},\"2\":{\"type\":\"WIDGET\",\"bbox\":{\"left\":\"0.0%\",\"right\":\"0.0%\",\"top\":\"0.0%\",\"bottom\":\"93.4%\",\"width\":\"100.0%\",\"height\":\"6.6%\"},\"widgetId\":\"widget_213\",\"setting\":{\"autoProps\":{\"left\":true,\"right\":false,\"top\":false,\"bottom\":true,\"width\":\"STRETCH\",\"height\":\"STRETCH\"},\"vCenter\":false,\"hCenter\":false},\"isPending\":false},\"3\":{\"type\":\"WIDGET\",\"bbox\":{\"left\":\"0.0%\",\"right\":\"91.8%\",\"top\":\"0.0%\",\"bottom\":\"93.4%\",\"width\":\"8.2%\",\"height\":\"6.6%\"},\"widgetId\":\"widget_214\",\"setting\":{\"autoProps\":{\"left\":false,\"right\":true,\"top\":false,\"bottom\":true,\"width\":\"CUSTOM\",\"height\":\"CUSTOM\"},\"vCenter\":false,\"hCenter\":false,\"lockParent\":true},\"isPending\":false},\"4\":{\"type\":\"WIDGET\",\"bbox\":{\"left\":\"82.8%\",\"right\":\"0.0%\",\"top\":\"0.0%\",\"bottom\":\"93.8%\",\"width\":\"17.2%\",\"height\":\"6.3%\"},\"widgetId\":\"widget_223\",\"setting\":{\"autoProps\":{\"right\":false,\"left\":true,\"top\":false,\"bottom\":true}},\"isPending\":true}},\"order\":[\"0\",\"2\",\"3\",\"4\"]},\"layout_104\":{\"type\":\"FIXED\",\"label\":\"First\",\"order\":[\"1\",\"2\"],\"content\":{\"1\":{\"type\":\"WIDGET\",\"bbox\":{\"left\":\"0.0%\",\"right\":\"0.0%\",\"top\":\"41.6%\",\"bottom\":\"0.0%\",\"width\":\"100.0%\",\"height\":\"58.4%\"},\"widgetId\":\"widget_206\",\"setting\":{\"autoProps\":{\"right\":false,\"left\":true,\"top\":true,\"bottom\":false},\"vCenter\":false,\"hCenter\":false},\"isPending\":false},\"2\":{\"type\":\"WIDGET\",\"setting\":{\"style\":{},\"autoProps\":{\"right\":false,\"left\":true,\"top\":false,\"bottom\":true},\"vCenter\":false,\"hCenter\":false},\"bbox\":{\"left\":\"0.0%\",\"right\":\"0.0%\",\"top\":\"3.3%\",\"bottom\":\"58."
+  }
+]
