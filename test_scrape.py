@@ -8,6 +8,7 @@ import wendellmap
 import knightdalemap
 import zebulonmap
 import rolesvillemap
+import carrboromap
 import chapelhillmap
 import municode
 import claytonmap
@@ -841,6 +842,18 @@ class TitleItems(unittest.TestCase):
         rez = [i for i in items if i["case"].startswith("REZ")][0]
         self.assertEqual((rez["address"], rez["acres"]), ("1200 Smith Level Road", "12.5"))
         self.assertEqual(scrape.extract_items(self.TEXT), [])
+
+class Carrboro(unittest.TestCase):
+    def test_projects(self):
+        def f(i, n, ty, st, d=None):
+            return {"attributes": {"OBJECTID": i, "DevelopmentName": n, "CRMZ": ty, "CRMZStatus": st, "InReport": 1, "ProjDesc": d,
+                                   "EnergovID": f"PR-{i}", "URL": "https://x/p"}, "geometry": {"x": -79.07, "y": 35.91}}
+        feats = [f(1, "A", "C", "P"), f(2, "B", "Z", "P", "Map amendment to construct 34 residential units"), f(3, "C", "R", "A"), f(4, "D", "R", "X")]
+        ps = {p["name"]: p for p in carrboromap.fetch_projects(lambda u: {"features": feats})}
+        self.assertEqual(sorted(ps), ["A", "B", "C"])
+        self.assertEqual((ps["A"]["status"], ps["A"]["group"]), ("Proposed", "business"))
+        self.assertEqual(ps["C"]["status"], "Approved")
+        self.assertEqual(ps["B"]["number"], "PR-2")
 
 class BoardBook(unittest.TestCase):
     PAGE = ('<div>December 1, 2026</div><div>Call to Order - Town Council Meeting December 1, 2026</div><div>Meeting Type: Regular</div>'

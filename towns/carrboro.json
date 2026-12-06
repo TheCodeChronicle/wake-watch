@@ -1,0 +1,49 @@
+{
+  "slug": "carrboro",
+  "name": "Carrboro",
+  "county": "Orange",
+  "base": "https://www.carrboronc.gov",
+  "agendas": {
+    "type": "legistar",
+    "client": "carrboro"
+  },
+  "meetings": {
+    "type": "legistar"
+  },
+  "projects": {
+    "type": "carrboro_arcgis"
+  },
+  "display": {
+    "agenda_center": "https://carrboro.legistar.com/Calendar.aspx",
+    "agenda_note": null,
+    "map_page": "https://www.carrboronc.gov/830/Active-Projects",
+    "map_label": "Private Development Projects",
+    "contact": "Carrboro Planning, Zoning & Inspections",
+    "meeting_place": "Carrboro Town Hall, 301 W. Main Street",
+    "governing": "Town Council",
+    "agenda_due": null,
+    "canon": [
+      [
+        "council",
+        "Town Council"
+      ],
+      [
+        "aldermen",
+        "Town Council"
+      ],
+      [
+        "planning",
+        "Planning Board"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ],
+      [
+        "appearance",
+        "Appearance Commission"
+      ]
+    ]
+  },
+  "title_items": true
+}
