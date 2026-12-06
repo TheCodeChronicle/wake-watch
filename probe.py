@@ -106,6 +106,10 @@ def probe(url):
         i = plain.find("Skip to main content")
         rec["text_mid"] = plain[i + 1800: i + 6500]
         rec["event_links"] = sorted(set(re.findall(r"/Events-directory/[^\"'<> ]+", text)))[:40]
+    if "municodemeetings" in url:
+        i = text.find("views-row")
+        rec["mm_ctx"] = [re.sub(r"\s+", " ", text[max(0, m.start() - 300): m.end() + 700]) for m in list(re.finditer(r"MEET-|views-row", text))[:4]]
+        rec["mm_pdfs"] = sorted(set(re.findall(r"""href=["']([^"']+)["']""", text)))[:80]
     if "dashboards" in url or ("content/items" in url and "/data" in url):
         rec["dash_layers"] = sorted(set(re.findall(r'https://[^"\\ ]*(?:FeatureServer|MapServer)[^"\\ ]*', text)))[:20]
         rec["dash_items"] = sorted(set(re.findall(r'"itemId":"([0-9a-f]{32})"', text)))[:20]
