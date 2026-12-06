@@ -9,6 +9,7 @@ import knightdalemap
 import zebulonmap
 import rolesvillemap
 import chapelhillmap
+import municode
 import claytonmap
 import boardbook
 import civicweb
@@ -809,6 +810,20 @@ class ChapelHill(unittest.TestCase):
         self.assertEqual((ps["Beta"]["status"], ps["Beta"]["group"]), ("Under Construction", "business"))
         self.assertEqual(ps["Gamma"]["status"], "Completed")
         self.assertEqual(ps["Alpha"]["dates"]["approved"], "2025-06-15")
+
+class Municode(unittest.TestCase):
+    PAGE = ('<tr><td><span content="2026-12-14T19:00:00-05:00">x</span></td><td class="views-field views-field-title"> Board of Commissioners Regular Meeting </td>'
+            '<td class="views-field views-field-field-agendas"> </td><td class="views-field views-field-field-packets"> </td></tr>'
+            '<tr><td><span content="2026-12-09T18:00:00-05:00">x</span></td><td class="views-field views-field-title"> Board of Adjustment Regular Meeting </td>'
+            '<td class="views-field views-field-field-agendas"><a href="https://b.net/hillsbronc-pubu/MEET-Agenda-dd94.pdf">a</a></td>'
+            '<td class="views-field views-field-field-packets"><a href="https://b.net/hillsbronc-pubu/MEET-Packet-dd94.pdf">p</a></td></tr>')
+
+    def test_listings(self):
+        ls = municode.listings(self.PAGE, "https://p.example")
+        self.assertEqual([(a["meeting_date"], a["board"], a.get("file_url") is not None) for a in ls],
+                         [("2026-12-14", "Board of Commissioners", False), ("2026-12-09", "Board of Adjustment", True)])
+        self.assertTrue(ls[1]["alt_url"].endswith("MEET-Packet-dd94.pdf"))
+        self.assertEqual([m["date"] for m in municode.upcoming(ls, date(2026, 12, 10))], ["2026-12-14"])
 
 class BoardBook(unittest.TestCase):
     PAGE = ('<div>December 1, 2026</div><div>Call to Order - Town Council Meeting December 1, 2026</div><div>Meeting Type: Regular</div>'

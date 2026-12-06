@@ -1,0 +1,52 @@
+{
+  "slug": "hillsborough",
+  "name": "Hillsborough",
+  "county": "Orange",
+  "base": "https://www.hillsboroughnc.gov",
+  "agendas": {
+    "type": "municode",
+    "portal": "https://hillsborough-nc.municodemeetings.com"
+  },
+  "meetings": {
+    "type": "municode"
+  },
+  "projects": {
+    "type": "none"
+  },
+  "display": {
+    "agenda_center": "https://hillsborough-nc.municodemeetings.com/",
+    "agenda_note": null,
+    "map_page": "https://www.hillsboroughnc.gov/community/development-projects",
+    "map_label": "Development Projects",
+    "contact": "Hillsborough Planning",
+    "meeting_place": "Hillsborough Town Barn, 301 W. Tryon Street",
+    "governing": "Board of Commissioners",
+    "agenda_due": null,
+    "canon": [
+      [
+        "commissioners",
+        "Board of Commissioners"
+      ],
+      [
+        "planning",
+        "Planning Board"
+      ],
+      [
+        "historic",
+        "Historic District Commission"
+      ],
+      [
+        "adjustment",
+        "Board of Adjustment"
+      ],
+      [
+        "parks",
+        "Parks and Recreation Board"
+      ],
+      [
+        "tourism",
+        "Tourism Board"
+      ]
+    ]
+  }
+}

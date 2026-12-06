@@ -42,6 +42,7 @@ import claytonmap
 import boardbook
 import civicweb
 import pdflist
+import municode
 import civicplusrss
 import legistar
 import durhammap
@@ -540,6 +541,12 @@ def run_town(slug, today):
             print(f"civicplus rss: {len(listings)} agendas")
         except Exception as e:
             print(f"! civicplus rss failed: {e}", file=sys.stderr)
+    elif ag["type"] == "municode":
+        try:
+            listings = municode.listings(fetch(ag["portal"] + "/").decode("utf-8", "replace"), ag["portal"])
+            print(f"municode: {len(listings)} meetings, {sum(1 for a in listings if a.get('file_url'))} with agenda files")
+        except Exception as e:
+            print(f"! municode failed: {e}", file=sys.stderr)
     elif ag["type"] == "pdflist":
         try:
             listings = pdflist.listings(fetch(ag["page"]).decode("utf-8", "replace"), town["base"], ag.get("board", "Board"))
@@ -595,6 +602,8 @@ def run_town(slug, today):
         meetings += legistar.upcoming(listings, today)
     elif mt["type"] == "civicplus_rss":
         meetings += civicplusrss.upcoming(listings, today)
+    elif mt["type"] == "municode":
+        meetings += municode.upcoming(listings, today)
     elif mt["type"] == "pdflist":
         meetings += pdflist.upcoming(listings, today)
     elif mt["type"] == "civicweb":
