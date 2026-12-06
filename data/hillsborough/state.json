@@ -1,0 +1,1094 @@
+{
+  "agendas": {
+    "mm20260406tourismboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-e192e96e6a294299a385d81efa127666.pdf",
+      "baseline": true,
+      "board": "Tourism Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-e192e96e6a294299a385d81efa127666.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260406tourismboardregularmeeting",
+      "items": [],
+      "meeting_date": "2026-04-06",
+      "time": "17:30",
+      "title": "Tourism Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-e192e96e6a294299a385d81efa127666.pdf",
+      "web_checked": true
+    },
+    "mm20260408boardofadjustmentregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-5bece657360d4f3c846eee5a65e3b631.pdf",
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-5bece657360d4f3c846eee5a65e3b631.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260408boardofadjustmentregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": "640 Meadowlands Drive",
+          "case": "SUP Case BA-01-2026: Auman Village at Meadowlands - Special Use Permit Modification request at",
+          "context": "Case BA-01-2026: Auman Village at Meadowlands - Special Use Permit Modification request at 1314 US 70-A East (Orange County Parcel Identification Numbers 9874-81-6134, 9874-81-8049 and 9874-80-9603). The applicant is 640 Meadowlands Drive, LLC. The property owner is Habitat for Humanity, Orange Coun",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "258 Orange Grove Street",
+          "case": "SUP Case BA-02-2026: Collins Ridge Phase 2 - Special Use Permit expiration extension request a",
+          "context": "Case BA-02-2026: Collins Ridge Phase 2 - Special Use Permit expiration extension request at 256 and 258 Orange Grove Street (Orange County PINs 9874-20-8071, 9874-11-1612, 9874-11-3638 and 9874-11- 5687). The applicant is McAdams c/o Brad Rhinehalt, PE. The property owner is SFTEN, LLC. The request ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Committee and staff reports King gave the board a brief update on the status of the Unifie",
+          "context": "Committee and staff reports King gave the board a brief update on the status of the Unified Development Ordinance update project",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-04-08",
+      "time": "18:00",
+      "title": "Board of Adjustment Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-5bece657360d4f3c846eee5a65e3b631.pdf",
+      "web_checked": true
+    },
+    "mm20260413boardofcommissionersregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-ccc861b4797c402ea3646d913f1e473f.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-ccc861b4797c402ea3646d913f1e473f.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260413boardofcommissionersregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ General use rezoning request and development agreement for 715 US HWY 70 East (PIN 9874490",
+          "context": "General use rezoning request and development agreement for 715 US HWY 70 East (PIN 9874490155); Assistive Living Neighborhood (ALN) to Multifamily (MF) - to be tabled (please see \u2018action requested\u2019 at the end of the abstract for more information)",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-04-13",
+      "time": "19:00",
+      "title": "Board of Commissioners Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-ccc861b4797c402ea3646d913f1e473f.pdf",
+      "web_checked": true
+    },
+    "mm20260415tourismdevelopmentauthorityregularmeetin": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-a3601ba8e64f475ab434a0c2bb0cf8ef.pdf",
+      "baseline": true,
+      "board": "Tourism Development Authority",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-a3601ba8e64f475ab434a0c2bb0cf8ef.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260415tourismdevelopmentauthorityregularmeetin",
+      "items": [],
+      "meeting_date": "2026-04-15",
+      "time": "17:30",
+      "title": "Tourism Development Authority Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-a3601ba8e64f475ab434a0c2bb0cf8ef.pdf",
+      "web_checked": true
+    },
+    "mm20260415treeboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-29f47edd9c61476a8f230d9e9ac322cc.pdf",
+      "baseline": true,
+      "board": "Tree Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-29f47edd9c61476a8f230d9e9ac322cc.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260415treeboardregularmeeting",
+      "items": [],
+      "meeting_date": "2026-04-15",
+      "time": "09:00",
+      "title": "Tree Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-29f47edd9c61476a8f230d9e9ac322cc.pdf",
+      "web_checked": true
+    },
+    "mm20260421parksandrecreationboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-987f513c0b644f98a1b7c2313cb5b572.pdf",
+      "baseline": true,
+      "board": "Parks and Recreation Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-987f513c0b644f98a1b7c2313cb5b572.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260421parksandrecreationboardregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Board of Commissioners Commissioner Robb English shared information about a rezoning reque",
+          "context": "Board of Commissioners Commissioner Robb English shared information about a rezoning request on Holiday Park Road, street acceptance in Elfin\u2019s Pond, traffic calming on Lakeshore Drive, and the annual report form the Chief of Police. He also shared information about the America250 celebration being ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Planning Board Hooper Schultz shared that the Planning Board at the joint public hearing r",
+          "context": "Planning Board Hooper Schultz shared that the Planning Board at the joint public hearing received rezoning requests for Holiday Park Road and Corbinton Commons",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "101 E. Orange St",
+          "case": "SP Kings Highway Park Master Plan: Review Draft Plan Board members received the final draft o",
+          "context": "Kings Highway Park Master Plan: Review Draft Plan Board members received the final draft of the Kings Highway Park Master Plan. 101 E. Orange St., PO Box 429, Hillsborough, NC 27278 919-732-1270 | www.hillsboroughnc.gov | @HillsboroughGov",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-04-21",
+      "time": "19:00",
+      "title": "Parks and Recreation Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-987f513c0b644f98a1b7c2313cb5b572.pdf",
+      "web_checked": true
+    },
+    "mm20260427boardofcommissionersworksession": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-c8f545e89ff545c0bc4b4544b4be273f.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-c8f545e89ff545c0bc4b4544b4be273f.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260427boardofcommissionersworksession",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Annexation interest letter for 2101 and 2109 NC 86 S",
+          "context": "Annexation interest letter for 2101 and 2109 NC 86 S",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Proposed zoning districts - Unified Development Ordinance rewrite project",
+          "context": "Proposed zoning districts - Unified Development Ordinance rewrite project",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-04-27",
+      "time": "19:00",
+      "title": "Board of Commissioners Work Session",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-c8f545e89ff545c0bc4b4544b4be273f.pdf",
+      "web_checked": true
+    },
+    "mm20260504tourismboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-e373b7b69a024e13afca6b4b66bb562c.pdf",
+      "baseline": true,
+      "board": "Tourism Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-e373b7b69a024e13afca6b4b66bb562c.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260504tourismboardregularmeeting",
+      "items": [],
+      "meeting_date": "2026-05-04",
+      "time": "17:30",
+      "title": "Tourism Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-e373b7b69a024e13afca6b4b66bb562c.pdf",
+      "web_checked": true
+    },
+    "mm20260506historicdistrictcommissionregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-bb6389ba23854881ae6a88156a8cab24.pdf",
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-bb6389ba23854881ae6a88156a8cab24.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260506historicdistrictcommissionregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Senner showed the site plan, saying they had tried to keep the structure clearly subordina",
+          "context": "Senner showed the site plan, saying they had tried to keep the structure clearly subordinate to the primary house on East Queen Street. He said they also tried to tuck the structure as far east as possible while preserving the existing trees. He said some smaller trees would have to be removed, but ",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-05-06",
+      "time": "18:30",
+      "title": "Historic District Commission Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-bb6389ba23854881ae6a88156a8cab24.pdf",
+      "web_checked": true
+    },
+    "mm20260511boardofcommissionersregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-8afc1128c5424f7aa06851284898e191.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-8afc1128c5424f7aa06851284898e191.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260511boardofcommissionersregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Motion: Vote: AF Ferguson moved to approve all items on the consent agenda. Hughes seconde",
+          "context": "Motion: Vote: AF Ferguson moved to approve all items on the consent agenda. Hughes seconded. 4-0. Nays: 0. In-depth discussion and topics Annexation interest letter for 2101 and 2109 NC 86 S D Senior Planner Molly Boyle prese",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ D encampments require hazmat contractors, not town staff. R The board tasked staff to expl",
+          "context": "D encampments require hazmat contractors, not town staff. R The board tasked staff to explore practical solutions, including lease-consistent signage, potential ordinance changes, and encampment clean-up protocols, and come back with suggestions. General use rezoning request and development agreem",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Data centers are not currently a defined land use in the Hillsborough Unified Development",
+          "context": "Data centers are not currently a defined land use in the Hillsborough Unified Development Ordinance. In general, uses that are not defined in the ordinance are not allowable in town, although case law suggests staff should utilize the regulations of a comparable use. Due to this, the town at minimum",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-05-11",
+      "time": "19:00",
+      "title": "Board of Commissioners Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-8afc1128c5424f7aa06851284898e191.pdf",
+      "web_checked": true
+    },
+    "mm20260513boardofadjustmentregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-7e29cd81aa724e0ab8fa27534ea2cecb.pdf",
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-7e29cd81aa724e0ab8fa27534ea2cecb.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260513boardofadjustmentregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Committee and staff reports King confirmed upcoming board member vacation schedules, notin",
+          "context": "Committee and staff reports King confirmed upcoming board member vacation schedules, noting that Chair Herrera had cancelled his plans for May and June. Chapple confirmed he will be away July and August. Member Rangi confirmed he will be away in July. King then gave the board a brief update on the s",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-05-13",
+      "time": "18:00",
+      "title": "Board of Adjustment Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-7e29cd81aa724e0ab8fa27534ea2cecb.pdf",
+      "web_checked": true
+    },
+    "mm20260518boardofcommissionersbudgetworkshoppublic": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-89ea6b0573dc40838ddcb5202c586add.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-89ea6b0573dc40838ddcb5202c586add.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260518boardofcommissionersbudgetworkshoppublic",
+      "items": [],
+      "meeting_date": "2026-05-18",
+      "time": "19:00",
+      "title": "Board of Commissioners Budget Workshop & Public Hearing",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-89ea6b0573dc40838ddcb5202c586add.pdf",
+      "web_checked": true
+    },
+    "mm20260519parksandrecreationboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-8edc615ce16a4f99a3f5617fe3842b26.pdf",
+      "baseline": true,
+      "board": "Parks and Recreation Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-8edc615ce16a4f99a3f5617fe3842b26.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260519parksandrecreationboardregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Board of Commissioners Commissioner Robb English shared information about a rezoning reque",
+          "context": "Board of Commissioners Commissioner Robb English shared information about a rezoning request on Holiday Park Road, street acceptance in Elfin\u2019s Pond, traffic calming on Lakeshore Drive, and the annual report form the Chief of Police. He also shared information about the America250 celebration being ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Planning Board Hooper Schultz shared that the Planning Board at the joint public hearing r",
+          "context": "Planning Board Hooper Schultz shared that the Planning Board at the joint public hearing received rezoning requests for Holiday Park Road and Corbinton Commons",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "101 E. Orange St",
+          "case": "SP Kings Highway Park Master Plan: Review Draft Plan Board members received the final draft o",
+          "context": "Kings Highway Park Master Plan: Review Draft Plan Board members received the final draft of the Kings Highway Park Master Plan. 101 E. Orange St., PO Box 429, Hillsborough, NC 27278 919-732-1270 | www.hillsboroughnc.gov | @HillsboroughGov",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-05-19",
+      "time": "19:00",
+      "title": "Parks and Recreation Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-8edc615ce16a4f99a3f5617fe3842b26.pdf",
+      "web_checked": true
+    },
+    "mm20260520tourismdevelopmentauthoritybudgetpublich": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-437115c445af4ace981d8f030d3d346e.pdf",
+      "baseline": true,
+      "board": "Tourism Development Authority",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-437115c445af4ace981d8f030d3d346e.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260520tourismdevelopmentauthoritybudgetpublich",
+      "items": [],
+      "meeting_date": "2026-05-20",
+      "time": "17:30",
+      "title": "Tourism Development Authority Budget Public Hearing Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-437115c445af4ace981d8f030d3d346e.pdf",
+      "web_checked": true
+    },
+    "mm20260520treeboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-4a0d44e63c904145a7af10a6700e7bc6.pdf",
+      "baseline": true,
+      "board": "Tree Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-4a0d44e63c904145a7af10a6700e7bc6.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260520treeboardregularmeeting",
+      "items": [],
+      "meeting_date": "2026-05-20",
+      "time": "09:00",
+      "title": "Tree Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-4a0d44e63c904145a7af10a6700e7bc6.pdf",
+      "web_checked": true
+    },
+    "mm20260521planningboardandboardofcommissionersjoin": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-271e3d1371ce4cb68c9912a99f870f0e.pdf",
+      "baseline": true,
+      "board": "Planning Board and Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-271e3d1371ce4cb68c9912a99f870f0e.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260521planningboardandboardofcommissionersjoin",
+      "items": [
+        {
+          "acres": null,
+          "address": "515 Meadowlands Drive",
+          "case": "REZ Rezoning request for property at 515 Meadowlands Drive (owner-initiated)",
+          "context": "Rezoning request for property at 515 Meadowlands Drive (owner-initiated)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text amendment to Unified Development Ordinance Section 2.5, Administration - Historic Dis",
+          "context": "Text amendment to Unified Development Ordinance Section 2.5, Administration - Historic District Commission (staff-initiated)",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-05-21",
+      "time": "19:00",
+      "title": "Planning Board and Board of Commissioners Joint Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-271e3d1371ce4cb68c9912a99f870f0e.pdf",
+      "web_checked": true
+    },
+    "mm20260527boardofcommissionersworksessionandbudget": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-010ac9061d25490dbc9b72e204d71b08.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-010ac9061d25490dbc9b72e204d71b08.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260527boardofcommissionersworksessionandbudget",
+      "items": [],
+      "meeting_date": "2026-05-27",
+      "time": "19:00",
+      "title": "Board of Commissioners Work Session and Budget Workshop",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-010ac9061d25490dbc9b72e204d71b08.pdf",
+      "web_checked": true
+    },
+    "mm20260601tourismboardbudgetpublichearingmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-26a89e675b694ffb896617073e60685b.pdf",
+      "baseline": true,
+      "board": "Tourism Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-26a89e675b694ffb896617073e60685b.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260601tourismboardbudgetpublichearingmeeting",
+      "items": [],
+      "meeting_date": "2026-06-01",
+      "time": "17:30",
+      "title": "Tourism Board Budget Public Hearing Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-26a89e675b694ffb896617073e60685b.pdf",
+      "web_checked": true
+    },
+    "mm20260608boardofcommissionersregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-3fc2f4c62919442ebb7a68036098e3f0.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-3fc2f4c62919442ebb7a68036098e3f0.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260608boardofcommissionersregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Ordinance Imposing a Temporary Moratoria on Development Approvals for Data Centers, Crypto",
+          "context": "Ordinance Imposing a Temporary Moratoria on Development Approvals for Data Centers, Cryptocurrency Mining Operations, and Any Use Associated with Data Center Processing Facilities within the Town of Hillsborough Planning and Economic Development Manager Shannan Campbell explained that the town's Uni",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-06-08",
+      "time": "19:00",
+      "title": "Board of Commissioners Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-3fc2f4c62919442ebb7a68036098e3f0.pdf",
+      "web_checked": true
+    },
+    "mm20260616parksandrecreationboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-b58d7ea341cf44c9b46d5a6942880ca4.pdf",
+      "baseline": true,
+      "board": "Parks and Recreation Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-b58d7ea341cf44c9b46d5a6942880ca4.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260616parksandrecreationboardregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Planning Board Staff shared the agenda for the Planning Board which includes a rezoning re",
+          "context": "Planning Board Staff shared the agenda for the Planning Board which includes a rezoning request on Meadowlands Drive and several text amendments for the Historic District Commission",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-06-16",
+      "time": "19:00",
+      "title": "Parks and Recreation Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-b58d7ea341cf44c9b46d5a6942880ca4.pdf",
+      "web_checked": true
+    },
+    "mm20260617treeboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-fd04efdd25f5438b9c8d5e7e6eb817b0.pdf",
+      "baseline": true,
+      "board": "Tree Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-fd04efdd25f5438b9c8d5e7e6eb817b0.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260617treeboardregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Unified Development Ordinance- Recommended Plant List",
+          "context": "Unified Development Ordinance- Recommended Plant List",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-06-17",
+      "time": "09:00",
+      "title": "Tree Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-fd04efdd25f5438b9c8d5e7e6eb817b0.pdf",
+      "web_checked": true
+    },
+    "mm20260622boardofcommissionersworksession": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-36caa332171b4152bb40fd7e4b873a9b.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-36caa332171b4152bb40fd7e4b873a9b.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260622boardofcommissionersworksession",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ General use rezoning request and development agreement for 715 US HWY 70 East; Assistive L",
+          "context": "General use rezoning request and development agreement for 715 US HWY 70 East; Assistive Living Neighborhood to Multifamily",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "515 Meadowlands Drive",
+          "case": "REZ Rezoning request for property at 515 Meadowlands Drive",
+          "context": "Rezoning request for property at 515 Meadowlands Drive",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text amendment to Unified Development Ordinance Section 2.5, Administration - Historic Dis",
+          "context": "Text amendment to Unified Development Ordinance Section 2.5, Administration - Historic District Commission (staff-initiated)",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-06-22",
+      "time": "19:00",
+      "title": "Board of Commissioners Work Session",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-36caa332171b4152bb40fd7e4b873a9b.pdf",
+      "web_checked": true
+    },
+    "mm20260624historicdistrictcommissionregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-b6224525bf3e4161a0c3d22c403f56ac.pdf",
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-b6224525bf3e4161a0c3d22c403f56ac.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260624historicdistrictcommissionregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP PHOTOGRAPHIC REFERENCES ARE LOCATED AND LABELED ON THE SITE PLAN TO DEMONSTRATE THE EXISTI",
+          "context": "PHOTOGRAPHIC REFERENCES ARE LOCATED AND LABELED ON THE SITE PLAN TO DEMONSTRATE THE EXISTING GRAVEL LOT, ACCESSIBLE PARKING, AND EXISTING, ABANDONED BRICK STRUCTURES ON THE EAST SIDE OF THE LOT. OVERLAY LEGEND 60 0 60 CLASSROOM BUILDINGS 1\" = 60'-0\" RAMPS & STAIRS",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-06-24",
+      "time": "18:30",
+      "title": "Historic District Commission Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-b6224525bf3e4161a0c3d22c403f56ac.pdf",
+      "web_checked": true
+    },
+    "mm20260805historicdistrictcommissionregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-5e9e43dbb9f841f787d3b2f69ade873b.pdf",
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-5e9e43dbb9f841f787d3b2f69ade873b.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260805historicdistrictcommissionregularmeeting",
+      "items": [],
+      "meeting_date": "2026-08-05",
+      "time": "18:30",
+      "title": "Historic District Commission Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-5e9e43dbb9f841f787d3b2f69ade873b.pdf",
+      "web_checked": true
+    },
+    "mm20260810boardofcommissionersregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-1f2e5a122ba44cb68bbd088d1c9c1002.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-1f2e5a122ba44cb68bbd088d1c9c1002.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260810boardofcommissionersregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": "515 Meadowlands Drive",
+          "case": "REZ Rezoning request for property at 515 Meadowlands Drive",
+          "context": "Rezoning request for property at 515 Meadowlands Drive",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ T General use rezoning request and development agreement for 715 US HWY 70 East; Assistive",
+          "context": "T General use rezoning request and development agreement for 715 US HWY 70 East; Assistive Living Neighborhood to Multifamily The planning and economic development manager presented a rezoning request and accompanying approved in the early 2000s. AF development agreeme",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text amendment to Unified Development Ordinance Section 2.5, Administration - Historic Dis",
+          "context": "Text amendment to Unified Development Ordinance Section 2.5, Administration - Historic District Commission (staff-initiated)",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-10",
+      "time": "19:00",
+      "title": "Board of Commissioners Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-1f2e5a122ba44cb68bbd088d1c9c1002.pdf",
+      "web_checked": true
+    },
+    "mm20260812tourismdevelopmentauthorityspecialmeetin": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-7f16994633ea4a8ba70c809cd35279e0.pdf",
+      "baseline": true,
+      "board": "Tourism Development Authority",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-7f16994633ea4a8ba70c809cd35279e0.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260812tourismdevelopmentauthorityspecialmeetin",
+      "items": [],
+      "meeting_date": "2026-08-12",
+      "time": "17:30",
+      "title": "Tourism Development Authority Special Meeting- Rescheduled",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-7f16994633ea4a8ba70c809cd35279e0.pdf",
+      "web_checked": true
+    },
+    "mm20260818parksandrecreationboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-600579db8b244890855bf8b2daa99ee2.pdf",
+      "baseline": true,
+      "board": "Parks and Recreation Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-600579db8b244890855bf8b2daa99ee2.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260818parksandrecreationboardregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Planning Board Member Hooper Schultz shared that the Planning Board was considering a rezo",
+          "context": "Planning Board Member Hooper Schultz shared that the Planning Board was considering a rezoning on Meadowlands Drive and text amendments to improve Historic District Commission processes",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-18",
+      "time": "19:00",
+      "title": "Parks and Recreation Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-600579db8b244890855bf8b2daa99ee2.pdf",
+      "web_checked": true
+    },
+    "mm20260819treeboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-aa05ece989024fd3a74e4e74396eda3e.pdf",
+      "baseline": true,
+      "board": "Tree Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-aa05ece989024fd3a74e4e74396eda3e.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260819treeboardregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Unified Development Ordinance- Recommended Plant List",
+          "context": "Unified Development Ordinance- Recommended Plant List",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-19",
+      "time": "09:00",
+      "title": "Tree Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-aa05ece989024fd3a74e4e74396eda3e.pdf",
+      "web_checked": true
+    },
+    "mm20260820planningboardandboardofcommissionersjoin": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-2770e38e9ba641ba807a43c3b3819e9a.pdf",
+      "baseline": true,
+      "board": "Planning Board and Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-2770e38e9ba641ba807a43c3b3819e9a.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260820planningboardandboardofcommissionersjoin",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Annexation and rezoning requests for 2101 & 2109 NC 86 S (applicant-initiated)",
+          "context": "Annexation and rezoning requests for 2101 & 2109 NC 86 S (applicant-initiated)",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-08-20",
+      "time": "19:00",
+      "title": "Planning Board and Board of Commissioners Joint Public Hearing",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-2770e38e9ba641ba807a43c3b3819e9a.pdf",
+      "web_checked": true
+    },
+    "mm20260824boardofcommissionersworksession": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-7426de74c6e34af09465ab4bd99d3e1d.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-7426de74c6e34af09465ab4bd99d3e1d.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260824boardofcommissionersworksession",
+      "items": [],
+      "meeting_date": "2026-08-24",
+      "time": "19:00",
+      "title": "Board of Commissioners Work Session",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-7426de74c6e34af09465ab4bd99d3e1d.pdf",
+      "web_checked": true
+    },
+    "mm20260831tourismboardspecialmeetingrescheduledand": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-ce8f46ccd3f74625bf423eed21b073a0.pdf",
+      "baseline": true,
+      "board": "Tourism Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-ce8f46ccd3f74625bf423eed21b073a0.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260831tourismboardspecialmeetingrescheduledand",
+      "items": [],
+      "meeting_date": "2026-08-31",
+      "time": "17:30",
+      "title": "Tourism Board Special Meeting (rescheduled and combined August/September meeting)",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-ce8f46ccd3f74625bf423eed21b073a0.pdf",
+      "web_checked": true
+    },
+    "mm20260902historicdistrictcommissionregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-0f659d6a0b75446ebc354141e45032a5.pdf",
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-0f659d6a0b75446ebc354141e45032a5.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260902historicdistrictcommissionregularmeeting",
+      "items": [],
+      "meeting_date": "2026-09-02",
+      "time": "18:30",
+      "title": "Historic District Commission Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-0f659d6a0b75446ebc354141e45032a5.pdf",
+      "web_checked": true
+    },
+    "mm20260914boardofcommissionersregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-abe9ac1836d54c1c9c219d496799dfb3.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-abe9ac1836d54c1c9c219d496799dfb3.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260914boardofcommissionersregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Regulatory and Land Use Reform - Reviewing development regulations and residential appeara",
+          "context": "Regulatory and Land Use Reform - Reviewing development regulations and residential appearance ordinances for excessive burden on low-income residents, incorporating housing affordability priorities into the ongoing Unified Development Ordinance rewrite, and examining how Historic District standards ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR NCLTA Copyright : THIS IS A COPYRIGHT FORM and any variances in the form provisions hereof",
+          "context": "NCLTA Copyright : THIS IS A COPYRIGHT FORM and any variances in the form provisions hereof must be specifically stated in the blank below and agreed to in writing by the Company. No modification of this Waiver, and no waiver of any of its terms or conditions, shall be effective unless made in writin",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-14",
+      "time": "19:00",
+      "title": "Board of Commissioners Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-abe9ac1836d54c1c9c219d496799dfb3.pdf",
+      "web_checked": true
+    },
+    "mm20260916treeboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-159f8026873345869ddda985e2f9e790.pdf",
+      "baseline": true,
+      "board": "Tree Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-159f8026873345869ddda985e2f9e790.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20260916treeboardregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Unified Development Ordinance- Recommended Plant List",
+          "context": "Unified Development Ordinance- Recommended Plant List",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-16",
+      "time": "09:00",
+      "title": "Tree Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-159f8026873345869ddda985e2f9e790.pdf",
+      "web_checked": true
+    },
+    "mm20260928canceledboardofcommissionersworksession": {
+      "baseline": true,
+      "board": "CANCELED: Board of Commissioners",
+      "canceled": true,
+      "first_seen": "2026-12-06",
+      "id": "mm20260928canceledboardofcommissionersworksession",
+      "items": [],
+      "meeting_date": "2026-09-28",
+      "time": "19:00",
+      "title": "CANCELED: Board of Commissioners Work Session",
+      "url": "https://hillsborough-nc.municodemeetings.com/",
+      "web_checked": true
+    },
+    "mm20261012boardofcommissionersregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-61ebb1ca0eef4eb28a870a6ddc2f435b.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-61ebb1ca0eef4eb28a870a6ddc2f435b.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261012boardofcommissionersregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Annexation and rezoning requests for 2101 and 2109 NC 86 S (applicant-initiated)",
+          "context": "Annexation and rezoning requests for 2101 and 2109 NC 86 S (applicant-initiated)",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-12",
+      "time": "19:00",
+      "title": "Board of Commissioners Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-61ebb1ca0eef4eb28a870a6ddc2f435b.pdf",
+      "web_checked": true
+    },
+    "mm20261012tourismboardregularmeetingrescheduled": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-7eccbb66dbc24bbeb2ba564739e7d9ea.pdf",
+      "baseline": true,
+      "board": "Tourism Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-7eccbb66dbc24bbeb2ba564739e7d9ea.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261012tourismboardregularmeetingrescheduled",
+      "items": [],
+      "meeting_date": "2026-10-12",
+      "time": "17:30",
+      "title": "Tourism Board Regular Meeting- Rescheduled",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-7eccbb66dbc24bbeb2ba564739e7d9ea.pdf",
+      "web_checked": true
+    },
+    "mm20261020parksandrecreationboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-30e152a88dd44f1ab8de85e6c9e9f733.pdf",
+      "baseline": true,
+      "board": "Parks and Recreation Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-30e152a88dd44f1ab8de85e6c9e9f733.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261020parksandrecreationboardregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Review Hillsborough Heights Park Master Plan and discuss updates",
+          "context": "Review Hillsborough Heights Park Master Plan and discuss updates",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-20",
+      "time": "19:00",
+      "title": "Parks and Recreation Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-30e152a88dd44f1ab8de85e6c9e9f733.pdf",
+      "web_checked": true
+    },
+    "mm20261021treeboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-e9dda1fb9a684300af5a20a387d2f305.pdf",
+      "baseline": true,
+      "board": "Tree Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-e9dda1fb9a684300af5a20a387d2f305.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261021treeboardregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Unified Development Ordinance- Recommended Plant List Update",
+          "context": "Unified Development Ordinance- Recommended Plant List Update",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-21",
+      "time": "09:00",
+      "title": "Tree Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-e9dda1fb9a684300af5a20a387d2f305.pdf",
+      "web_checked": true
+    },
+    "mm20261022boardofcommissionersgovernment101": {
+      "baseline": true,
+      "board": "Board of Commissioners Government 101",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-d6c88669e942433081b3491dde37c41f.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261022boardofcommissionersgovernment101",
+      "items": [],
+      "meeting_date": "2026-10-22",
+      "time": "18:15",
+      "title": "Board of Commissioners Government 101",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-d6c88669e942433081b3491dde37c41f.pdf",
+      "web_checked": true
+    },
+    "mm20261026canceledboardofcommissionersworksession": {
+      "baseline": true,
+      "board": "CANCELED: Board of Commissioners",
+      "canceled": true,
+      "first_seen": "2026-12-06",
+      "id": "mm20261026canceledboardofcommissionersworksession",
+      "items": [],
+      "meeting_date": "2026-10-26",
+      "time": "19:00",
+      "title": "CANCELED: Board of Commissioners Work Session",
+      "url": "https://hillsborough-nc.municodemeetings.com/",
+      "web_checked": true
+    },
+    "mm20261102tourismboardregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-b4192617d4c9434196ec011d6712a69a.pdf",
+      "baseline": true,
+      "board": "Tourism Board",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-b4192617d4c9434196ec011d6712a69a.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261102tourismboardregularmeeting",
+      "items": [],
+      "meeting_date": "2026-11-02",
+      "time": "17:30",
+      "title": "Tourism Board Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-b4192617d4c9434196ec011d6712a69a.pdf",
+      "web_checked": true
+    },
+    "mm20261104historicdistrictcommissionregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-29bfe2fd877e4497aaca56d91b74bcc0.pdf",
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-29bfe2fd877e4497aaca56d91b74bcc0.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261104historicdistrictcommissionregularmeeting",
+      "items": [],
+      "meeting_date": "2026-11-04",
+      "time": "18:30",
+      "title": "Historic District Commission Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-29bfe2fd877e4497aaca56d91b74bcc0.pdf",
+      "web_checked": true
+    },
+    "mm20261109boardofcommissionersregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-a58ee66f0f3d4461bf44164d3ee5cdd5.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-a58ee66f0f3d4461bf44164d3ee5cdd5.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261109boardofcommissionersregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Water and Sewer Extension Contract for Oakdale Subdivision",
+          "context": "Water and Sewer Extension Contract for Oakdale Subdivision",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-09",
+      "time": "19:00",
+      "title": "Board of Commissioners Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-a58ee66f0f3d4461bf44164d3ee5cdd5.pdf",
+      "web_checked": true
+    },
+    "mm20261118tourismdevelopmentauthorityregularmeetin": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-20a576d2bd7d41bcb66ecc246c4ba187.pdf",
+      "baseline": true,
+      "board": "Tourism Development Authority",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-20a576d2bd7d41bcb66ecc246c4ba187.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261118tourismdevelopmentauthorityregularmeetin",
+      "items": [],
+      "meeting_date": "2026-11-18",
+      "time": "17:30",
+      "title": "Tourism Development Authority Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-20a576d2bd7d41bcb66ecc246c4ba187.pdf",
+      "web_checked": true
+    },
+    "mm20261119planningboardandboardofcommissionersjoin": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-59f180081c2842a58672279b8d242f92.pdf",
+      "baseline": true,
+      "board": "Planning Board and Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-59f180081c2842a58672279b8d242f92.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261119planningboardandboardofcommissionersjoin",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Omnibus Text Amendment to UDO Sections 1, 3, 5, 6, and 9 (State law changes)",
+          "context": "Omnibus Text Amendment to UDO Sections 1, 3, 5, 6, and 9 (State law changes)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment to UDO Section 5.2.40, Use Standards - Public Utilities",
+          "context": "Text Amendment to UDO Section 5.2.40, Use Standards - Public Utilities",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-19",
+      "time": "19:00",
+      "title": "Planning Board and Board of Commissioners Joint Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-59f180081c2842a58672279b8d242f92.pdf",
+      "web_checked": true
+    },
+    "mm20261123boardofcommissionersworksession": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-39f8f381dd4a421e8ebd7b2e46ca1ad0.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-39f8f381dd4a421e8ebd7b2e46ca1ad0.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261123boardofcommissionersworksession",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Resolution to establish an annexation policy",
+          "context": "Resolution to establish an annexation policy",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-23",
+      "time": "19:00",
+      "title": "Board of Commissioners Work Session",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-39f8f381dd4a421e8ebd7b2e46ca1ad0.pdf",
+      "web_checked": true
+    },
+    "mm20261130boardofcommissionerstourismboardandtouri": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-358c0c4c4a194e3b934db04fe4f15a07.pdf",
+      "baseline": true,
+      "board": "Board of Commissioners, Tourism Board and Tourism Development Authority",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-358c0c4c4a194e3b934db04fe4f15a07.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261130boardofcommissionerstourismboardandtouri",
+      "items": [],
+      "meeting_date": "2026-11-30",
+      "time": "18:00",
+      "title": "Board of Commissioners, Tourism Board and Tourism Development Authority Joint Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-358c0c4c4a194e3b934db04fe4f15a07.pdf",
+      "web_checked": true
+    },
+    "mm20261209boardofadjustmentregularmeeting": {
+      "alt_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-dd94644d6dfe44eab9b75f669565b731.pdf",
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "file_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-dd94644d6dfe44eab9b75f669565b731.pdf",
+      "first_seen": "2026-12-06",
+      "id": "mm20261209boardofadjustmentregularmeeting",
+      "items": [
+        {
+          "acres": null,
+          "address": "216 Governor Burke Road",
+          "case": "SUP Case BA-04-2026: Holy Family Catholic Church - Special Use Permit Modification relative to",
+          "context": "Case BA-04-2026: Holy Family Catholic Church - Special Use Permit Modification relative to property at 216 Governor Burke Road (Orange County PIN 9865955127). The applicant is Civil Consultants, Inc. The property owner is Holy Family Catholic Parish of Hillsborough. The request is for a new church b",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-09",
+      "time": "18:00",
+      "title": "Board of Adjustment Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-dd94644d6dfe44eab9b75f669565b731.pdf",
+      "web_checked": true
+    },
+    "mm20261214boardofcommissionersregularmeeting": {
+      "baseline": true,
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "first_seen": "2026-12-06",
+      "id": "mm20261214boardofcommissionersregularmeeting",
+      "items": [],
+      "meeting_date": "2026-12-14",
+      "time": "19:00",
+      "title": "Board of Commissioners Regular Meeting",
+      "url": "https://hillsborough-nc.municodemeetings.com/",
+      "web_checked": true
+    }
+  },
+  "baseline": false,
+  "meetings": [
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2026-12-09",
+      "time": "18:00",
+      "title": "Board of Adjustment Regular Meeting",
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-dd94644d6dfe44eab9b75f669565b731.pdf"
+    },
+    {
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "date": "2026-12-14",
+      "time": "19:00",
+      "title": "Board of Commissioners Regular Meeting",
+      "url": "https://hillsborough-nc.municodemeetings.com/"
+    }
+  ]
+}

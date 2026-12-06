@@ -1,0 +1,678 @@
+{
+  "agendas": {
+    "lg2285": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "first_seen": "2026-12-06",
+      "id": "lg2285",
+      "items": [],
+      "meeting_date": "2026-10-03",
+      "time": "10:00",
+      "title": "Town Council 2026-10-03",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2285&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2337": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/9/2337_A_Town_Council_26-09-16_Council_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2337",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Land Use Management Ordinance (LUMO) Update RESPONSIBLE STAFF, TITLE, DEPARTMENT* Tas Lago",
+          "context": "Land Use Management Ordinance (LUMO) Update RESPONSIBLE STAFF, TITLE, DEPARTMENT* Tas Lagoo, Long-Range Planning Manager, Planning Department STAFF",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-16",
+      "time": "18:00",
+      "title": "Town Council 2026-09-16",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2337&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2338": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/10/2338_A_Town_Council_26-10-14_Council_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2338",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Parks and Recreation Comprehensive Master Plan Findings and Recommendations RESPONSIBLE ST",
+          "context": "Parks and Recreation Comprehensive Master Plan Findings and Recommendations RESPONSIBLE STAFF, TITLE, DEPARTMENT* Atuya Cornwell, Director, Parks and Recreation Department Nikiya Cherry, Assistant Director, Parks and Recreation Department Marcia Purvis, Principal Planner, Parks and Recreation Depart",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-14",
+      "time": "18:00",
+      "title": "Town Council 2026-10-14",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2338&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2342": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/9/2342_A_Town_Council_26-09-30_Information_Packet.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2342",
+      "items": [],
+      "meeting_date": "2026-09-30",
+      "time": null,
+      "title": "Town Council 2026-09-30",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2342&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2343": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/11/2343_A_Town_Council_26-11-30_Information_Packet.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2343",
+      "items": [],
+      "meeting_date": "2026-11-30",
+      "time": null,
+      "title": "Town Council 2026-11-30",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2343&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2354": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/9/2354_A_Town_Council_26-09-09_Council_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2354",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Land Use Management Ordinance (LUMO) Update RESPONSIBLE STAFF, TITLE, DEPARTMENT* Tas Lago",
+          "context": "Land Use Management Ordinance (LUMO) Update RESPONSIBLE STAFF, TITLE, DEPARTMENT* Tas Lagoo, Long-Range Planning Manager, Planning Department STAFF",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-09",
+      "time": "18:00",
+      "title": "Town Council 2026-09-09",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2354&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2355": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/9/2355_A_Town_Council_26-09-23_Council_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2355",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Land Use Management Ordinance (LUMO) Update RESPONSIBLE STAFF, TITLE, DEPARTMENT* Tas Lago",
+          "context": "Land Use Management Ordinance (LUMO) Update RESPONSIBLE STAFF, TITLE, DEPARTMENT* Tas Lagoo, Long-Range Planning Manager, Planning Department STAFF",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-23",
+      "time": "18:00",
+      "title": "Town Council 2026-09-23",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2355&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2356": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/10/2356_A_Town_Council_26-10-07_Council_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2356",
+      "items": [
+        {
+          "acres": null,
+          "address": "101 Weaver Dairy Road",
+          "case": "REZ Conditional Zoning Application for 101 Weaver Dairy Road Extension RESPONSIBLE STAFF, TITL",
+          "context": "Conditional Zoning Application for 101 Weaver Dairy Road Extension RESPONSIBLE STAFF, TITLE, DEPARTMENT Josh Mayo, Planner, Planning Department STAFF",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Special Use Permit Modification Application for The Cedars of Chapel Hill - Corner Condo A",
+          "context": "Special Use Permit Modification Application for The Cedars of Chapel Hill - Corner Condo Addition RESPONSIBLE STAFF, TITLE, DEPARTMENT Alex Halloway, Planner II, Planning Department STAFF",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Call a Hearing to Consider Adoption of an Updated Land Use Management Ordinance RESPONSIBL",
+          "context": "Call a Hearing to Consider Adoption of an Updated Land Use Management Ordinance RESPONSIBLE STAFF, TITLE, DEPARTMENT* Tas Lagoo, Long-Range Planning Manager, Planning Department STAFF",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-07",
+      "time": "18:00",
+      "title": "Town Council 2026-10-07",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2356&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2357": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/12/2357_A_Town_Council_26-12-09_Council_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2357",
+      "items": [
+        {
+          "acres": null,
+          "address": "701 Martin Luther King Jr. Blvd",
+          "case": "REZ Conditional Zoning Modification Application for 701 Martin Luther King Jr. Blvd. RESPONSIB",
+          "context": "Conditional Zoning Modification Application for 701 Martin Luther King Jr. Blvd. RESPONSIBLE STAFF, TITLE, DEPARTMENT* Alex Halloway, Planner II, Planning Department STAFF",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "742 Gimghoul Road",
+          "case": "REZ Conditional Zoning Modification Application for 742 Gimghoul Road RESPONSIBLE STAFF, TITLE",
+          "context": "Conditional Zoning Modification Application for 742 Gimghoul Road RESPONSIBLE STAFF, TITLE, DEPARTMENT* Charnika Harrell, Senior Planner, Planning Department STAFF",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-09",
+      "time": "18:00",
+      "title": "Town Council 2026-12-09",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2357&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2358": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/10/2358_A_Town_Council_26-10-21_Council_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2358",
+      "items": [
+        {
+          "acres": null,
+          "address": "1651 Old Lystra Road",
+          "case": "REZ Conditional Zoning Application for 1651 Old Lystra Road RESPONSIBLE STAFF, TITLE, DEPARTME",
+          "context": "Conditional Zoning Application for 1651 Old Lystra Road RESPONSIBLE STAFF, TITLE, DEPARTMENT Josh Mayo, Planner, Planning Department STAFF",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Public Hearing on Updated Land Use Management Ordinance RESPONSIBLE STAFF, TITLE, DEPARTME",
+          "context": "Public Hearing on Updated Land Use Management Ordinance RESPONSIBLE STAFF, TITLE, DEPARTMENT* Tas Lagoo, Long-Range Planning Manager, Planning Department STAFF",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-21",
+      "time": "18:00",
+      "title": "Town Council 2026-10-21",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2358&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2359": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/11/2359_A_Town_Council_26-11-18_Council_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2359",
+      "items": [
+        {
+          "acres": null,
+          "address": "306 W. Franklin Street",
+          "case": "REZ Conditional Zoning Application for 306 W. Franklin Street RESPONSIBLE STAFF, TITLE, DEPART",
+          "context": "Conditional Zoning Application for 306 W. Franklin Street RESPONSIBLE STAFF, TITLE, DEPARTMENT* Charnika Harrell, Senior Planner, Planning Department STAFF",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Public Hearing on Updated Land Use Management Ordinance RESPONSIBLE STAFF, TITLE, DEPARTME",
+          "context": "Public Hearing on Updated Land Use Management Ordinance RESPONSIBLE STAFF, TITLE, DEPARTMENT* Tas Lagoo, Long-Range Planning Manager, Planning Department STAFF",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-18",
+      "time": "18:00",
+      "title": "Town Council 2026-11-18",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2359&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2370": {
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/9/2370_A_Historic_District_Commission_26-09-08_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2370",
+      "items": [],
+      "meeting_date": "2026-09-08",
+      "time": "18:30",
+      "title": "Historic District Commission 2026-09-08",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2370&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2371": {
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/10/2371_A_Historic_District_Commission_26-10-13_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2371",
+      "items": [],
+      "meeting_date": "2026-10-13",
+      "time": "18:30",
+      "title": "Historic District Commission 2026-10-13",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2371&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2372": {
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/11/2372_A_Historic_District_Commission_26-11-10_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2372",
+      "items": [],
+      "meeting_date": "2026-11-10",
+      "time": "18:30",
+      "title": "Historic District Commission 2026-11-10",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2372&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2373": {
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/12/2373_A_Historic_District_Commission_26-12-08_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2373",
+      "items": [],
+      "meeting_date": "2026-12-08",
+      "time": "18:30",
+      "title": "Historic District Commission 2026-12-08",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2373&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2391": {
+      "baseline": true,
+      "board": "Planning Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/8/2391_A_Planning_Commission_26-08-18_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2391",
+      "items": [],
+      "meeting_date": "2026-08-18",
+      "time": "18:00",
+      "title": "Planning Commission 2026-08-18",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2391&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2392": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/9/2392_A_Board_of_Adjustment_26-09-03_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2392",
+      "items": [
+        {
+          "acres": null,
+          "address": "219 Glenhill Lane",
+          "case": "VAR Dimensional Variance: 219 Glenhill Lane [26-0276]",
+          "context": "Dimensional Variance: 219 Glenhill Lane [26-0276]",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-03",
+      "time": "18:30",
+      "title": "Board of Adjustment 2026-09-03",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2392&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2393": {
+      "baseline": true,
+      "board": "Planning Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/9/2393_A_Planning_Commission_26-09-15_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2393",
+      "items": [],
+      "meeting_date": "2026-09-15",
+      "time": "18:00",
+      "title": "Planning Commission 2026-09-15",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2393&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2394": {
+      "baseline": true,
+      "board": "Planning Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/10/2394_A_Planning_Commission_26-10-06_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2394",
+      "items": [],
+      "meeting_date": "2026-10-06",
+      "time": "18:00",
+      "title": "Planning Commission 2026-10-06",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2394&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2395": {
+      "baseline": true,
+      "board": "Planning Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/10/2395_A_Planning_Commission_26-10-20_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2395",
+      "items": [],
+      "meeting_date": "2026-10-20",
+      "time": "18:00",
+      "title": "Planning Commission 2026-10-20",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2395&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2397": {
+      "baseline": true,
+      "board": "Planning Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/12/2397_A_Planning_Commission_26-12-01_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2397",
+      "items": [
+        {
+          "acres": null,
+          "address": "120 North Street",
+          "case": "REZ Conditional Rezoning: 120 North Street [26-0427]",
+          "context": "Conditional Rezoning: 120 North Street [26-0427]",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-01",
+      "time": "18:00",
+      "title": "Planning Commission 2026-12-01",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2397&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2405": {
+      "baseline": true,
+      "board": "Community Design Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/8/2405_A_Community_Design_Commission_26-08-25_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2405",
+      "items": [],
+      "meeting_date": "2026-08-25",
+      "time": "17:30",
+      "title": "Community Design Commission 2026-08-25",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2405&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2406": {
+      "baseline": true,
+      "board": "Community Design Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/9/2406_A_Community_Design_Commission_26-09-22_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2406",
+      "items": [],
+      "meeting_date": "2026-09-22",
+      "time": "17:30",
+      "title": "Community Design Commission 2026-09-22",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2406&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2407": {
+      "baseline": true,
+      "board": "Community Design Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/10/2407_A_Community_Design_Commission_26-10-27_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2407",
+      "items": [],
+      "meeting_date": "2026-10-27",
+      "time": "17:30",
+      "title": "Community Design Commission 2026-10-27",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2407&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2408": {
+      "baseline": true,
+      "board": "Community Design Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/11/2408_A_Community_Design_Commission_26-11-19_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2408",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Whataburger-UPlace Final Plans [26-0414]",
+          "context": "Whataburger-UPlace Final Plans [26-0414]",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-19",
+      "time": "17:30",
+      "title": "Community Design Commission 2026-11-19",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2408&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2420": {
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/8/2420_A_Historic_District_Commission_26-08-11_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2420",
+      "items": [],
+      "meeting_date": "2026-08-11",
+      "time": "18:30",
+      "title": "Historic District Commission 2026-08-11",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2420&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2426": {
+      "baseline": true,
+      "board": "Planning Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/9/2426_A_Planning_Commission_26-09-01_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2426",
+      "items": [],
+      "meeting_date": "2026-09-01",
+      "time": "18:00",
+      "title": "Planning Commission 2026-09-01",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2426&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2427": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "first_seen": "2026-12-06",
+      "id": "lg2427",
+      "items": [],
+      "meeting_date": "2026-09-15",
+      "time": "18:00",
+      "title": "Town Council 2026-09-15",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2427&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2428": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/10/2428_A_Board_of_Adjustment_26-10-01_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2428",
+      "items": [
+        {
+          "acres": null,
+          "address": "739 Gimghoul Road",
+          "case": "VAR Dimensional Variance: 739 Gimghoul Road [26-0321]",
+          "context": "Dimensional Variance: 739 Gimghoul Road [26-0321]",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "219 Glenhill Lane",
+          "case": "VAR Dimensional Variance: Glenhill Lane [26-0320] http://www.townofchapelhill.org Page 1 of 3",
+          "context": "Dimensional Variance: Glenhill Lane [26-0320] http://www.townofchapelhill.org Page 1 of 3 Printed on 9/25/2026 Board of Adjustment Meeting Agenda October 1, 2026",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-01",
+      "time": "18:30",
+      "title": "Board of Adjustment 2026-10-01",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2428&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2433": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "first_seen": "2026-12-06",
+      "id": "lg2433",
+      "items": [],
+      "meeting_date": "2026-10-20",
+      "time": "18:00",
+      "title": "Town Council 2026-10-20",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2433&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2435": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/10/2435_A_Town_Council_26-10-28_Council_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2435",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Discussion on Updated Land Use Management Ordinance RESPONSIBLE STAFF, TITLE, DEPARTMENT*",
+          "context": "Discussion on Updated Land Use Management Ordinance RESPONSIBLE STAFF, TITLE, DEPARTMENT* Tas Lagoo, Long-Range Planning Manager, Planning Department STAFF",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-28",
+      "time": "18:00",
+      "title": "Town Council 2026-10-28",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2435&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2437": {
+      "baseline": true,
+      "board": "Historic District Commission",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/10/2437_A_Historic_District_Commission_26-10-30_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2437",
+      "items": [],
+      "meeting_date": "2026-10-30",
+      "time": "11:30",
+      "title": "Historic District Commission 2026-10-30",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2437&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2441": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/11/2441_A_Board_of_Adjustment_26-11-05_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2441",
+      "items": [
+        {
+          "acres": null,
+          "address": "513 Red Bud Road",
+          "case": "VAR Dimensional Variance: 513 Red Bud Road [26-0392]",
+          "context": "Dimensional Variance: 513 Red Bud Road [26-0392]",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "739 Gimghoul Road",
+          "case": "VAR Dimensional Variance: 739 Gimghoul Road [26-0389] http://www.townofchapelhill.org Page 1 o",
+          "context": "Dimensional Variance: 739 Gimghoul Road [26-0389] http://www.townofchapelhill.org Page 1 of 2 Printed on 11/4/2026 Board of Adjustment Meeting Agenda November 5, 2026",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-05",
+      "time": "18:30",
+      "title": "Board of Adjustment 2026-11-05",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2441&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2443": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "first_seen": "2026-12-06",
+      "id": "lg2443",
+      "items": [],
+      "meeting_date": "2026-09-27",
+      "time": "09:00",
+      "title": "Town Council 2026-09-27",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2443&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    },
+    "lg2444": {
+      "baseline": true,
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "file_url": "https://chapelhill.legistar1.com/chapelhill/meetings/2026/12/2444_A_Board_of_Adjustment_26-12-03_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg2444",
+      "items": [
+        {
+          "acres": null,
+          "address": "513 Red Bud Road",
+          "case": "VAR 513 Red Bud Road - Variance Decision [26-0425] http://www.townofchapelhill.org Page 1 of 2",
+          "context": "513 Red Bud Road - Variance Decision [26-0425] http://www.townofchapelhill.org Page 1 of 2 Printed on 12/1/2026 Board of Adjustment Meeting Agenda December 3, 2026",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-03",
+      "time": "18:30",
+      "title": "Board of Adjustment 2026-12-03",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2444&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188",
+      "web_checked": true
+    }
+  },
+  "baseline": false,
+  "meetings": [
+    {
+      "board": "Historic District Commission",
+      "canceled": false,
+      "date": "2026-12-08",
+      "time": "18:30",
+      "title": "Historic District Commission",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2373&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2026-12-09",
+      "time": "18:00",
+      "title": "Town Council",
+      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2357&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188"
+    }
+  ]
+}
