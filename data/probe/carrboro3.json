@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://gis.carrboronc.gov/server/rest/services/SP/CurrentDevelopmentsSP/MapServer/10/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=4&f=json",
+    "status": 200,
+    "final_url": "https://gis.carrboronc.gov/server/rest/services/SP/CurrentDevelopmentsSP/MapServer/10/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=4&f=json",
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 3419,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [
+      "ge\",\"EnergovID\":\"Piper Project ID\",\"ExistZone\":\"Existing Zoning\",\"ProposeZone\":\"Proposed Zoning\",\"URL\":\"More Information\"},\"fields\":[{\"name\":\"OBJECTID\",\"type\":\"esriFieldTypeOID\",\"alias\":\"OBJECTID\"},{\"name\":\"InReport\",\"type\":\"esriFieldTypeSmallInteger\",\"alias\":\"Include\"},{\"name\":\"DevelopmentName\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project Name\",\"length\":100},{\"name\":\"ProjDesc\",\"type\":\"esriFieldTypeS",
+      "\"ProposeZone\":\"Proposed Zoning\",\"URL\":\"More Information\"},\"fields\":[{\"name\":\"OBJECTID\",\"type\":\"esriFieldTypeOID\",\"alias\":\"OBJECTID\"},{\"name\":\"InReport\",\"type\":\"esriFieldTypeSmallInteger\",\"alias\":\"Include\"},{\"name\":\"DevelopmentName\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project Name\",\"length\":100},{\"name\":\"ProjDesc\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project Description\",\"length\":255},{\"name\":\"CRMZ\"",
+      "ECTID\",\"type\":\"esriFieldTypeOID\",\"alias\":\"OBJECTID\"},{\"name\":\"InReport\",\"type\":\"esriFieldTypeSmallInteger\",\"alias\":\"Include\"},{\"name\":\"DevelopmentName\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project Name\",\"length\":100},{\"name\":\"ProjDesc\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project Description\",\"length\":255},{\"name\":\"CRMZ\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project Type\",\"length\":1},{\"name\":\"CRMZSt"
+    ],
+    "scripts": [],
+    "iframes": [],
+    "service_names": [],
+    "json_head": "{\"displayFieldName\":\"DevelopmentName\",\"fieldAliases\":{\"OBJECTID\":\"OBJECTID\",\"InReport\":\"Include\",\"DevelopmentName\":\"Project Name\",\"ProjDesc\":\"Project Description\",\"CRMZ\":\"Project Type\",\"CRMZStatus\":\"Project Status\",\"DevAddress\":\"Original Address\",\"PIN_1\":\"Original PINs\",\"LotAcre\":\"Acreage\",\"EnergovID\":\"Piper Project ID\",\"ExistZone\":\"Existing Zoning\",\"ProposeZone\":\"Proposed Zoning\",\"URL\":\"More Information\"},\"fields\":[{\"name\":\"OBJECTID\",\"type\":\"esriFieldTypeOID\",\"alias\":\"OBJECTID\"},{\"name\":\"InReport\",\"type\":\"esriFieldTypeSmallInteger\",\"alias\":\"Include\"},{\"name\":\"DevelopmentName\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project Name\",\"length\":100},{\"name\":\"ProjDesc\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project Description\",\"length\":255},{\"name\":\"CRMZ\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project Type\",\"length\":1},{\"name\":\"CRMZStatus\",\"type\":\"esriFieldTypeString\",\"alias\":\"Project Status\",\"length\":1},{\"name\":\"DevAddress\",\"type\":\"esriFieldTypeString\",\"alias\":\"Original Address\",\"length\":100},{\"name\":\"PIN_1\",\"type\":\"esriFieldTypeString\",\"alias\":\"Original PINs\",\"length\":100},{\"name\":\"LotAcre\",\"type\":\"esriFieldTypeDouble\",\"alias\":\"Acreage\"},{\"name\":\"EnergovID\",\"type\":\"esriFieldTypeString\",\"alias\":\"Piper Project ID\",\"length\":50},{\"name\":\"ExistZone\",\"type\":\"esriFieldTypeString\",\"alias\":\"Existing Zoning\",\"length\":10},{\"name\":\"ProposeZone\",\"type\":\"esriFieldTypeString\",\"alias\":\"Proposed Zoning\",\"length\":10},{\"name\":\"URL\",\"type\":\"esriFieldTypeString\",\"alias\":\"More Information\",\"length\":200}],\"features\":[{\"attributes\":{\"OBJECTID\":1,\"InReport\":1,\"DevelopmentName\":\"1716 Smith Level Road\",\"ProjDesc\":\"2850 sq ft office building in the B5 zoning district on Smith Level Road.\",\"CRMZ\":\"C\",\"CRMZStatus\":\"P\",\"DevAddress\":\"1716 Smith Level Rd\",\"PIN_1\":\"9776595932\",\"LotAcre\":1.15,\"EnergovID\":\"PR-000035-2021\",\"ExistZone\":\"B5\",\"ProposeZone\":null,\"URL\":\"https://piper.carrboronc.gov/EnerGov_Prod/SelfService#/project/66267489-df7c-491f-98f5-809d2c6f5297\"}},{\"attributes\":{\"OBJECTID\":2,\"InReport\":1,\"DevelopmentName\":\"1307 West Main Street\",\"ProjDesc\":\"Map amendment to rezone 1.16 acres from B3 to R2CZ to construct a 5-story building with 34 residential units.\",\"CRMZ\":\"Z\",\"CRMZStatus\":\"P\",\"DevAddress\":\"1307 W. Main St.\",\"PIN_1\":\"9778286664\",\"LotAcre\":1.16,\"EnergovID\":\"PR-000040-2024\",\"ExistZone\":\"B3\",\"ProposeZone\":\"CZ\",\"URL\":\"https://piper.carrboronc.gov/EnerGov_Prod/SelfService#/project/a51182e0-acff-4ee2-b449-ec389ffb6ba0\"}},{\"attributes\":{\"OBJECTID\":3,\"InReport\":1,\"DevelopmentName\":\"Newbury\",\"ProjDesc\":\"Map amendment to rezone a 9.7 acre site from R20 to R3CZ to construct a residential Architecturally Integrated Subdivision (AIS)\",\"CRMZ\":\"Z\",\"CRMZStatus\":\"P\",\"DevAddress\":\"820 Homestead Rd, 904 Homestead Rd, and 310 Lucas Ln\",\"PIN_1\":\"9779276844\",\"LotAcre\":9.7,\"EnergovID\":\"PR-000041-2024\",\"ExistZone\":\"R20\",\"ProposeZone\":\"CZ\",\"URL\":\"https://piper.carrboronc.gov/EnerGov_Prod/SelfService#/project/ef276740-f50b-45fe-ac57-217d4c9e145b\"}},{\"attributes\":{\"OBJECTID\":4,\"InReport\":1,\"Develop"
+  },
+  {
+    "url": "https://gis.carrboronc.gov/server/rest/services/SP/CurrentDevelopmentsSP/MapServer/10/query?where=1%3D1&returnCountOnly=true&f=json",
+    "status": 200,
+    "final_url": "https://gis.carrboronc.gov/server/rest/services/SP/CurrentDevelopmentsSP/MapServer/10/query?where=1%3D1&returnCountOnly=true&f=json",
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 12,
+    "title": null,
+    "links": [],
+    "agenda_file_links": 0,
+    "item_ids": [],
+    "snippets": [],
+    "scripts": [],
+    "iframes": [],
+    "service_names": [],
+    "json_head": "{\"count\":13}"
+  }
+]
