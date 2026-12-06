@@ -1,0 +1,171 @@
+{
+  "agendas": {
+    "lg1586": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://legistar.granicus.com/carrboro/meetings/2026/9/1586_A_Town_Council_26-09-15_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg1586",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ 26-092 Request to Set Two Legislative Public Hearings for the Habitat for Humanity Develop",
+          "context": "26-092 Request to Set Two Legislative Public Hearings for the Habitat for Humanity Development Proposal on Rogers Road: Rezoning to HR-CC-CZ and Associated Land Use Ordinance Text Amendments PURPOSE AND",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA 26-086 Unified Development Ordinance (UDO) Rewrite - Verbal Update PURPOSE AND",
+          "context": "26-086 Unified Development Ordinance (UDO) Rewrite - Verbal Update PURPOSE AND",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-09-15",
+      "time": "18:00",
+      "title": "Town Council 2026-09-15",
+      "url": "https://carrboro.legistar.com/MeetingDetail.aspx?LEGID=1586&GID=283&G=5A48DE21-7B8E-49B5-AB4B-08EAC524B704",
+      "web_checked": true
+    },
+    "lg1587": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://legistar.granicus.com/carrboro/meetings/2026/10/1587_A_Town_Council_26-10-06_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg1587",
+      "items": [],
+      "meeting_date": "2026-10-06",
+      "time": "18:00",
+      "title": "Town Council 2026-10-06",
+      "url": "https://carrboro.legistar.com/MeetingDetail.aspx?LEGID=1587&GID=283&G=5A48DE21-7B8E-49B5-AB4B-08EAC524B704",
+      "web_checked": true
+    },
+    "lg1588": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://legistar.granicus.com/carrboro/meetings/2026/10/1588_A_Town_Council_26-10-20_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg1588",
+      "items": [
+        {
+          "acres": null,
+          "address": "8717 Rogers Road",
+          "case": "REZ 26-099 Legislative Public Hearings to Consider the Habitat for Humanity Multifamily Develo",
+          "context": "26-099 Legislative Public Hearings to Consider the Habitat for Humanity Multifamily Development: Rezoning to HR-CC-CZ and associated Text Amendments PURPOSE AND",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Consistency Resolution for the map amendment (",
+          "context": "Consistency Resolution for the map amendment (",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Draft ordinance for the map amendment and associated conditions (Attachment B-2) Town of C",
+          "context": "Draft ordinance for the map amendment and associated conditions (Attachment B-2) Town of Carrboro Page 4 Printed on 10/20/2026 Town Council Meeting Agenda October 20, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "400 Shelton Street",
+          "case": "SUP 26-102 Resolution Setting a Quasi-Judicial Public Hearing for a Special Use Permit-A (SUP",
+          "context": "26-102 Resolution Setting a Quasi-Judicial Public Hearing for a Special Use Permit-A (SUP-A) for Carrboro Elementary School, Located at 400 Shelton Street, on November 10, 2026 PURPOSE AND",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA 26-103 New Unified Development Ordinance (UDO) Project Update PURPOSE AND",
+          "context": "26-103 New Unified Development Ordinance (UDO) Project Update PURPOSE AND",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Consistency Resolution for the text amendment (",
+          "context": "Consistency Resolution for the text amendment (",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Draft ordinance for the text amendment (",
+          "context": "Draft ordinance for the text amendment (",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-10-20",
+      "time": "18:00",
+      "title": "Town Council 2026-10-20",
+      "url": "https://carrboro.legistar.com/MeetingDetail.aspx?LEGID=1588&GID=283&G=5A48DE21-7B8E-49B5-AB4B-08EAC524B704",
+      "web_checked": true
+    },
+    "lg1589": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://legistar.granicus.com/carrboro/meetings/2026/11/1589_A_Town_Council_26-11-10_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg1589",
+      "items": [
+        {
+          "acres": null,
+          "address": "400 Shelton Street",
+          "case": "SUP 26-114 Quasi-Judicial Public Hearing for a Special Use Permit-A (SUP-A) for Carrboro Eleme",
+          "context": "26-114 Quasi-Judicial Public Hearing for a Special Use Permit-A (SUP-A) for Carrboro Elementary School, Located at 400 Shelton Street PURPOSE AND",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA 26-109 Request to Set a Legislative Public Hearing on Text Amendments to the Land Use Ordi",
+          "context": "26-109 Request to Set a Legislative Public Hearing on Text Amendments to the Land Use Ordinance Related to Tourist Homes/Short-Term Rentals PURPOSE AND",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-11-10",
+      "time": "18:00",
+      "title": "Town Council 2026-11-10",
+      "url": "https://carrboro.legistar.com/MeetingDetail.aspx?LEGID=1589&GID=283&G=5A48DE21-7B8E-49B5-AB4B-08EAC524B704",
+      "web_checked": true
+    },
+    "lg1590": {
+      "baseline": true,
+      "board": "Town Council",
+      "canceled": false,
+      "file_url": "https://legistar.granicus.com/carrboro/meetings/2026/12/1590_A_Town_Council_26-12-01_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-06",
+      "id": "lg1590",
+      "items": [
+        {
+          "acres": null,
+          "address": "603 Jones Ferry Road",
+          "case": "SUP 26-125 Resolution Setting a Quasi-Judicial Public Hearing for a Special Use Permit-A (SUP",
+          "context": "26-125 Resolution Setting a Quasi-Judicial Public Hearing for a Special Use Permit-A (SUP-A) for a Mixed Use Project at 603 Jones Ferry Road, on January 19, 2027 PURPOSE AND",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "405 East Main Street",
+          "case": "SUP 26-126 Resolution Setting a Quasi-Judicial Public Hearing for a Special Use Permit-A (SUP",
+          "context": "26-126 Resolution Setting a Quasi-Judicial Public Hearing for a Special Use Permit-A (SUP-A) for Nightlight Bar & Club at 405 East Main Street, on January 19, 2027 PURPOSE AND",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-01",
+      "time": "18:00",
+      "title": "Town Council 2026-12-01",
+      "url": "https://carrboro.legistar.com/MeetingDetail.aspx?LEGID=1590&GID=283&G=5A48DE21-7B8E-49B5-AB4B-08EAC524B704",
+      "web_checked": true
+    }
+  },
+  "baseline": false,
+  "meetings": []
+}
