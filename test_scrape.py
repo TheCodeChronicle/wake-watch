@@ -825,6 +825,23 @@ class Municode(unittest.TestCase):
         self.assertTrue(ls[1]["alt_url"].endswith("MEET-Packet-dd94.pdf"))
         self.assertEqual([m["date"] for m in municode.upcoming(ls, date(2026, 12, 10))], ["2026-12-14"])
 
+class TitleItems(unittest.TestCase):
+    TEXT = ("1. Call to order\n2. Approval of the minutes\n"
+            "3. Public Hearing: Conditional Zoning Application - 1200 Smith Level Road - 12.5 acres Recommendation: approve\n"
+            "4. Concept Plan Review: Aydan Court Apartments\n5. Consent Agenda\n6. Request for a Variance at 12 Main Street\n")
+
+    def test_title_items(self):
+        scrape.TITLE_ITEMS = True
+        try:
+            items = scrape.extract_items(self.TEXT)
+        finally:
+            scrape.TITLE_ITEMS = False
+        cases = {i["case"].split(" ")[0] for i in items}
+        self.assertEqual(cases, {"REZ", "SP", "VAR"})
+        rez = [i for i in items if i["case"].startswith("REZ")][0]
+        self.assertEqual((rez["address"], rez["acres"]), ("1200 Smith Level Road", "12.5"))
+        self.assertEqual(scrape.extract_items(self.TEXT), [])
+
 class BoardBook(unittest.TestCase):
     PAGE = ('<div>December 1, 2026</div><div>Call to Order - Town Council Meeting December 1, 2026</div><div>Meeting Type: Regular</div>'
             '<a href="/Public/Agenda/3901?meeting=780093">Agenda</a>'

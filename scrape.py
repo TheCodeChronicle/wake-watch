@@ -173,6 +173,45 @@ def norm(text):
 IGNORE_CASES = None  # per-town regex of case-like labels that are not real cases (set by run_town)
 
 
+TITLE_ITEMS = False  # per-town: also list development items identified by title (set by run_town)
+TITLE_KINDS = [  # (regex on the item title, case prefix)
+    (re.compile(r"(?i)\b(?:conditional\s+(?:zoning|rezoning|district)|re-?zoning|zoning\s+map\s+amendment|map\s+amendment|zoning\s+atlas)"), "REZ"),
+    (re.compile(r"(?i)\bannex"), "ANX"),
+    (re.compile(r"(?i)\bspecial\s+use\s+permit"), "SUP"),
+    (re.compile(r"(?i)\bconditional\s+use"), "CUP"),
+    (re.compile(r"(?i)\b(?:text\s+amendment|land\s+use\s+management\s+ordinance|unified\s+development\s+ordinance)"), "TCA"),
+    (re.compile(r"(?i)\b(?:subdivision|preliminary\s+plat|final\s+plat)"), "SUB"),
+    (re.compile(r"(?i)\b(?:site\s+plan|concept\s+plan|development\s+plan|master\s+plan|major\s+modification|planned\s+development|final\s+plans?)"), "SP"),
+    (re.compile(r"(?i)\bvariance"), "VAR"),
+]
+TITLE_SKIP = re.compile(r"(?i)^(?:call to order|adjourn|approval of (?:the )?(?:agenda|minutes)|minutes|consent|public comment|announcements|closed session)")
+
+
+def title_items(text):
+    """Development items named only by their agenda title (towns that publish no case numbers).
+    The case id is a prefix plus the cleaned title, so the same item matches across meetings."""
+    text = norm(text)
+    marks = list(ITEM_RE.finditer(text))
+    out = {}
+    for n, m in enumerate(marks):
+        end = marks[n + 1].start() if n + 1 < len(marks) else len(text)
+        body = " ".join(text[m.end():min(end, m.end() + 420)].split())
+        title = re.split(r"(?i)\s(?:recommendation|attachments?|background|staff report|presenter|action requested)\b", body)[0].strip(" -:.")
+        if len(title) < 12 or TITLE_SKIP.match(title):
+            continue
+        for rx, prefix in TITLE_KINDS:
+            if rx.search(title):
+                short = re.sub(r"\s+", " ", title)[:90].rstrip(" ,;-:")
+                case = f"{prefix} {short}"
+                if case not in out:
+                    a = ADDR_RE.search(body)
+                    ac = ACRES_RE.search(body)
+                    out[case] = {"case": case, "address": a.group(0).rstrip(".") if a else None,
+                                 "acres": ac.group(1) if ac else None, "pins": [], "context": title[:300]}
+                break
+    return list(out.values())
+
+
 def extract_items(text):
     """Find case numbers in agenda text, with address/acreage when nearby."""
     text = norm(text)
@@ -220,6 +259,10 @@ def extract_items(text):
             for pin in PIN_RE.findall(part):
                 if pin not in item["pins"]:
                     item["pins"].append(pin)
+    if TITLE_ITEMS:
+        for t in title_items(text):
+            if not any(t["case"] == k or (k in t["context"]) for k in items):
+                items.setdefault(t["case"], t)
     return sorted(items.values(), key=lambda i: i["case"])
 
 
@@ -581,7 +624,8 @@ def run_town(slug, today):
             print(f"opencities: {len(listings)} agenda packets")
         except Exception as e:
             print(f"! opencities failed: {e}", file=sys.stderr)
-    global IGNORE_CASES
+    global IGNORE_CASES, TITLE_ITEMS
+    TITLE_ITEMS = bool(town.get("title_items"))
     IGNORE_CASES = re.compile(town["ignore_cases"]) if town.get("ignore_cases") else None
     new = update(state, listings, today)
     state["baseline"] = False
