@@ -174,6 +174,7 @@ def norm(text):
 IGNORE_CASES = None  # per-town regex of case-like labels that are not real cases (set by run_town)
 
 
+TITLE_ITEM_RE = re.compile(r"(?m)^\s*(?:\d{1,2}[.)]|[A-Za-z][.)]|[•\-–])\s+")
 TITLE_ITEMS = False  # per-town: also list development items identified by title (set by run_town)
 TITLE_KINDS = [  # (regex on the item title, case prefix)
     (re.compile(r"(?i)\b(?:conditional\s+(?:zoning|rezoning|district)|re-?zoning|zoning\s+map\s+amendment|map\s+amendment|zoning\s+atlas)"), "REZ"),
@@ -192,7 +193,7 @@ def title_items(text):
     """Development items named only by their agenda title (towns that publish no case numbers).
     The case id is a prefix plus the cleaned title, so the same item matches across meetings."""
     text = norm(text)
-    marks = list(ITEM_RE.finditer(text))
+    marks = list(TITLE_ITEM_RE.finditer(text))
     out = {}
     for n, m in enumerate(marks):
         end = marks[n + 1].start() if n + 1 < len(marks) else len(text)
@@ -462,7 +463,7 @@ def update(state, listings, today, fetch_fn=fetch, text_fn=pdf_text):
     for a in listings:
         old = state["agendas"].get(a["id"])
         # an agenda read before with no cases gets one retry through its web page
-        recheck = bool(old and not old.get("items") and a.get("alt_url") and not old.get("web_checked"))
+        recheck = bool(old and not old.get("items") and ((a.get("alt_url") and not old.get("web_checked")) or (TITLE_ITEMS and not old.get("ti"))))
         if old and not recheck:
             continue
         if len(new) >= MAX_PDFS_PER_RUN:
@@ -492,6 +493,7 @@ def update(state, listings, today, fetch_fn=fetch, text_fn=pdf_text):
         a["first_seen"] = old["first_seen"] if old else today.isoformat()
         a["baseline"] = old["baseline"] if old else first_run  # initial import never shows a "new" badge
         a["web_checked"] = True
+        a["ti"] = TITLE_ITEMS
         state["agendas"][a["id"]] = a
         new.append(a)
     return new
@@ -626,7 +628,7 @@ def run_town(slug, today):
         except Exception as e:
             print(f"! opencities failed: {e}", file=sys.stderr)
     global IGNORE_CASES, TITLE_ITEMS
-    TITLE_ITEMS = bool(town.get("title_items"))
+    TITLE_ITEMS = town.get("title_items", True)
     IGNORE_CASES = re.compile(town["ignore_cases"]) if town.get("ignore_cases") else None
     new = update(state, listings, today)
     state["baseline"] = False

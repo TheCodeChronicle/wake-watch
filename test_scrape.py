@@ -843,6 +843,14 @@ class TitleItems(unittest.TestCase):
         self.assertEqual((rez["address"], rez["acres"]), ("1200 Smith Level Road", "12.5"))
         self.assertEqual(scrape.extract_items(self.TEXT), [])
 
+    def test_lettered_items(self):
+        scrape.TITLE_ITEMS = True
+        try:
+            items = scrape.extract_items("6. Public Hearings\n     a) LEGISLATIVE: Barry Stanley, Petitioner - Request voluntary\n        annexation for parcel # 08014015B, located at 308 W Wellons St.\n7. New Business\n   b) Discuss plans for Parks\n")
+        finally:
+            scrape.TITLE_ITEMS = False
+        self.assertEqual([i["case"].split(" ")[0] for i in items], ["ANX"])
+
 class Carrboro(unittest.TestCase):
     def test_projects(self):
         def f(i, n, ty, st, d=None):
