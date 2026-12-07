@@ -7,6 +7,7 @@
       "id": "plapril102023agendacondensed1pdf",
       "items": [],
       "meeting_date": "2023-04-10",
+      "ti": true,
       "title": "Town Council 2023-04-10",
       "url": "https://townofkenly.com/wp-content/uploads/2023/03/April-10-2023-Agenda-CONDENSED-1.pdf",
       "web_checked": true
@@ -16,8 +17,24 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "plapril142025condensedagendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "102 Hershey Drive",
+          "case": "REZ Rezoning-Achraf Saber -- Ordinance 2025-04-01 Rezoning from B-3 to B-2 to allow for vehicl",
+          "context": "Rezoning-Achraf Saber -- Ordinance 2025-04-01 Rezoning from B-3 to B-2 to allow for vehicle repairs (102 Hershey Drive Kenly NC, 27542)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Special Use Permit- Don Kei Meight Land Trust (313C S Gardner, Kenly NC 27542)",
+          "context": "Special Use Permit- Don Kei Meight Land Trust (313C S Gardner, Kenly NC 27542)",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-04-14",
+      "ti": true,
       "title": "Town Council 2025-04-14",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/April-14-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -27,8 +44,17 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "plapril82024agendacondensedpdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Shield Republic LLC request for Voluntary Annexation",
+          "context": "Shield Republic LLC request for Voluntary Annexation",
+          "pins": []
+        }
+      ],
       "meeting_date": "2024-04-08",
+      "ti": true,
       "title": "Town Council 2024-04-08",
       "url": "https://townofkenly.com/wp-content/uploads/2024/08/April-8-2024-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -38,8 +64,17 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "plaugust112025condensedagendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Special Use Permit- Quasi-Judicial-Don Kei Meight Land Trust - Joshua Craig (313 S. Gardne",
+          "context": "Special Use Permit- Quasi-Judicial-Don Kei Meight Land Trust - Joshua Craig (313 S. Gardner, Kenly NC 27542)",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-08-11",
+      "ti": true,
       "title": "Town Council 2025-08-11",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/August-11-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -51,6 +86,7 @@
       "id": "plaugust122024agendacondensedpdf",
       "items": [],
       "meeting_date": "2024-08-12",
+      "ti": true,
       "title": "Town Council 2024-08-12",
       "url": "https://townofkenly.com/wp-content/uploads/2024/08/August-12-2024-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -62,6 +98,7 @@
       "id": "plaugust142023agendacondensed1pdf",
       "items": [],
       "meeting_date": "2023-08-14",
+      "ti": true,
       "title": "Town Council 2023-08-14",
       "url": "https://townofkenly.com/wp-content/uploads/2023/08/August-14-2023-Agenda-CONDENSED-1.pdf",
       "web_checked": true
@@ -73,6 +110,7 @@
       "id": "plaugust302022agendapdf",
       "items": [],
       "meeting_date": "2022-08-30",
+      "ti": true,
       "title": "Town Council 2022-08-30",
       "url": "https://townofkenly.com/wp-content/uploads/2022/08/August-30-2022-Agenda.pdf",
       "web_checked": true
@@ -84,6 +122,7 @@
       "id": "plaugust82022councilagendaoptpdf",
       "items": [],
       "meeting_date": "2022-08-08",
+      "ti": true,
       "title": "Town Council 2022-08-08",
       "url": "https://townofkenly.com/wp-content/uploads/2022/08/August-8-2022-Council-Agenda-opt.pdf",
       "web_checked": true
@@ -95,6 +134,7 @@
       "id": "pldecember112023agendacondensedpdf",
       "items": [],
       "meeting_date": "2023-12-11",
+      "ti": true,
       "title": "Town Council 2023-12-11",
       "url": "https://townofkenly.com/wp-content/uploads/2024/01/December-11-2023-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -104,8 +144,17 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "pldecember122022agendacondensedpdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "416 S. Gardner Avenue",
+          "case": "SUP Special Use Permit -416 S. Gardner Avenue - Quasi-Judicial",
+          "context": "Special Use Permit -416 S. Gardner Avenue - Quasi-Judicial",
+          "pins": []
+        }
+      ],
       "meeting_date": "2022-12-12",
+      "ti": true,
       "title": "Town Council 2022-12-12",
       "url": "https://townofkenly.com/wp-content/uploads/2022/12/December-12-2022-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -117,6 +166,7 @@
       "id": "pldecember82025condensedagendapdf",
       "items": [],
       "meeting_date": "2025-12-08",
+      "ti": true,
       "title": "Town Council 2025-12-08",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/December-8-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -126,8 +176,17 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "plfebruary102025condensedagendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "648 Scott Road",
+          "case": "SUP Special Use Permit- Kimberly Tripp (648 Scott Road, Kenly NC 27542)",
+          "context": "Special Use Permit- Kimberly Tripp (648 Scott Road, Kenly NC 27542)",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-02-10",
+      "ti": true,
       "title": "Town Council 2025-02-10",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/February-10-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -139,6 +198,7 @@
       "id": "plfebruary132023agendacondensedpdf",
       "items": [],
       "meeting_date": "2023-02-13",
+      "ti": true,
       "title": "Town Council 2023-02-13",
       "url": "https://townofkenly.com/wp-content/uploads/2023/02/February-13-2023-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -150,6 +210,7 @@
       "id": "plfebruary92026condensedagendapdf",
       "items": [],
       "meeting_date": "2026-02-09",
+      "ti": true,
       "title": "Town Council 2026-02-09",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/February-9-2026-Condensed-Agenda.pdf",
       "web_checked": true
@@ -159,8 +220,31 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "pljanuary132025condensedagendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Annexation & Rezoning- Clara James Properties LLC Resolution #2025-01; Ordinances 2025-01",
+          "context": "Annexation & Rezoning- Clara James Properties LLC Resolution #2025-01; Ordinances 2025-01-01 & 2025-02",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Cottonfield Phase II-Dees Construction LLC. The purpose of the hearing is to solicit publi",
+          "context": "Cottonfield Phase II-Dees Construction LLC. The purpose of the hearing is to solicit public input regarding the proposed major subdivision,",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Special Use Permit- Sheila Hooks (Hickory Crossroads Road)",
+          "context": "Special Use Permit- Sheila Hooks (Hickory Crossroads Road)",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-01-13",
+      "ti": true,
       "title": "Town Council 2025-01-13",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/January-13-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -172,6 +256,7 @@
       "id": "pljanuary82024agendacondensedpdf",
       "items": [],
       "meeting_date": "2024-01-08",
+      "ti": true,
       "title": "Town Council 2024-01-08",
       "url": "https://townofkenly.com/wp-content/uploads/2024/01/January-8-2024-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -181,8 +266,17 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "pljanuary92023agendacondensedpdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "416 S. Gardner Avenue",
+          "case": "SUP Special Use Permit -416 S. Gardner Avenue - Quasi-Judicial",
+          "context": "Special Use Permit -416 S. Gardner Avenue - Quasi-Judicial",
+          "pins": []
+        }
+      ],
       "meeting_date": "2023-01-09",
+      "ti": true,
       "title": "Town Council 2023-01-09",
       "url": "https://townofkenly.com/wp-content/uploads/2023/01/January-9-2023-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -194,6 +288,7 @@
       "id": "pljuly102023agendacondensedpdf",
       "items": [],
       "meeting_date": "2023-07-10",
+      "ti": true,
       "title": "Town Council 2023-07-10",
       "url": "https://townofkenly.com/wp-content/uploads/2023/07/July-10-2023-Agenda-CONDENSED-.pdf",
       "web_checked": true
@@ -205,6 +300,7 @@
       "id": "pljuly142025condensedagendapdf",
       "items": [],
       "meeting_date": "2025-07-14",
+      "ti": true,
       "title": "Town Council 2025-07-14",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/July-14-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -216,6 +312,7 @@
       "id": "pljuly82024agendacondensedpdf",
       "items": [],
       "meeting_date": "2024-07-08",
+      "ti": true,
       "title": "Town Council 2024-07-08",
       "url": "https://townofkenly.com/wp-content/uploads/2024/08/July-8-2024-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -227,6 +324,7 @@
       "id": "pljune102024agendafinalpdf",
       "items": [],
       "meeting_date": "2024-06-10",
+      "ti": true,
       "title": "Town Council 2024-06-10",
       "url": "https://townofkenly.com/wp-content/uploads/2024/08/June-10-2024-Agenda-FINAL-.pdf",
       "web_checked": true
@@ -238,6 +336,7 @@
       "id": "pljune122023agendacondensedpdf",
       "items": [],
       "meeting_date": "2023-06-12",
+      "ti": true,
       "title": "Town Council 2023-06-12",
       "url": "https://townofkenly.com/wp-content/uploads/2023/07/June-12-2023-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -247,8 +346,17 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "pljune92025condensedagendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Special Use Permit- Don Kei Meight Land Trust (313 S. Gardner, Kenly NC 27542)",
+          "context": "Special Use Permit- Don Kei Meight Land Trust (313 S. Gardner, Kenly NC 27542)",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-06-09",
+      "ti": true,
       "title": "Town Council 2025-06-09",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/June-9-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -260,6 +368,7 @@
       "id": "plmarch102025condensedagendapdf",
       "items": [],
       "meeting_date": "2025-03-10",
+      "ti": true,
       "title": "Town Council 2025-03-10",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/March-10-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -271,6 +380,7 @@
       "id": "plmarch112024agendacondensedpdf",
       "items": [],
       "meeting_date": "2024-03-11",
+      "ti": true,
       "title": "Town Council 2024-03-11",
       "url": "https://townofkenly.com/wp-content/uploads/2024/08/March-11-2024-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -280,8 +390,24 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "plmarch132023agendacondensed1pdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "300 S College Avenue",
+          "case": "SUP Special Use Permit -300 S College Avenue - Quasi-Judicial",
+          "context": "Special Use Permit -300 S College Avenue - Quasi-Judicial",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment - Code of Ordinance",
+          "context": "Text Amendment - Code of Ordinance",
+          "pins": []
+        }
+      ],
       "meeting_date": "2023-03-13",
+      "ti": true,
       "title": "Town Council 2023-03-13",
       "url": "https://townofkenly.com/wp-content/uploads/2023/03/March-13-2023-Agenda-CONDENSED-1.pdf",
       "web_checked": true
@@ -293,6 +419,7 @@
       "id": "plmay122025condensedagendapdf",
       "items": [],
       "meeting_date": "2025-05-12",
+      "ti": true,
       "title": "Town Council 2025-05-12",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/May12-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -304,6 +431,7 @@
       "id": "plmay132024agendacondensedpdf",
       "items": [],
       "meeting_date": "2024-05-13",
+      "ti": true,
       "title": "Town Council 2024-05-13",
       "url": "https://townofkenly.com/wp-content/uploads/2024/08/May-13-2024-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -313,8 +441,17 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "plnovember102025condensedagendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA PUBLIC HEARINGS Text Amendment - UNIFIED DEVELOPMENT ORDINANCE",
+          "context": "PUBLIC HEARINGS Text Amendment - UNIFIED DEVELOPMENT ORDINANCE",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-11-10",
+      "ti": true,
       "title": "Town Council 2025-11-10",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/November-10-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -326,6 +463,7 @@
       "id": "plnovember132023agendacondensed1pdf",
       "items": [],
       "meeting_date": "2023-11-13",
+      "ti": true,
       "title": "Town Council 2023-11-13",
       "url": "https://townofkenly.com/wp-content/uploads/2023/11/November-13-2023-Agenda-CONDENSED-1.pdf",
       "web_checked": true
@@ -335,8 +473,24 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "plnovember142022finalagendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Rezoning - B-2 to R-6",
+          "context": "Rezoning - B-2 to R-6",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Ordinance - Text Amendment - Code of Ordinance: 156.202 & 156.304",
+          "context": "Ordinance - Text Amendment - Code of Ordinance: 156.202 & 156.304",
+          "pins": []
+        }
+      ],
       "meeting_date": "2022-11-14",
+      "ti": true,
       "title": "Town Council 2022-11-14",
       "url": "https://townofkenly.com/wp-content/uploads/2022/11/November-14-2022-FINAL-AGENDA.pdf",
       "web_checked": true
@@ -346,8 +500,38 @@
       "board": "Town Council",
       "first_seen": "2026-12-05",
       "id": "ploctober102022finalagendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Rezoning - B-2 to R-6",
+          "context": "Rezoning - B-2 to R-6",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Rezoning - R-20 & R-6 to R6",
+          "context": "Rezoning - R-20 & R-6 to R6",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ The Kenly Town Council adopts this Ordinance approving the rezoning of Parcel #03Q03034Y f",
+          "context": "The Kenly Town Council adopts this Ordinance approving the rezoning of Parcel #03Q03034Y from B-2 to R-6",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment - Code of Ordinance",
+          "context": "Text Amendment - Code of Ordinance",
+          "pins": []
+        }
+      ],
       "meeting_date": "2022-10-10",
+      "ti": true,
       "title": "Town Council 2022-10-10",
       "url": "https://townofkenly.com/wp-content/uploads/2022/10/October-10-2022-FINAL-Agenda.pdf",
       "web_checked": true
@@ -359,6 +543,7 @@
       "id": "ploctober92023agendacondensedpdf",
       "items": [],
       "meeting_date": "2023-10-09",
+      "ti": true,
       "title": "Town Council 2023-10-09",
       "url": "https://townofkenly.com/wp-content/uploads/2023/10/October-9-2023-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -370,6 +555,7 @@
       "id": "plseptember112023agendacondensedpdf",
       "items": [],
       "meeting_date": "2023-09-11",
+      "ti": true,
       "title": "Town Council 2023-09-11",
       "url": "https://townofkenly.com/wp-content/uploads/2023/09/September-11-2023-Agenda-CONDENSED.pdf",
       "web_checked": true
@@ -381,6 +567,7 @@
       "id": "plseptember122022finalagendacompressedpdf",
       "items": [],
       "meeting_date": "2022-09-12",
+      "ti": true,
       "title": "Town Council 2022-09-12",
       "url": "https://townofkenly.com/wp-content/uploads/2022/09/September-12-2022-FINAL-Agenda-compressed.pdf",
       "web_checked": true
@@ -392,6 +579,7 @@
       "id": "plseptember62022agendapdf",
       "items": [],
       "meeting_date": "2022-09-06",
+      "ti": true,
       "title": "Town Council 2022-09-06",
       "url": "https://townofkenly.com/wp-content/uploads/2022/09/September-6-2022-Agenda.pdf",
       "web_checked": true
@@ -403,6 +591,7 @@
       "id": "plseptember82025condensedagendapdf",
       "items": [],
       "meeting_date": "2025-09-08",
+      "ti": true,
       "title": "Town Council 2025-09-08",
       "url": "https://townofkenly.com/wp-content/uploads/2026/02/September-8-2025-Condensed-Agenda.pdf",
       "web_checked": true
@@ -414,6 +603,7 @@
       "id": "plseptember92024agendadraftpdf",
       "items": [],
       "meeting_date": "2024-09-09",
+      "ti": true,
       "title": "Town Council 2024-09-09",
       "url": "https://townofkenly.com/wp-content/uploads/2024/09/September-9-2024-Agenda-DRAFT-.pdf",
       "web_checked": true

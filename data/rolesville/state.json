@@ -9,6 +9,7 @@
       "id": "cc100",
       "items": [],
       "meeting_date": "2026-10-26",
+      "ti": true,
       "title": "Planning Board Meeting",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/100/files/agenda/3062",
       "web_checked": true
@@ -22,6 +23,7 @@
       "id": "cc101",
       "items": [],
       "meeting_date": "2026-11-16",
+      "ti": true,
       "title": "Planning Board Meeting",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/101/files/agenda/4077",
       "web_checked": true
@@ -56,6 +58,7 @@
       "id": "cc27",
       "items": [],
       "meeting_date": "2026-09-15",
+      "ti": true,
       "title": "September 15, 2026",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/27/files/agenda/3033",
       "web_checked": true
@@ -69,6 +72,7 @@
       "id": "cc36",
       "items": [],
       "meeting_date": "2026-10-20",
+      "ti": true,
       "title": "October 20, 2026",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/36/files/agenda/3058",
       "web_checked": true
@@ -82,6 +86,7 @@
       "id": "cc37",
       "items": [],
       "meeting_date": "2026-11-05",
+      "ti": true,
       "title": "November 5, 2026",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/37/files/agenda/3067",
       "web_checked": true
@@ -116,6 +121,7 @@
       "id": "cc50",
       "items": [],
       "meeting_date": "2026-11-17",
+      "ti": true,
       "title": "November 17, 2026",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/50/files/agenda/3081",
       "web_checked": true
@@ -169,8 +175,17 @@
       "file_url": "https://rolesvillenc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2068,plainText=false)",
       "first_seen": "2026-12-04",
       "id": "cc98",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment TA-26-0010 - LDO Section 6.8., Building Design",
+          "context": "Text Amendment TA-26-0010 - LDO Section 6.8., Building Design",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-08-24",
+      "ti": true,
       "title": "Planning Board Meeting",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/98/files/agenda/2068",
       "web_checked": true
@@ -184,6 +199,7 @@
       "id": "cc99",
       "items": [],
       "meeting_date": "2026-09-28",
+      "ti": true,
       "title": "Planning Board Meeting",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/99/files/agenda/3036",
       "web_checked": true

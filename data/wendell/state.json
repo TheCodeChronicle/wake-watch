@@ -47,6 +47,7 @@
       "id": "wd175",
       "items": [],
       "meeting_date": "2026-07-14",
+      "ti": true,
       "title": "Board of Commissioners 2026-07-14",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=175",
       "web_checked": true
@@ -79,6 +80,7 @@
       "id": "wd177",
       "items": [],
       "meeting_date": "2026-08-18",
+      "ti": true,
       "title": "Downtown Development Committee 2026-08-18",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=177",
       "web_checked": true
@@ -109,6 +111,7 @@
       "id": "wd179",
       "items": [],
       "meeting_date": "2026-08-27",
+      "ti": true,
       "title": "Downtown Development Committee 2026-08-27",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=179",
       "web_checked": true
@@ -120,6 +123,7 @@
       "id": "wd180",
       "items": [],
       "meeting_date": "2026-09-09",
+      "ti": true,
       "title": "Appearance Commission 2026-09-09",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=180",
       "web_checked": true
@@ -131,6 +135,7 @@
       "id": "wd181",
       "items": [],
       "meeting_date": "2026-09-15",
+      "ti": true,
       "title": "Board of Commissioners 2026-09-15",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=181",
       "web_checked": true
@@ -140,8 +145,24 @@
       "board": "Planning Board",
       "first_seen": "2026-12-03",
       "id": "wd182",
-      "items": [],
+      "items": [
+        {
+          "acres": "2.82",
+          "address": null,
+          "case": "CD 25-01",
+          "context": "CD25-01 : A Request to Rezone Approximately +/- 2.82 Acres from Wake County Residential 30 (WC-R30) to Town of Wendell Neighborhood Center Conditional District (NC-CD) to Construct a Child Daycare",
+          "pins": []
+        },
+        {
+          "acres": "2.82",
+          "address": null,
+          "case": "REZ NEW BUSINESS 3.a CD25-01: A Request to Rezone Approximately +/- 2.82 Acres from Wake Count",
+          "context": "NEW BUSINESS 3.a CD25-01: A Request to Rezone Approximately +/- 2.82 Acres from Wake County Residential 30 (WC-R30) to Town of Wendell Neighborhood Center Conditional District (NC-CD) to Construct a Child Daycare Staff Contact: Stacy Griffin Assistant Planning Director sgriffin@townofwendellnc.gov 3",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-09-16",
+      "ti": true,
       "title": "Planning Board 2026-09-16",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=182",
       "web_checked": true
@@ -153,6 +174,7 @@
       "id": "wd183",
       "items": [],
       "meeting_date": "2026-09-29",
+      "ti": true,
       "title": "Board of Commissioners 2026-09-29",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=183",
       "web_checked": true
@@ -164,6 +186,7 @@
       "id": "wd184",
       "items": [],
       "meeting_date": "2026-09-29",
+      "ti": true,
       "title": "Board of Commissioners 2026-09-29",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=184",
       "web_checked": true
@@ -173,8 +196,24 @@
       "board": "Planning Board",
       "first_seen": "2026-12-03",
       "id": "wd185",
-      "items": [],
+      "items": [
+        {
+          "acres": "6.25",
+          "address": null,
+          "case": "CD 25-02",
+          "context": "CD25-02 - A Request to Rezone Approximately +/- 6.25 Acres from Rural Agricultural (RA) to Neighborhood Center Conditional District (NC-CD) to Create Jake May Mixed- Use Development Phase 2 Staf",
+          "pins": []
+        },
+        {
+          "acres": "6.25",
+          "address": null,
+          "case": "REZ NEW BUSINESS 3.a CD25-02 - A Request to Rezone Approximately +/- 6.25 Acres from Rural Agr",
+          "context": "NEW BUSINESS 3.a CD25-02 - A Request to Rezone Approximately +/- 6.25 Acres from Rural Agricultural (RA) to Neighborhood Center Conditional District (NC-CD) to Create Jake May Mixed- Use Development Phase 2 Staff Contact: Bryan Coates Planning Director bcoates@townofwendellnc.gov",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-09-30",
+      "ti": true,
       "title": "Planning Board 2026-09-30",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=185",
       "web_checked": true
@@ -218,8 +257,24 @@
       "board": "Planning Board",
       "first_seen": "2026-12-03",
       "id": "wd187",
-      "items": [],
+      "items": [
+        {
+          "acres": "29",
+          "address": null,
+          "case": "CD 26-04",
+          "context": "CD26-04 : A Request to Rezone Approximately +/- .29 Acres from Neighborhood Center (NC) to Neighborhood Center Conditional District (NC-CD) to Open a Hair Salon in an Existing Building. Staff Con",
+          "pins": []
+        },
+        {
+          "acres": "29",
+          "address": null,
+          "case": "REZ NEW BUSINESS 4.a Town of Wendell Draft Greenway Plan Staff Contact: Kevin McCarthy Planner",
+          "context": "NEW BUSINESS 4.a Town of Wendell Draft Greenway Plan Staff Contact: Kevin McCarthy Planner III kmccarthy@townofwendellnc.gov 4.b CD26-04: A Request to Rezone Approximately +/- .29 Acres from Neighborhood Center (NC) to Neighborhood Center Conditional District (NC-CD) to Open a Hair Salon in an Exist",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-11-23",
+      "ti": true,
       "title": "Planning Board 2026-11-23",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=187",
       "web_checked": true
@@ -229,8 +284,24 @@
       "board": "Planning Board",
       "first_seen": "2026-12-03",
       "id": "wd188",
-      "items": [],
+      "items": [
+        {
+          "acres": "46.05",
+          "address": null,
+          "case": "CD 25-07",
+          "context": "CD25-07 - A Request to Rezone Approximately +/- 46.05 Acres from Wake County Residential-40 (R-40) and Rural Agricultural (RA) Zoning Districts to Residential 7 Conditional District (R7-CD) to Create",
+          "pins": []
+        },
+        {
+          "acres": "46.05",
+          "address": null,
+          "case": "REZ NEW BUSINESS 3.a CD25-07 - A Request to Rezone Approximately +/- 46.05 Acres from Wake Cou",
+          "context": "NEW BUSINESS 3.a CD25-07 - A Request to Rezone Approximately +/- 46.05 Acres from Wake County Residential-40 (R-40) and Rural Agricultural (RA) Zoning Districts to Residential 7 Conditional District (R7-CD) to Create Canopy Residential Community Staff Contact: Bryan Coates Planning Director bcoates@",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-11-23",
+      "ti": true,
       "title": "Planning Board 2026-11-23",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=188",
       "web_checked": true

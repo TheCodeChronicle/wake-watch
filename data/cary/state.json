@@ -7,8 +7,31 @@
       "file_url": "https://carync.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2848",
       "first_seen": "2026-12-03",
       "id": "iq6048",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Exhibit B - Development Plan Application",
+          "context": "Exhibit B - Development Plan Application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Exhibit C - Cary Collision Development Plan",
+          "context": "Exhibit C - Cary Collision Development Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Exhibit D - Special Use Permit Application",
+          "context": "Exhibit D - Special Use Permit Application",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-09-14",
+      "ti": true,
       "title": "Zoning Board of Adjustment 2026-09-14",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6048",
       "web_checked": true
@@ -22,6 +45,7 @@
       "id": "iq6049",
       "items": [],
       "meeting_date": "2026-10-05",
+      "ti": true,
       "title": "Zoning Board of Adjustment 2026-10-05",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6049",
       "web_checked": true
@@ -35,6 +59,7 @@
       "id": "iq6050",
       "items": [],
       "meeting_date": "2026-11-02",
+      "ti": true,
       "title": "Zoning Board of Adjustment 2026-11-02",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6050",
       "web_checked": true
@@ -46,8 +71,59 @@
       "file_url": "https://carync.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2903",
       "first_seen": "2026-12-03",
       "id": "iq6051",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Exhibit B - Development Plan Application",
+          "context": "Exhibit B - Development Plan Application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Exhibit C - Development Plan",
+          "context": "Exhibit C - Development Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Exhibit C - Maple Ave Development Plan",
+          "context": "Exhibit C - Maple Ave Development Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Exhibit E - Development Plan Application Justification Statement",
+          "context": "Exhibit E - Development Plan Application Justification Statement",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Exhibit F - Development Plan Justification Statements",
+          "context": "Exhibit F - Development Plan Justification Statements",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Exhibit F - Special Use Permit Application",
+          "context": "Exhibit F - Special Use Permit Application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Exhibit G - Special Use Permit Application Justification Statement",
+          "context": "Exhibit G - Special Use Permit Application Justification Statement",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-12-07",
+      "ti": true,
       "title": "Zoning Board of Adjustment 2026-12-07",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6051",
       "web_checked": true
@@ -108,6 +184,7 @@
       "id": "iq6063",
       "items": [],
       "meeting_date": "2026-12-14",
+      "ti": true,
       "title": "Planning and Zoning Board 2026-12-14",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6063",
       "web_checked": true
@@ -121,6 +198,7 @@
       "id": "iq6213",
       "items": [],
       "meeting_date": "2026-08-27",
+      "ti": true,
       "title": "Town Council 2026-08-27",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6213",
       "web_checked": true
@@ -154,6 +232,7 @@
       "id": "iq6215",
       "items": [],
       "meeting_date": "2026-09-10",
+      "ti": true,
       "title": "Town Council 2026-09-10",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6215",
       "web_checked": true
@@ -187,6 +266,7 @@
       "id": "iq6217",
       "items": [],
       "meeting_date": "2026-09-22",
+      "ti": true,
       "title": "Town Council 2026-09-22",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6217",
       "web_checked": true
@@ -220,6 +300,7 @@
       "id": "iq6219",
       "items": [],
       "meeting_date": "2026-10-08",
+      "ti": true,
       "title": "Town Council 2026-10-08",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6219",
       "web_checked": true
@@ -273,6 +354,7 @@
       "id": "iq6227",
       "items": [],
       "meeting_date": "2026-09-15",
+      "ti": true,
       "title": "Town Council 2026-09-15",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6227",
       "web_checked": true
@@ -286,6 +368,7 @@
       "id": "iq6228",
       "items": [],
       "meeting_date": "2026-11-05",
+      "ti": true,
       "title": "Town Council 2026-11-05",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6228",
       "web_checked": true
@@ -299,6 +382,7 @@
       "id": "iq6229",
       "items": [],
       "meeting_date": "2026-11-19",
+      "ti": true,
       "title": "Town Council 2026-11-19",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6229",
       "web_checked": true
@@ -353,6 +437,7 @@
       "id": "iq6231",
       "items": [],
       "meeting_date": "2026-12-08",
+      "ti": true,
       "title": "Town Council 2026-12-08",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6231",
       "web_checked": true
@@ -401,6 +486,7 @@
       "id": "iq6233",
       "items": [],
       "meeting_date": "2026-12-10",
+      "ti": true,
       "title": "Town Council 2026-12-10",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6233",
       "web_checked": true
@@ -414,6 +500,7 @@
       "id": "iq6246",
       "items": [],
       "meeting_date": "2026-09-08",
+      "ti": true,
       "title": "Town Council 2026-09-08",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6246",
       "web_checked": true
@@ -427,6 +514,7 @@
       "id": "iq6247",
       "items": [],
       "meeting_date": "2026-09-14",
+      "ti": true,
       "title": "Town Council 2026-09-14",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6247",
       "web_checked": true
@@ -440,6 +528,7 @@
       "id": "iq6248",
       "items": [],
       "meeting_date": "2026-09-16",
+      "ti": true,
       "title": "Town Council 2026-09-16",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6248",
       "web_checked": true
@@ -453,6 +542,7 @@
       "id": "iq6249",
       "items": [],
       "meeting_date": "2026-09-21",
+      "ti": true,
       "title": "Town Council 2026-09-21",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6249",
       "web_checked": true
@@ -466,6 +556,7 @@
       "id": "iq6250",
       "items": [],
       "meeting_date": "2026-09-28",
+      "ti": true,
       "title": "Town Council 2026-09-28",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6250",
       "web_checked": true
@@ -477,8 +568,17 @@
       "file_url": "https://carync.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2877",
       "first_seen": "2026-12-03",
       "id": "iq6251",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Discussion on Council Priorities Item(s): Historic Preservation Master Planning",
+          "context": "Discussion on Council Priorities Item(s): Historic Preservation Master Planning",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-15",
+      "ti": true,
       "title": "Town Council 2026-10-15",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6251",
       "web_checked": true
@@ -492,6 +592,7 @@
       "id": "iq6252",
       "items": [],
       "meeting_date": "2026-10-22",
+      "ti": true,
       "title": "Town Council 2026-10-22",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6252",
       "web_checked": true
@@ -505,6 +606,7 @@
       "id": "iq6253",
       "items": [],
       "meeting_date": "2026-10-27",
+      "ti": true,
       "title": "Town Council 2026-10-27",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6253",
       "web_checked": true
@@ -518,6 +620,7 @@
       "id": "iq6254",
       "items": [],
       "meeting_date": "2026-10-29",
+      "ti": true,
       "title": "Town Council 2026-10-29",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6254",
       "web_checked": true
@@ -531,6 +634,7 @@
       "id": "iq6255",
       "items": [],
       "meeting_date": "2026-11-16",
+      "ti": true,
       "title": "Town Council 2026-11-16",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6255",
       "web_checked": true
@@ -544,6 +648,7 @@
       "id": "iq6256",
       "items": [],
       "meeting_date": "2026-11-04",
+      "ti": true,
       "title": "Town Council 2026-11-04",
       "url": "https://carync.iqm2.com/Citizens/Detail_Meeting.aspx?ID=6256",
       "web_checked": true

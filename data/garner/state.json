@@ -225,6 +225,7 @@
       "id": "es85829e3f-1150-49ab-a112-b5d77b93a5e8",
       "items": [],
       "meeting_date": "2026-10-13",
+      "ti": true,
       "title": "Town Council Special Meeting 2026-10-13",
       "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=85829e3f-1150-49ab-a112-b5d77b93a5e8&Agenda=Agenda&lang=English",
       "web_checked": true
@@ -237,6 +238,7 @@
       "id": "es8f07773c-2119-4fdf-ab1a-fed4318be1e7",
       "items": [],
       "meeting_date": "2026-08-12",
+      "ti": true,
       "title": "Town Council Nominations Committee 2026-08-12",
       "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3438",
       "web_checked": true
@@ -452,8 +454,24 @@
       "board": "Town Council Special Meeting",
       "first_seen": "2026-12-03",
       "id": "esc41bd22a-5ad9-4e31-9c53-9e6fc5c8ae63",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Maintaining an internal resource that accounts for upcoming development projects and their",
+          "context": "Maintaining an internal resource that accounts for upcoming development projects and their associated traffic improvements. 24 Garner Forward Comprehensive Plan Increase internal capacity to advance \u2022 Partner on transportation improvements with conditional zoning or developer agreements. projects. M",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Coordination with adjacent municipalities or stakeholders Bike and Pedestrian Policy Recom",
+          "context": "Coordination with adjacent municipalities or stakeholders Bike and Pedestrian Policy Recommendations Support policy with zoning code. The Unified Development Ordinance should continue to prioritize the integration of sidewalks and greenways, with a particular focus on identifying and closing critica",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-27",
+      "ti": true,
       "title": "Town Council Special Meeting 2026-10-27",
       "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=4439",
       "web_checked": true
@@ -585,6 +603,7 @@
       "id": "ese7ef64f8-9295-4b95-9282-f6e4d1f21f82",
       "items": [],
       "meeting_date": "2026-08-25",
+      "ti": true,
       "title": "Town Council Special Meeting 2026-08-25",
       "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3516",
       "web_checked": true
@@ -595,8 +614,168 @@
       "board": "Town Council Work Session",
       "first_seen": "2026-12-03",
       "id": "esecb90319-385b-4b08-b8c3-9e1bf293e60b",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Annexation X X 6 months agreement with Clayton",
+          "context": "Annexation X X 6 months agreement with Clayton",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Avery Street Annex \u2022 Wilmington Rd \u2022 Yeargan Homestead \u2022 Downtown Regional Renovation - $3",
+          "context": "Avery Street Annex \u2022 Wilmington Rd \u2022 Yeargan Homestead \u2022 Downtown Regional Renovation - $3m Construction Restoration and Structure, TBD",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Clayton Annexation Agreement Page 85",
+          "context": "Clayton Annexation Agreement Page 85",
+          "pins": []
+        },
+        {
+          "acres": "0.634",
+          "address": "905 Creech Rd",
+          "case": "ANX-26-004",
+          "context": "+/- acres into the corporate limits of the Town of Garner. The property is generally located at 905 Creech Rd; and may be otherwise identified as Wake County PIN #(s) 1711871734. Proposed Action: Adopt Ordinance (2026) XXXX 1.4 DRAFT: Voluntary Contiguous Annexation Petition Case # ANX-26-004 , Las ",
+          "pins": [
+            "1711871734"
+          ]
+        },
+        {
+          "acres": "41.61",
+          "address": "5005 Old Stage Rd",
+          "case": "ANX-26-009",
+          "context": "into the corporate limits of the Town of Garner. The property is generally located at 5005 Old Stage Rd; and may be otherwise identified as Wake County PIN #(s) 1701148256. Proposed Action: Adopt Resolution (2026) 2715 1.2 DRAFT: Voluntary Contiguous Annexation Hearing Case # ANX-26-009 , 1306 Creec",
+          "pins": [
+            "1701148256"
+          ]
+        },
+        {
+          "acres": "1.09",
+          "address": null,
+          "case": "ANX-26-010",
+          "context": "he applicant and other persons who wish to comment on the item will be recognized to speak. Council requests groups of individuals with the same position to designate a representative to speak for the group. Each member of the public wishing to speak will be limited to three (3) minutes. 1.1 DRAFT: ",
+          "pins": []
+        },
+        {
+          "acres": "1.022",
+          "address": "905 Creech Road",
+          "case": "ANX-26-011",
+          "context": "Proposed Action: Adopt Ordinance (2026) XXXX Page 150 Page 2 1.3 DRAFT: Voluntary Satellite Annexation Petition Case # ANX-26-011 905 Creech Road Sponsor(s): Alex Bone, GIS Analyst and Jeff Triezenberg, Planning Director Voluntary satellite annexation petit",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "CZ-MP-26-005",
+          "context": "owed by the applicant and other persons who wish to comment on the item will be recognized to speak. Council requests groups of individuals with the same position to designate a representative to speak for the group. Each member of the public wishing to speak will be limited to three (3) minutes. 1.",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Tier 1 and 2 X X X 6 months conditional rezoning guidance",
+          "context": "Tier 1 and 2 X X X 6 months conditional rezoning guidance",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ UDO updates - (I think that Planning Staff is already working on this) Clarify CMX to requ",
+          "context": "UDO updates - (I think that Planning Staff is already working on this) Clarify CMX to require actual \u201cmixed use\u201d Possible time limit for construction to start after a rezoning action is approved Include more details from \u201cGarner Forward\u201d long-term plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP A temporary use permit is required for temporary storage containers to be placed for more",
+          "context": "A temporary use permit is required for temporary storage containers to be placed for more than 15 days and up to 90 days. Applications for the temporary use permit shall include a site plan showing the proposed location of the container on the site in relation to the building, street, driveway, and ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Bicycle parking locations with dimensions shall be shown on the preliminary site plan and",
+          "context": "Bicycle parking locations with dimensions shall be shown on the preliminary site plan and ensure required pedestrian ways are not obstructed",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP DRAFT: Meadowbrook Park Master Plan Update Sponsor(s): Maria Munoz-Blanco, Parks, Recreati",
+          "context": "DRAFT: Meadowbrook Park Master Plan Update Sponsor(s): Maria Munoz-Blanco, Parks, Recreation & Cultural Resources Director and Matt Beard, Parks & Greenways Planning Manager Present an update of the Meadowbrook Park Master Plan and obtain Town Council direction on next Page 151",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Lake Benson master plan update - Boathouse project",
+          "context": "Lake Benson master plan update - Boathouse project",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Pursuant to G.S. \u00a7 160D-108(f), multi-phase developments shall be vested in their entirety",
+          "context": "Pursuant to G.S. \u00a7 160D-108(f), multi-phase developments shall be vested in their entirety with the regulations and ordinances in place at the time of site plan approval for the initial development phase. The vesting period for multi-phase developments shall be seven years. 47",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Site Plan Prior to the development of any new manufactured housing park established after",
+          "context": "Site Plan Prior to the development of any new manufactured housing park established after October 1, 2003, and prior to the enlargement of any existing manufactured housing park, a site plan conforming to the requirements of this Subsection shall be approved by the Planning Director. The required si",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "100 Bricksteel Lane",
+          "case": "SP Site Plan: 100 Bricksteel Development, 100 Bricksteel Lane. Proposed site expansion to add",
+          "context": "Site Plan: 100 Bricksteel Development, 100 Bricksteel Lane. Proposed site expansion to add 5,000 square feet of flex building space",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "4710 Fayetteville Road",
+          "case": "SP Site Plan: East Coast Towing, 4710 Fayetteville Road. Proposed site development to improve",
+          "context": "Site Plan: East Coast Towing, 4710 Fayetteville Road. Proposed site development to improve three acres for the use of Vehicle Towing, Fleet Services and Repair. 1 Page 147",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Temporary storage containers may be placed on property for a maximum of 90 consecutive day",
+          "context": "Temporary storage containers may be placed on property for a maximum of 90 consecutive days. Placement for greater than 90 days shall be considered permanent and requires site plan approval and compliance with applicable ordinances of the Town",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Loading and unloading areas shall not be used to satisfy parking requirements and vice ver",
+          "context": "Loading and unloading areas shall not be used to satisfy parking requirements and vice versa. EF. Loading and unloading areas within industrial subdivisions shall not be visible from any right-of-way or residential use or district. They shall be located to the rear or side of structures. Where this ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Zoning Text Amendment Request # ZTA-26-004, Legislative Compliance Updates Page 30 Sponsor",
+          "context": "Zoning Text Amendment Request # ZTA-26-004, Legislative Compliance Updates Page 30 Sponsor(s): Jeff Triezenberg, Planning Director Zoning text amendment request (ZTA-26-004) submitted by staff to address Unified Development Ordinance compliance with recent state legislation including, but not limite",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Group care homes shall not be located closer than one half mile to any other existing grou",
+          "context": "Group care homes shall not be located closer than one half mile to any other existing group care home, family care home, an intermediate care home or another form of group living permitted through a variance; measured by a straight line from the nearest property lines",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-09-29",
+      "ti": true,
       "title": "Town Council Work Session 2026-09-29",
       "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=3922",
       "web_checked": true

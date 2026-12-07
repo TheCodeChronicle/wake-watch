@@ -3,10 +3,13 @@
     "bb775515": {
       "baseline": true,
       "board": "Town Council",
+      "canceled": false,
       "first_seen": "2026-12-05",
       "id": "bb775515",
       "items": [],
       "meeting_date": "2026-10-06",
+      "ti": true,
+      "time": null,
       "title": "Town Council 2026-10-06",
       "url": "https://meetings.boardbook.org/Public/Agenda/3901?meeting=775515",
       "web_checked": true

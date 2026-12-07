@@ -7,6 +7,7 @@
       "id": "cw183",
       "items": [],
       "meeting_date": "2019-10-21",
+      "ti": true,
       "title": "Town Council and Planning Board Joint Work Session - 21 Oct 2019",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=183",
       "web_checked": true
@@ -18,6 +19,7 @@
       "id": "cw215",
       "items": [],
       "meeting_date": "2020-11-16",
+      "ti": true,
       "title": "Town Council and Planning Board Joint Work Session - 16 Nov 2020",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=215",
       "web_checked": true
@@ -29,6 +31,7 @@
       "id": "cw2360",
       "items": [],
       "meeting_date": "2025-03-17",
+      "ti": true,
       "title": "Budget Planning Retreat - Monday, 17 Mar 2025",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2360",
       "web_checked": true
@@ -40,6 +43,7 @@
       "id": "cw2384",
       "items": [],
       "meeting_date": "2026-10-05",
+      "ti": true,
       "title": "Regular Council - 05 Oct 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2384",
       "web_checked": true
@@ -50,8 +54,108 @@
       "file_url": "https://townofarcherlodge.civicweb.net/document/72157/Regular%20Council%20-%2002%20Nov%202026.pdf?handle=A157EB2831CA42D9872F69A24A90D6E2",
       "first_seen": "2026-12-05",
       "id": "cw2385",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP ATTACHMENTS 4.1. Variance Petition 4.2. GIS Map 4.3. Site Plan 4.4. Variance Hearing Notic",
+          "context": "ATTACHMENTS 4.1. Variance Petition 4.2. GIS Map 4.3. Site Plan 4.4. Variance Hearing Notice Page 99 of 137 BOARD OF ADJUSTMENT Town of Archer Lodge, NC PETITION FOR VARIANCE Planning and Economic Devel",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP DISCUSSION AND POSSIBLE ACTION ITEM: 106 7.a. Site Plan for Archer Lodge Express Item 7.a.",
+          "context": "DISCUSSION AND POSSIBLE ACTION ITEM: 106 7.a. Site Plan for Archer Lodge Express Item 7.a. Memo 7.b. Sediment Runoff at Town Park 107 7.c. Resolution #AL2026-11-02a, Adopting the 2027 Town Council Meeting Schedule AL2026-11-02a Resolution Adopting the 2027 Town Council Meeting Sch",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP EXHIBITS 5.1. Site Plan 5.2. UDO Sec. 30-3317 - Site Plan excerpt 5.3. UDO Sec. 30-4303",
+          "context": "EXHIBITS 5.1. Site Plan 5.2. UDO Sec. 30-3317 - Site Plan excerpt 5.3. UDO Sec. 30-4303 - Community business district except 5.4. Planning Board Meeting Minutes excerpt 5.5. TRC - NCDOT Site Plan comments 5.6. Variance Petition 5.7. GIS Map 5.8. Variance Hearing Notice Page 85 of 13",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP PLANNING BOARD REVIEW 2.1. Planning Board Meeting - October 13, 2026 At the October specia",
+          "context": "PLANNING BOARD REVIEW 2.1. Planning Board Meeting - October 13, 2026 At the October special meeting of the Planning Board, the Board reviewed the site plan application and asked questions of staff and the applicant. The Board voted unanimously to recommend approval of the site plan application with ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP PUBLIC HEARING 82 - 105 6.a. Site Plan for Archer Lodge Express",
+          "context": "PUBLIC HEARING 82 - 105 6.a. Site Plan for Archer Lodge Express",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Prior to Council consideration: The site plan must be updated to clearly reflect the final",
+          "context": "Prior to Council consideration: The site plan must be updated to clearly reflect the final proposed site conditions with respect to the NCDOT Covered Bridge Road widening design - specifically, the two existing driveway connections near the intersection shown in red on the DOT map must be reconciled",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "13785 Buffalo Road",
+          "case": "SP Site Plan Review &",
+          "context": "Site Plan Review &",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Town Council is asked to make a decision on the application to either deny, approve, or ap",
+          "context": "Town Council is asked to make a decision on the application to either deny, approve, or approve with conditions as it relates to the Site Plan application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP already owns. through a long-termplan the Town can sustain. Estimated cost of Master Plan",
+          "context": "already owns. through a long-termplan the Town can sustain. Estimated cost of Master Plan near-term Unclear; staff hope to have better clarity in",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Finding: The hardship did not result.from actions taken by the applicant or the property o",
+          "context": "Finding: The hardship did not result.from actions taken by the applicant or the property owner. The act of purchasing property with knowledge that circumstances exist that may justify the granting of a variance shall not be regarded as a self created hardship. Applicant's Response: When purchasing t",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Finding: The hardship results from conditions that are peculiar to the property, such as l",
+          "context": "Finding: The hardship results from conditions that are peculiar to the property, such as location, size, or topography. Hardships resulting.from personal circumstances, as well as hardship resulting.from conditions that are common to the neighborhood or the general public, may not be the basis for g",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Finding: The requested variance is consistent with the spirit, purpose, and intent of the",
+          "context": "Finding: The requested variance is consistent with the spirit, purpose, and intent of the ordinance and such that public safety is secured, and substantial justice is achieved. Applicant's Response: When purchasing the property, the owner agreed to install a berm along the northern property line wit",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Finding: Unnecessary hardship would result from the strict application of the regulation.",
+          "context": "Finding: Unnecessary hardship would result from the strict application of the regulation. It shall not be necessary to demonstrate that, in absence of the variance, no reasonable use can be made of the property. Applicant's Response: Strict application of the bufferyards would not allow the property",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Required at construction drawing stage: A full comprehensive landscape plan must be submit",
+          "context": "Required at construction drawing stage: A full comprehensive landscape plan must be submitted consistent with the conditions of the variance approval, including berm design and screening. A demolition plan must be provided addressing the disposition of the existing structure on site. All applicable ",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-11-02",
+      "ti": true,
       "title": "Regular Council - 02 Nov 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2385",
       "web_checked": true
@@ -83,6 +187,7 @@
       "id": "cw2390",
       "items": [],
       "meeting_date": "2026-09-21",
+      "ti": true,
       "title": "Work Session - 21 Sep 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2390",
       "web_checked": true
@@ -93,8 +198,17 @@
       "file_url": "https://townofarcherlodge.civicweb.net/document/72019/Work%20Session%20-%2019%20Oct%202026.pdf?handle=E493D2DD1A2F416AAD71BED51C63DC4F",
       "first_seen": "2026-12-05",
       "id": "cw2391",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR BOARD OF ADJUSTMENT CASE FILES AND INDEXES: Cases submitted to the board requesting varian",
+          "context": "BOARD OF ADJUSTMENT CASE FILES AND INDEXES: Cases submitted to the board requesting variances from current zoning ordinances. Includes indexes to cases reviewed by the board",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-19",
+      "ti": true,
       "title": "Work Session - 19 Oct 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2391",
       "web_checked": true
@@ -105,8 +219,24 @@
       "file_url": "https://townofarcherlodge.civicweb.net/document/72320/Work%20Session%20-%2016%20Nov%202026.pdf?handle=051885538219468E9249BD1BFDD5BB00",
       "first_seen": "2026-12-05",
       "id": "cw2392",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP OLD BUSINESS: 3-5 3.a. Update on Disc Golf Course Item 3.a. Memo Archer Lodge Town Park Ov",
+          "context": "OLD BUSINESS: 3-5 3.a. Update on Disc Golf Course Item 3.a. Memo Archer Lodge Town Park Overall Site Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Park Master Plan for Archer Lodge Town Park - Phases 1, 2, and 3 Page 4 of 24 ROW",
+          "context": "Park Master Plan for Archer Lodge Town Park - Phases 1, 2, and 3 Page 4 of 24 ROW",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-11-16",
+      "ti": true,
       "title": "Work Session - 16 Nov 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2392",
       "web_checked": true
@@ -118,6 +248,7 @@
       "id": "cw2393",
       "items": [],
       "meeting_date": "2026-02-16",
+      "ti": true,
       "title": "Budget Planning Retreat - 16 Feb 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2393",
       "web_checked": true
@@ -129,6 +260,7 @@
       "id": "cw2394",
       "items": [],
       "meeting_date": "2026-03-16",
+      "ti": true,
       "title": "Budget Planning Retreat - 16 Mar 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2394",
       "web_checked": true
@@ -139,8 +271,24 @@
       "file_url": "https://townofarcherlodge.civicweb.net/document/72352/Planning%20Board%20-%2017%20Nov%202026.pdf?handle=2749957E0E864CEFB0904F3CD711572B",
       "first_seen": "2026-12-05",
       "id": "cw2400",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "13785 Buffalo Road",
+          "case": "SP Site Plan Review &",
+          "context": "Site Plan Review &",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "13785 Buffalo Road",
+          "case": "SP Site Plan for 13785 Buffalo Road (Archer Lodge Express) - Town Council conducted a public",
+          "context": "Site Plan for 13785 Buffalo Road (Archer Lodge Express) - Town Council conducted a public hearing at their November 2nd Regular meeting. The Council decided unanimously to approve the site plan with the conditions discussed during the hearing. The above items are provided in advance as part of the a",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-11-17",
+      "ti": true,
       "title": "Planning Board - 17 Nov 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2400",
       "web_checked": true
@@ -172,6 +320,7 @@
       "id": "cw2409",
       "items": [],
       "meeting_date": "2026-02-24",
+      "ti": true,
       "title": "Board of Adjustment - 24 Feb 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2409",
       "web_checked": true
@@ -183,6 +332,7 @@
       "id": "cw2415",
       "items": [],
       "meeting_date": "2026-06-23",
+      "ti": true,
       "title": "Special Meeting - 23 Jun 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2415",
       "web_checked": true
@@ -194,6 +344,7 @@
       "id": "cw2416",
       "items": [],
       "meeting_date": "2026-07-21",
+      "ti": true,
       "title": "Board of Adjustment Special Meeting - 21 Jul 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2416",
       "web_checked": true
@@ -205,6 +356,7 @@
       "id": "cw2417",
       "items": [],
       "meeting_date": "2026-08-18",
+      "ti": true,
       "title": "Planning Board Special Meeting - 18 Aug 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2417",
       "web_checked": true
@@ -216,6 +368,7 @@
       "id": "cw2418",
       "items": [],
       "meeting_date": "2026-09-15",
+      "ti": true,
       "title": "Special Meeting - 15 Sep 2026 - Strategic Planning Retreat",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2418",
       "web_checked": true
@@ -226,8 +379,409 @@
       "file_url": "https://townofarcherlodge.civicweb.net/document/71959/Planning%20Board%20-%2013%20Oct%202026.pdf?handle=9F46949016774049B0B76F6BF640693C",
       "first_seen": "2026-12-05",
       "id": "cw2419",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ A Concept Plan, prepared in accordance with Concept Plans Associated with an Unlimited Con",
+          "context": "A Concept Plan, prepared in accordance with Concept Plans Associated with an Unlimited Conditional Rezoning;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Clarifies town-initiated rezoning or text amendments may not create nonconformities on non",
+          "context": "Clarifies town-initiated rezoning or text amendments may not create nonconformities on non-residential lots",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Establishes a 120-day delay on processing of rezonings of land in a VAD",
+          "context": "Establishes a 120-day delay on processing of rezonings of land in a VAD",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Replaces the planned development procedure and district with a new conditional rezoning pr",
+          "context": "Replaces the planned development procedure and district with a new conditional rezoning procedure and district",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Rezoning/conventionals/Map amendments",
+          "context": "Rezoning/conventionals/Map amendments;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ The degree to which the planned development application (and associated zoning map amendme",
+          "context": "The degree to which the planned development application (and associated zoning map amendment) is or is not consistent with the Town\u2019s adopted plans and policies; and",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ The ways in which the planned development application (and associated zoning map amendment",
+          "context": "The ways in which the planned development application (and associated zoning map amendment) is or is not consistent with the Town\u2019s adopted plans and policies; and",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Whether the planned development application (and associated zoning map amendment) is appro",
+          "context": "Whether the planned development application (and associated zoning map amendment) is approved, denied, or remanded; and",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP An explanation of why the action taken by the Town Council is in the public interest. (d)",
+          "context": "An explanation of why the action taken by the Town Council is in the public interest. (d) Planned development review standards. (1) The advisability of amending the zoning map to establish a planned development district is a matter committed to the legislative discretion of the Town Council and is n",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Approval of the planned development subject to additional or revised conditions related to",
+          "context": "Approval of the planned development subject to additional or revised conditions related to the planned development master plan or planned development terms and conditions document;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Approval of the planned development subject to the PD master plan and PD terms and conditi",
+          "context": "Approval of the planned development subject to the PD master plan and PD terms and conditions statement in the application;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Denial of the planned development; or",
+          "context": "Denial of the planned development; or",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP In cases where a planned development application includes a site plan, the Planning Board",
+          "context": "In cases where a planned development application includes a site plan, the Planning Board shall review the site plan portion of the application and make a",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "13785 Buffalo Road",
+          "case": "SP NEW BUSINESS: 138 - 140 6.a. Site Plan Review &",
+          "context": "NEW BUSINESS: 138 - 140 6.a. Site Plan Review &",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Planned development applications may not be initiated by anyone other than the landowner(s",
+          "context": "Planned development applications may not be initiated by anyone other than the landowner(s) of the land subject to the application or a contract purchaser with written approval to submit the application by the landowner(s)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Planned developmentsRezoning/conditional",
+          "context": "Planned developmentsRezoning/conditional;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Remand of the planned development application back to the Planning Board for further consi",
+          "context": "Remand of the planned development application back to the Planning Board for further consideration",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The Town Council, after the conclusion of a legislative public hearing, shall decide the a",
+          "context": "The Town Council, after the conclusion of a legislative public hearing, shall decide the application in accordance with \u00a7 30-3314(d) Planned development review standards",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The application shall also include a terms and conditions document that identifies how the",
+          "context": "The application shall also include a terms and conditions document that identifies how the proposed development will meet or exceed the standards of this Ordinance, how any required environmental mitigation will take place, and outline how public facilities will be provided to serve the planned deve",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The application shall include a master plan depicting the general configuration and relati",
+          "context": "The application shall include a master plan depicting the general configuration and relationship of the principal elements of the proposed development, including uses, general building types, density/intensity, resource protection, pedestrian and vehicular circulation, open space, public facilities,",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The extent of the outdoor storage area shall be clearly delineated on a site plan",
+          "context": "The extent of the outdoor storage area shall be clearly delineated on a site plan;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Whether approval of the planned development application also amends or does not amend the",
+          "context": "Whether approval of the planned development application also amends or does not amend the Town\u2019s adopted comprehensive land use plan; and",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB All streets in a manufactured home park shall meet the road construction standards as set",
+          "context": "All streets in a manufactured home park shall meet the road construction standards as set forth in the latest edition of the NCDOT subdivision roads minimum construction standards",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB An applicant may file an application for a preliminary plat and/or a site plan concurrentl",
+          "context": "An applicant may file an application for a preliminary plat and/or a site plan concurrently with a planned development master plan and terms of conditions document. (3) Staff review and action",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Exempt subdivisions",
+          "context": "Exempt subdivisions;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Expedited subdivisions",
+          "context": "Expedited subdivisions;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Final plats",
+          "context": "Final plats;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB If any subdivision, development, or land use is found to be in violation of \u00a7 30-4502 Wate",
+          "context": "If any subdivision, development, or land use is found to be in violation of \u00a7 30-4502 Water Supply Watershed Protection Overlay (WSWOD) District, the Town Council may, in addition to all other remedies available either in law or in equity, institute a civil penalty in the amount of up to $500, or in",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Major subdivisions",
+          "context": "Major subdivisions;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Minor subdivisions",
+          "context": "Minor subdivisions;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB The term \"competent evidence\" shall not preclude reliance by the review authority on evide",
+          "context": "The term \"competent evidence\" shall not preclude reliance by the review authority on evidence that would not be admissible under the rules of evidence as applied in the trial division of the North Carolina Courts (i) except for items noted in sub-subdivisions (a), (b), and (c) of this sub-section be",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Removes the RMF district from the UDO and requires multi-family to obtain a special use pe",
+          "context": "Removes the RMF district from the UDO and requires multi-family to obtain a special use permit in the OI district",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Special use permits; and",
+          "context": "Special use permits; and",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA A bicycle rack or other device shall be provided to enable bicycles to be secured. TOWN OF",
+          "context": "A bicycle rack or other device shall be provided to enable bicycles to be secured. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 64 of 141 219 March 1, 2025August 3, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA A sidewalk or paved pedestrian walkway is provided to the shared parking area from the use",
+          "context": "A sidewalk or paved pedestrian walkway is provided to the shared parking area from the use. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 67 of 141 222 March 1, 2025August 3, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA All utilities, including piping, phone, electricity, and cable, shall be underground. (2)",
+          "context": "All utilities, including piping, phone, electricity, and cable, shall be underground. (2) Streets and parking. All manufactured home parks shall conform to the following street and parking requirements: TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 45 of 141",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Applicants are strongly encouraged to provide mitigation for any potential negative impact",
+          "context": "Applicants are strongly encouraged to provide mitigation for any potential negative impacts anticipated to result from proposed conditions that are less restrictive than the applicable requirements. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 32 of 141",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Buildings within multiple-building developments shall be clustered in order to define open",
+          "context": "Buildings within multiple-building developments shall be clustered in order to define open space recreation areas and development entry points. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 107 of 141 171",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Changes to the location of entrances or driveways by 100 feet or less; TOWN OF ARCHER LODG",
+          "context": "Changes to the location of entrances or driveways by 100 feet or less; TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 24 of 141 63 March 1, 2025August 3, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Mailboxes. When more than five rural mailboxes are used for mail delivery, the approval of",
+          "context": "Mailboxes. When more than five rural mailboxes are used for mail delivery, the approval of the local post office department and the State department of transportation shall be required. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 46 of 141",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Matters about which only expert testimony would generally be admissible under the rules of",
+          "context": "Matters about which only expert testimony would generally be admissible under the rules of evidence. 6 Revised in accordance with Session Law 2026-41. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 98 of 141",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Multi-building developments shall be configured so that off-street parking areas are inter",
+          "context": "Multi-building developments shall be configured so that off-street parking areas are internal to the site and located behind the buildings located adjacent to streets. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 54 of 141",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Off-street loading spaces shall be designed so that no backing onto or from a public stree",
+          "context": "Off-street loading spaces shall be designed so that no backing onto or from a public street is necessary. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 68 of 141 223 March 1, 2025August 3, 202",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Outdoor storage areas shall comply with the minimum setback standards applicable in the zo",
+          "context": "Outdoor storage areas shall comply with the minimum setback standards applicable in the zoning district where the outdoor storage area is located; TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 52 of 141 150",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Prevent any illegal act, conduct, business, or use in or about the premises. TOWN OF ARCHE",
+          "context": "Prevent any illegal act, conduct, business, or use in or about the premises. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 111 of 141 253 September 8, 2026 NC Planning Legislative Changes 2019",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Prohibits permit withholding based on violations on separate lots under the same ownership",
+          "context": "Prohibits permit withholding based on violations on separate lots under the same ownership TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 9 of 141 4 March 1, 2025August 3, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Required sight distance triangles; 17 Included to address SL2024-45. TOWN OF ARCHER LODGE",
+          "context": "Required sight distance triangles; 17 Included to address SL2024-45. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 75 of 141 253 March 1, 2025August 3, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Requirements for applicants proposing private roadways to request NCDOT acceptance TOWN OF",
+          "context": "Requirements for applicants proposing private roadways to request NCDOT acceptance TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 91 of 141 4 September 8, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Review of Unified Development Ordinance (UDO) Amendments Chad Meadows, the town's planning",
+          "context": "Review of Unified Development Ordinance (UDO) Amendments Chad Meadows, the town's planning consultant, presented the proposed UDO amendment package via remote participation. The amendments are a follow- up to the July 21, 2026 Planning Board meeting and incorporate changes",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text amendments; and",
+          "context": "Text amendments; and",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA The Town Planner shall maintain a record of written interpretations and determinations tha",
+          "context": "The Town Planner shall maintain a record of written interpretations and determinations that shall be available in the Planning Department for public inspection, on reasonable request, during normal business hours. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 10",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA The applicant may propose a text amendment to the Town's zoning regulations",
+          "context": "The applicant may propose a text amendment to the Town's zoning regulations;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA The fa\u00e7ades of buildings abutting streets shall be configured so that entryways to individ",
+          "context": "The fa\u00e7ades of buildings abutting streets shall be configured so that entryways to individual dwelling units or shared entrances face the street. TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 55 of 141 179",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA The type, size, and nature of buildings and structures associated with the use; TOWN OF AR",
+          "context": "The type, size, and nature of buildings and structures associated with the use; TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 101 of 141 48 September 8, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Zoning compliance permits. \u2018* Applications made directly to Johnston County TOWN OF ARCHER",
+          "context": "Zoning compliance permits. \u2018* Applications made directly to Johnston County TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 14 of 141 30 March 1, 2025August 3, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA \u2022 \u2022 \u2022 \u2022 \u2022 \u2022 \u2022 S P A Distributor TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordi",
+          "context": "\u2022 \u2022 \u2022 \u2022 \u2022 \u2022 \u2022 S P A Distributor TOWN OF ARCHER LODGE LAST AMENDED Unified Development Ordinance Page 43 of 141 118 March 1, 2025August 3, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Variances (to include flood hazard area and watershed protection). (2) Pre-Application con",
+          "context": "Variances (to include flood hazard area and watershed protection). (2) Pre-Application conference optional. A pre-application conference between the applicant and Town staff is optional before submittal of the following applications",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-13",
+      "ti": true,
       "title": "Planning Board - 13 Oct 2026",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2419",
       "web_checked": true
@@ -238,8 +792,38 @@
       "file_url": "https://townofarcherlodge.civicweb.net/document/72085/Special%20Meeting%20-%2026%20Oct%202026%20-%20Strategic%20Plan.pdf?handle=24963EF2F5B54C058CAFD0963DAD679E",
       "first_seen": "2026-12-05",
       "id": "cw2420",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Parking lot: Toolbox for voluntary annexation; expand planning jurisdiction; talk with the",
+          "context": "Parking lot: Toolbox for voluntary annexation; expand planning jurisdiction; talk with the County about room for more schools. Goal 2 - A Safe and Engaged Community Board working title: CIVIC Central Pines Regional Council \u00b7 Page 6 Page 8 of 16 Archer Lodge Stra",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Retreat cards: \u201cManage Growth | Maintain Rural Community\u201d; \u201cEnsuring AL has appropriate in",
+          "context": "Retreat cards: \u201cManage Growth | Maintain Rural Community\u201d; \u201cEnsuring AL has appropriate influence & means so that dev. around it reflects the Town\u201d; \u201cDeveloping a plan for outside developers to voluntarily be annexed by the Town w/out unduly burdening the Town\u201d; \u201cChildren living in AL to go to schoo",
+          "pins": []
+        },
+        {
+          "acres": "49",
+          "address": null,
+          "case": "SP Adopted plans: the 2025 Parks and Recreation Master Plan finds the Town underserved and ca",
+          "context": "Adopted plans: the 2025 Parks and Recreation Master Plan finds the Town underserved and calls for about 26 more acres of parkland and 4 miles of greenway now (49 acres by 2040), with land acquisition as the top priority. In its 2024 survey (232 responses), 59% said they would pay higher fees for mor",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP For recreation: recreation drew seven top-priority retreat cards; the 2025 Master Plan cal",
+          "context": "For recreation: recreation drew seven top-priority retreat cards; the 2025 Master Plan calls for about 26 more acres and 4 miles of greenway now; 59% of 2024 recreation survey respondents said they would pay higher fees for more or better facilities",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-26",
+      "ti": true,
       "title": "Special Meeting - 26 Oct 2026 - Strategic Plan",
       "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2420",
       "web_checked": true

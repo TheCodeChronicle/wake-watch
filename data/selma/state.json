@@ -7,6 +7,7 @@
       "id": "cw11702",
       "items": [],
       "meeting_date": "2025-08-09",
+      "ti": true,
       "title": "Open Forum - 09 Aug 2025",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11702",
       "web_checked": true
@@ -18,6 +19,7 @@
       "id": "cw11726",
       "items": [],
       "meeting_date": "2025-11-08",
+      "ti": true,
       "title": "Open Forum - 08 Nov 2025",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11726",
       "web_checked": true
@@ -29,6 +31,7 @@
       "id": "cw11740",
       "items": [],
       "meeting_date": "2026-02-14",
+      "ti": true,
       "title": "Open Forum - 14 Feb 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11740",
       "web_checked": true
@@ -40,6 +43,7 @@
       "id": "cw11749",
       "items": [],
       "meeting_date": "2026-03-17",
+      "ti": true,
       "title": "Special Recreation Advisory Board - 17 Mar 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11749",
       "web_checked": true
@@ -51,6 +55,7 @@
       "id": "cw11760",
       "items": [],
       "meeting_date": "2026-05-21",
+      "ti": true,
       "title": "Board of Adjustment - 21 May 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11760",
       "web_checked": true
@@ -62,6 +67,7 @@
       "id": "cw11761",
       "items": [],
       "meeting_date": "2026-05-19",
+      "ti": true,
       "title": "Recreation Advisory Board - 19 May 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11761",
       "web_checked": true
@@ -73,6 +79,7 @@
       "id": "cw11784",
       "items": [],
       "meeting_date": "2026-08-18",
+      "ti": true,
       "title": "Recreation Advisory Board - 18 Aug 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11784",
       "web_checked": true
@@ -84,6 +91,7 @@
       "id": "cw11785",
       "items": [],
       "meeting_date": "2026-08-20",
+      "ti": true,
       "title": "Board of Adjustment - 20 Aug 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11785",
       "web_checked": true
@@ -95,6 +103,7 @@
       "id": "cw11794",
       "items": [],
       "meeting_date": "2026-09-28",
+      "ti": true,
       "title": "Planning Board - 28 Sep 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11794",
       "web_checked": true
@@ -105,8 +114,45 @@
       "file_url": "https://selma.civicweb.net/document/136994/Town%20Council%20Meeting%20One%20-%2008%20Oct%202026.pdf?handle=0FDDF0E22CD7481298292ADD07A53840",
       "first_seen": "2026-12-05",
       "id": "cw11796",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Stormwater Master Plan Update Interim Town Manager Phillip McDaniel described the grant th",
+          "context": "Stormwater Master Plan Update Interim Town Manager Phillip McDaniel described the grant the Town received in recent years for a study on the Town's stormwater infrastructure, the NC DEQ Local Assistance for Stormwater Infrastructure Investment (LASII) program. Further stated if approved the master p",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Boards and Commissions. - Sec. 2-28. Meetings of the Planning Board. Town Clerk - Dalton L",
+          "context": "Boards and Commissions. - Sec. 2-28. Meetings of the Planning Board. Town Clerk - Dalton Larsen-Batten 2026-O23 Text Amendment - Action Agenda Item 2026-O23 Text Amendment - DRAFT Ordinance",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Ordinance Text Amendment: 2026-O9 Chapter 12 - Article II. - Administration and Enforcemen",
+          "context": "Ordinance Text Amendment: 2026-O9 Chapter 12 - Article II. - Administration and Enforcement. - Sec. 12-28. Violation; penalty. Town Clerk Dalton Larsen-Batten presented the ordinance text amendment initiated by the Police Department to ensure the Town Code was consistent with the Fee Schedule. Motio",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment Discussion Mayor Byron McAllister stated the Town has discovered many outda",
+          "context": "Text Amendment Discussion Mayor Byron McAllister stated the Town has discovered many outdated ordinances in effect. Further recommended all those who have received violations for house numbers be considered for relief following compliance. Discussion continued regarding the need for an amendment to ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: 2026-O23 Chapter 2 - Administration. - Article II. 9 - 11",
+          "context": "Text Amendment: 2026-O23 Chapter 2 - Administration. - Article II. 9 - 11",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-08",
+      "ti": true,
       "title": "Town Council Meeting One - 08 Oct 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11796",
       "web_checked": true
@@ -137,8 +183,150 @@
       "file_url": "https://selma.civicweb.net/document/137109/Planning%20Board%20-%2026%20Oct%202026.pdf?handle=A9EC025CEEF245C4B5B0FFBE56D54A68",
       "first_seen": "2026-12-05",
       "id": "cw11800",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Conditional Rezoning Application",
+          "context": "Conditional Rezoning Application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Conditional Zoning Request + Special Use Permit: Parcel No. 14054010 5- Data Center - Adva",
+          "context": "Conditional Zoning Request + Special Use Permit: Parcel No. 14054010 5- Data Center - Advanced Manufacturing, LLC 42 Town Manager Phillip McDaniel 20261021 Conditional Zoning 14054010 Volt 20261009 Special Use Permit 14054010 Volt 20261023 Project Volt - Staff Repor",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Expiration of Conditional Zoning District. Construction of a PUD-B or PUD-I must begin wit",
+          "context": "Expiration of Conditional Zoning District. Construction of a PUD-B or PUD-I must begin within one (1) year of the establishment of the conditional zoning district in which the development will be located. If all work authorized by the rezoning ceases for a continuous period of one (1) year after wor",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ In addition to other considerations, the following criteria shall be considered in the eva",
+          "context": "In addition to other considerations, the following criteria shall be considered in the evaluation of an application for a PUD-B or a PUD-I conditional zoning district",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Indicate proposed landscape buffer around perimeter of property, where required to screen",
+          "context": "Indicate proposed landscape buffer around perimeter of property, where required to screen from abutting uses Rezoning (Condition ! Zoning District) Applico;ion Page 6 of 9 Page 11 of 42 PHASING PLAN SHEET",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Land Use Plan. In addition to or as part of the materials submitted to satisfy the require",
+          "context": "Land Use Plan. In addition to or as part of the materials submitted to satisfy the requirements of Section 17-1750, \"Plans and Other Information to Accompany Petition,\" all applications for a PUD-B or PUD-I conditional zoning district shall be accompanied by a Land Use Plan prepared by a licensed en",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Proposed Use Rezoning (Conditional Zcnmg District) Appficotian Aag' 5 of 9 Page 10 of 42",
+          "context": "Proposed Use Rezoning (Conditional Zcnmg District) Appficotian Aag' 5 of 9 Page 10 of 42",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP A Master Plan or narrative may be provided to define the site plan elements that cannot be",
+          "context": "A Master Plan or narrative may be provided to define the site plan elements that cannot be readily depicted In graphic format",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Data on the market potential necessary to support the location of the site and the size of",
+          "context": "Data on the market potential necessary to support the location of the site and the size of uses in any planned development",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Sewer Provider Other master/site plan elements",
+          "context": "Sewer Provider Other master/site plan elements",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The location of any areas previously used for landfill or other waste disposal purposes th",
+          "context": "The location of any areas previously used for landfill or other waste disposal purposes that are known or reasonably should be known to the applicant MASTER / SITE PLAN Provide the following in Tabular Form. Multiple tables may be utilized as appropriate",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB The locationof any areas previouslyused for land?llor other waste disposal purposes that a",
+          "context": "The locationof any areas previouslyused for land?llor other waste disposal purposes that are known or reasonably should be known to the applicant SITE/SUBDIVISION PRELIMINARY PLAN Providethe following in TabularFarm. Multiple tables may be utilizedas appropriate",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Water Provider spam. Rm a mum M 636! i3.Sewer Provider plan elements: Other site/subdivisi",
+          "context": "Water Provider spam. Rm a mum M 636! i3.Sewer Provider plan elements: Other site/subdivision",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Acceptable decibel level will be approved as a condition of the Special Use Permit at a le",
+          "context": "Acceptable decibel level will be approved as a condition of the Special Use Permit at a level between 55 dbl and 80 dbl",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP After approval of the Special Use Permit but prior to the issuance of the certificate of z",
+          "context": "After approval of the Special Use Permit but prior to the issuance of the certificate of zoning compliance, the decommissioning plan shall be recorded with the Town Clerk. If the decommissioning plans are modified with Administrator approval or if the ownership of the data center changes, an updated",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP After approval of the Special Use Permit by the Town Council, but prior to issuing a certi",
+          "context": "After approval of the Special Use Permit by the Town Council, but prior to issuing a certificate of zoning compliance by the Administrator, the applicant must provide the Administrator with a certified cost estimate and performance guarantee for decommissioning. The performance guarantee must be in ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Permitted Uses, Dimensional Requirements, Buffer Screens and Parking. Those uses permitted",
+          "context": "Permitted Uses, Dimensional Requirements, Buffer Screens and Parking. Those uses permitted of right or by special use permit in the GB and IB zoning districts shall be permitted in PUD-Bs, and the dimensional requirements (i.e., minimum lot size, building setbacks, building height limitations, etc.)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Special Use Permit Application",
+          "context": "Special Use Permit Application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Balloon and Sky Lantern Release Prohibited. Town Manager Phillip McDaniel described the pr",
+          "context": "Balloon and Sky Lantern Release Prohibited. Town Manager Phillip McDaniel described the presented text amendment regarding prohibiting organized balloon and sky lantern releases that was requested by Council. Further stated they cause power outages, effect wildlife, and are considered litter when th",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 13 - Offenses and Misc. Provisions. Sec. 13-11",
+          "context": "Text Amendment: Chapter 13 - Offenses and Misc. Provisions. Sec. 13-11",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-26",
+      "ti": true,
       "title": "Planning Board - 26 Oct 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11800",
       "web_checked": true
@@ -149,8 +337,24 @@
       "file_url": "https://selma.civicweb.net/document/137264/Town%20Council%20Meeting%20One%20-%2005%20Nov%202026.pdf?handle=F2D18CF4E7BD407796F896D59B1F91AD",
       "first_seen": "2026-12-05",
       "id": "cw11801",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: 2026-O22 Chapter 1 - General Provisions. 28 - 31 Sec. 1-12. - General Pena",
+          "context": "Text Amendment: 2026-O22 Chapter 1 - General Provisions. 28 - 31 Sec. 1-12. - General Penalty Town Manager - Phillip McDaniel 2026-O22 Text Amendment - Action Agenda Item 2026-O22 Text Amendment - DRAFT Ordinance",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 2 - Administration. - Article II. - Boards and Commissions. - Sec.",
+          "context": "Text Amendment: Chapter 2 - Administration. - Article II. - Boards and Commissions. - Sec. 2-48. - Meetings of the Recreation Advisory Board Town Clerk Dalton Larsen-Batten presented the text amendment which establishes a bi-monthly meeting schedule for the Recreation Advisory Board as they requeste",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-11-05",
+      "ti": true,
       "title": "Town Council Meeting One - 05 Nov 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11801",
       "web_checked": true
@@ -161,8 +365,24 @@
       "file_url": "https://selma.civicweb.net/document/137267/Town%20Council%20Meeting%20Two%20-%2010%20Nov%202026.pdf?handle=A0237CC038AA44B0BFE4F0D154FC96E3",
       "first_seen": "2026-12-05",
       "id": "cw11802",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Regional Water Supply and Wastewater Master Plan",
+          "context": "Regional Water Supply and Wastewater Master Plan;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: 2026-O24 Chapter 13 Article I. - In General. Sec. 14 - 17 13-11 Reserved/R",
+          "context": "Text Amendment: 2026-O24 Chapter 13 Article I. - In General. Sec. 14 - 17 13-11 Reserved/Rules of Decorum Town Manager - Phillip McDaniel 2026-O24 Text Amendment - Action Agenda Item 2026-O24 Text Amendment - Sec. 13-11 Rules of Decorum",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-11-10",
+      "ti": true,
       "title": "Town Council Meeting Two - 10 Nov 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11802",
       "web_checked": true
@@ -195,6 +415,7 @@
       "id": "cw11804",
       "items": [],
       "meeting_date": "2026-11-19",
+      "ti": true,
       "title": "Board of Adjustment - 19 Nov 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11804",
       "web_checked": true
@@ -205,8 +426,199 @@
       "file_url": "https://selma.civicweb.net/document/137443/Planning%20Board%20-%2023%20Nov%202026.pdf?handle=7CA488B32A3F478D861E4F58E966C3AA",
       "first_seen": "2026-12-05",
       "id": "cw11805",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Conditional Rezoning Application",
+          "context": "Conditional Rezoning Application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Conditional Rezoning Request + Special Use Permit: Parcel No. 10 - 47 14054010 Data Center",
+          "context": "Conditional Rezoning Request + Special Use Permit: Parcel No. 10 - 47 14054010 Data Center - Advanced Manufacturing, Inc. Town Manager - Phillip McDaniel 20261022 Project Volt - Conditional Rezoning Application 20261109 Project Volt - Special Use Permit Application 20261123 Project Volt - Staf",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Expiration of Conditional Zoning District. Construction of a PUD-B or PUD-I must begin wit",
+          "context": "Expiration of Conditional Zoning District. Construction of a PUD-B or PUD-I must begin within one (1) year of the establishment of the conditional zoning district in which the development will be located. If all work authorized by the rezoning ceases for a continuous period of one (1) year after wor",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ In addition to other considerations, the following criteria shall be considered in the eva",
+          "context": "In addition to other considerations, the following criteria shall be considered in the evaluation of an application for a PUD-B or a PUD-I conditional zoning district",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Indicate proposed landscape buffer around perimeter of property, where required to screen",
+          "context": "Indicate proposed landscape buffer around perimeter of property, where required to screen from abutting uses Rezoning (Condition ! Zoning District) Applico;ion Page 6 of 9 Page 16 of 47 PHASING PLAN SHEET",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Land Use Plan. In addition to or as part of the materials submitted to satisfy the require",
+          "context": "Land Use Plan. In addition to or as part of the materials submitted to satisfy the requirements of Section 17-1750, \"Plans and Other Information to Accompany Petition,\" all applications for a PUD-B or PUD-I conditional zoning district shall be accompanied by a Land Use Plan prepared by a licensed en",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Proposed Use Rezoning (Conditional Zcnmg District) Appficotian Aag' 5 of 9 Page 15 of 47",
+          "context": "Proposed Use Rezoning (Conditional Zcnmg District) Appficotian Aag' 5 of 9 Page 15 of 47",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Special Use Permit: Data Center 14054010 Town Manager Phillip McDaniel presented the Condi",
+          "context": "Special Use Permit: Data Center 14054010 Town Manager Phillip McDaniel presented the Conditional Rezoning and Special Use Permit application from Advanced Manufacturing, Inc. Further stated the site plan was missing information that was requested by the Technical Review Committee including the exact",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP A Master Plan or narrative may be provided to define the site plan elements that cannot be",
+          "context": "A Master Plan or narrative may be provided to define the site plan elements that cannot be readily depicted In graphic format",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Data on the market potential necessary to support the location of the site and the size of",
+          "context": "Data on the market potential necessary to support the location of the site and the size of uses in any planned development",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP SITE PLAN M Aomz SITE PLAN 1G",
+          "context": "SITE PLAN M Aomz SITE PLAN 1G",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Sewer Provider Other master/site plan elements",
+          "context": "Sewer Provider Other master/site plan elements",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The location of any areas previously used for landfill or other waste disposal purposes th",
+          "context": "The location of any areas previously used for landfill or other waste disposal purposes that are known or reasonably should be known to the applicant MASTER / SITE PLAN Provide the following in Tabular Form. Multiple tables may be utilized as appropriate",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP __ - -t sE - :\u2022 - , ' -. \u2022 I \u2022 _ CONDITIONS SITE PLAN",
+          "context": "__ - -t sE - :\u2022 - , ' -. \u2022 I \u2022 _ CONDITIONS SITE PLAN",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Sewer Provider Other site/subdivision plan elements",
+          "context": "Sewer Provider Other site/subdivision plan elements",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB The location of any areas previously used for landfill or other waste disposal purposes th",
+          "context": "The location of any areas previously used for landfill or other waste disposal purposes that are known or reasonably should be known to the applicant PRELIMINARY SITE/SUBDIVISION PLAN Provide the following in Tabular Form. Multiple tables may be utilized as appropriate",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Acceptable decibel level will be approved as a condition of the Special Use Permit at a le",
+          "context": "Acceptable decibel level will be approved as a condition of the Special Use Permit at a level between 55 dbl and 80 dbl",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP After approval of the Special Use Permit but prior to the issuance of the certificate of z",
+          "context": "After approval of the Special Use Permit but prior to the issuance of the certificate of zoning compliance, the decommissioning plan shall be recorded with the Town Clerk. If the decommissioning plans are modified with Administrator approval or if the ownership of the data center changes, an updated",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP After approval of the Special Use Permit by the Town Council, but prior to issuing a certi",
+          "context": "After approval of the Special Use Permit by the Town Council, but prior to issuing a certificate of zoning compliance by the Administrator, the applicant must provide the Administrator with a certified cost estimate and performance guarantee for decommissioning. The performance guarantee must be in ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Graphic Scale (engineering or architectural graphic and written scale) Special Use Permit",
+          "context": "Graphic Scale (engineering or architectural graphic and written scale) Special Use Permit Application Page 5 of 12 Page 24 of 47 The following shall be provided as listed on each plan sheet. SURVEY SHEET",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Identify individual trees the applicant intends to preserve Special Use Permit Application",
+          "context": "Identify individual trees the applicant intends to preserve Special Use Permit Application Page 7 of 12 Page 26 of 47",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Permitted Uses, Dimensional Requirements, Buffer Screens and Parking. Those uses permitted",
+          "context": "Permitted Uses, Dimensional Requirements, Buffer Screens and Parking. Those uses permitted of right or by special use permit in the GB and IB zoning districts shall be permitted in PUD-Bs, and the dimensional requirements (i.e., minimum lot size, building setbacks, building height limitations, etc.)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Property Location (Town Limits or ETJ) Special Use Permit Application Page 6 of 12 Page 25",
+          "context": "Property Location (Town Limits or ETJ) Special Use Permit Application Page 6 of 12 Page 25 of 47",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Show proposed flow of traffic Special Use Permit Application Page 8 of 12 Page 27 of 47",
+          "context": "Show proposed flow of traffic Special Use Permit Application Page 8 of 12 Page 27 of 47",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Special Use Permit Application",
+          "context": "Special Use Permit Application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: 2026-O26 Chapter 17 - Article XII. - Open 7-9 Space. - Sec. 17-1203. - Pay",
+          "context": "Text Amendment: 2026-O26 Chapter 17 - Article XII. - Open 7-9 Space. - Sec. 17-1203. - Payment-in-lieu fees. Planning Technician - Evan McCaskill 2026-O26 Text Amendment - Action Agenda Item 2026-O26 Text Amendment",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Food Trucks",
+          "context": "Text Amendment: Food Trucks",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-11-23",
+      "ti": true,
       "title": "Planning Board - 23 Nov 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11805",
       "web_checked": true
@@ -219,6 +631,7 @@
       "id": "cw11806",
       "items": [],
       "meeting_date": "2026-11-17",
+      "ti": true,
       "title": "Special Council Meeting - 17 Nov 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11806",
       "web_checked": true
@@ -229,8 +642,115 @@
       "file_url": "https://selma.civicweb.net/document/137587/Town%20Council%20Meeting%20One%20-%2003%20Dec%202026.pdf?handle=BE57AA9C921847A598EBD983C06EB40B",
       "first_seen": "2026-12-05",
       "id": "cw11807",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Standards and Supplementary Use Regulations - Part 2. - Sec. 17-571. - Data Centers Motion",
+          "context": "Standards and Supplementary Use Regulations - Part 2. - Sec. 17-571. - Data Centers Motion was made by Mayor Pro Tem Joseph Scarboro seconded by Council member Ruth Richardson Ray to open a public hearing regarding text amendment 2026-O5 regarding Data Centers. Motion carried unanimously Town Manage",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: 2026-O23 Chapter 2 - Administration. - Article II. - Boards and Commission",
+          "context": "Text Amendment: 2026-O23 Chapter 2 - Administration. - Article II. - Boards and Commissions. - Sec. 2-28. Meetings of the Planning Board. Town Clerk Dalton Larsen-Batten presented an amendment to the Bylaws governing the Town of Selma Planning Board. Further stated the only change is removing Sec. 2",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 12 - Motor Vehicles and Traffic - Article I. - General - Sec. 12-9",
+          "context": "Text Amendment: Chapter 12 - Motor Vehicles and Traffic - Article I. - General - Sec. 12-9. - Through Truck Traffic Prohibited Motion was made by Council member Amy West Whitley seconded by Mayor Pro Tem Joseph Scarboro to open a public hearing related to ordinance text amendment 2026-O13 regarding ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 12 - Motor Vehicles and Traffic - Article IX. - Abandoned, Nuisanc",
+          "context": "Text Amendment: Chapter 12 - Motor Vehicles and Traffic - Article IX. - Abandoned, Nuisance, and Junked Vehicles Motion was made by Mayor Pro Tem Joseph Scarboro seconded by Council member Amy West Whitley to open a public hearing related to text amendment 2026-O8 regarding Sec. 12-181. Definitions.",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 12 - Motor Vehicles and Traffic - Article VII. - Parking - Sec. 12",
+          "context": "Text Amendment: Chapter 12 - Motor Vehicles and Traffic - Article VII. - Parking - Sec. 12-142. - Narrow street parking. Motion was made by Mayor Pro Tem Joseph Scarboro seconded by Council member Amy West Whitley to open a public hearing related to ordinance text amendment 2026-O19 regarding Chapte",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 12 - Motor Vehicles and Traffic - Article X. - Golf Carts and Low",
+          "context": "Text Amendment: Chapter 12 - Motor Vehicles and Traffic - Article X. - Golf Carts and Low-Speed Vehicles Motion was made by Mayor Pro Tem Joseph Scarboro seconded by Council member Amy West Whitley to open a public hearing related to text amendment 2026-O15 Article X. Golf Carts and Low-Speed Vehicl",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 13 - Offenses and Miscellaneous Provisions - Article III. - Nuisan",
+          "context": "Text Amendment: Chapter 13 - Offenses and Miscellaneous Provisions - Article III. - Nuisances - Divisions 1. - General - Sec. 13-58. - Abatement by Town. Motion was made by Council member Amy West Whitley seconded by Mayor Pro Tem Joseph Scarboro to open a public hearing relating to text amendment 2",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 13 - Offenses and Miscellaneous Provisions - Article VI. - Youth P",
+          "context": "Text Amendment: Chapter 13 - Offenses and Miscellaneous Provisions - Article VI. - Youth Protection Ordinance Motion was made by Mayor Pro Tem Joseph Scarboro seconded by Council member Amy West Whitley to open a public hearing related to ordinance text amendment 2026-O12 regarding Article VI. Youth",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 13 - Offenses and Miscellaneous Provisions - Article VIII. - Campi",
+          "context": "Text Amendment: Chapter 13 - Offenses and Miscellaneous Provisions - Article VIII. - Camping and Encampments Motion was made by Council member Amy West Whitley seconded by Mayor Pro Tem Joseph Scarboro to open a public hearing related to text amendment 2026-O11 regarding Article VIII. - Camping and ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 16 - Public Services and Utilities - Article VIII. - Garbage and R",
+          "context": "Text Amendment: Chapter 16 - Public Services and Utilities - Article VIII. - Garbage and Refuse Collection and Disposal - Sec. 16-216. - Residential Garbage Collection Motion was made by Council member Ruth Richardson Ray seconded by Council member Amy West Whitley to open a public hearing related t",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 17 - Article II. - Definitions; Article IV. - Permissible Uses - P",
+          "context": "Text Amendment: Chapter 17 - Article II. - Definitions; Article IV. - Permissible Uses - Part 1. - Sec. 17-410. - Table of Permitted Uses; Article V",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 17 - Article IV. - Permissible Uses. - Sec. 17-436 Accessory build",
+          "context": "Text Amendment: Chapter 17 - Article IV. - Permissible Uses. - Sec. 17-436 Accessory building setback requirements Town Manager Phillip McDaniel presented the text amendment which prohibits tents and other temporary fixtures from being permitted as an accessory structure. Motion was made by Mayor Pr",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 17 - Article V. - Standards and Supplementary Use Regulations - Se",
+          "context": "Text Amendment: Chapter 17 - Article V. - Standards and Supplementary Use Regulations - Sec. 17-535. - Family Care Homes (Group Homes) Motion was made by Council member Ruth Richardson Ray seconded by Council member Amy West Whitley to open a public hearing related to text amendment 2026-O17 Sec. 17",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 17 - Article XI. - Signs Motion was made by Council member Amy Wes",
+          "context": "Text Amendment: Chapter 17 - Article XI. - Signs Motion was made by Council member Amy West Whitley seconded by Council member Ruth Richardson Ray to open a public hearing related to text amendment 2026-O7 regarding Article XI. Signs. Motion carried unanimously Town Manager Phillip McDaniel describe",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: Chapter 17 - Article XII. - Nonconforming situations - Sec. 17-1307. - Aba",
+          "context": "Text Amendment: Chapter 17 - Article XII. - Nonconforming situations - Sec. 17-1307. - Abatement and discontinuance of nonconforming situations Motion was made by Council member Amy West Whitley seconded by Council member Ruth Richardson Ray to open a public hearing related to text amendment 2026-O1",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-12-03",
+      "ti": true,
       "title": "Town Council Meeting One - 03 Dec 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11807",
       "web_checked": true
@@ -241,8 +761,143 @@
       "file_url": "https://selma.civicweb.net/document/137590/Town%20Council%20Meeting%20Two%20-%2008%20Dec%202026.pdf?handle=43DD08CECEAE4F1BA249157A61ECDBAF",
       "first_seen": "2026-12-05",
       "id": "cw11808",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Conditional Rezoning Application",
+          "context": "Conditional Rezoning Application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Conditional Rezoning Request + Special Use Permit: 5 - 35 Parcel No. 14054010 Data Center",
+          "context": "Conditional Rezoning Request + Special Use Permit: 5 - 35 Parcel No. 14054010 Data Center - Advanced Manufacturing, Inc. Town Manager - Phillip McDaniel 20261109 Project Volt - Special Use Permit 20261022 Project Volt - Conditional Zoning 20261124 Project Volt",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Expiration of Conditional Zoning District. Construction of a PUD-B or PUD-I must begin wit",
+          "context": "Expiration of Conditional Zoning District. Construction of a PUD-B or PUD-I must begin within one (1) year of the establishment of the conditional zoning district in which the development will be located. If all work authorized by the rezoning ceases for a continuous period of one (1) year after wor",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ In addition to other considerations, the following criteria shall be considered in the eva",
+          "context": "In addition to other considerations, the following criteria shall be considered in the evaluation of an application for a PUD-B or a PUD-I conditional zoning district",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Indicate proposed landscape buffer around perimeter of property, where required to screen",
+          "context": "Indicate proposed landscape buffer around perimeter of property, where required to screen from abutting uses Rezoning (Condition ! Zoning District) Applico;ion Page 6 of 9 Page 11 of 54 PHASING PLAN SHEET",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Land Use Plan. In addition to or as part of the materials submitted to satisfy the require",
+          "context": "Land Use Plan. In addition to or as part of the materials submitted to satisfy the requirements of Section 17-1750, \"Plans and Other Information to Accompany Petition,\" all applications for a PUD-B or PUD-I conditional zoning district shall be accompanied by a Land Use Plan prepared by a licensed en",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Proposed Use Rezoning (Conditional Zcnmg District) Appficotian Aag' 5 of 9 Page 10 of 54",
+          "context": "Proposed Use Rezoning (Conditional Zcnmg District) Appficotian Aag' 5 of 9 Page 10 of 54",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Proposed Use Rezoning (Conditional Zcnmg District) Appficotian Aag' 5 of 9 Page 19 of 54",
+          "context": "Proposed Use Rezoning (Conditional Zcnmg District) Appficotian Aag' 5 of 9 Page 19 of 54",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP A Master Plan or narrative may be provided to define the site plan elements that cannot be",
+          "context": "A Master Plan or narrative may be provided to define the site plan elements that cannot be readily depicted In graphic format",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Data on the market potential necessary to support the location of the site and the size of",
+          "context": "Data on the market potential necessary to support the location of the site and the size of uses in any planned development",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Sewer Provider Other master/site plan elements",
+          "context": "Sewer Provider Other master/site plan elements",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The location of any areas previously used for landfill or other waste disposal purposes th",
+          "context": "The location of any areas previously used for landfill or other waste disposal purposes that are known or reasonably should be known to the applicant MASTER / SITE PLAN Provide the following in Tabular Form. Multiple tables may be utilized as appropriate",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Acceptable decibel level will be approved as a condition of the Special Use Permit at a le",
+          "context": "Acceptable decibel level will be approved as a condition of the Special Use Permit at a level between 55 dbl and 80 dbl",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP After approval of the Special Use Permit but prior to the issuance of the certificate of z",
+          "context": "After approval of the Special Use Permit but prior to the issuance of the certificate of zoning compliance, the decommissioning plan shall be recorded with the Town Clerk. If the decommissioning plans are modified with Administrator approval or if the ownership of the data center changes, an updated",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP After approval of the Special Use Permit by the Town Council, but prior to issuing a certi",
+          "context": "After approval of the Special Use Permit by the Town Council, but prior to issuing a certificate of zoning compliance by the Administrator, the applicant must provide the Administrator with a certified cost estimate and performance guarantee for decommissioning. The performance guarantee must be in ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Permitted Uses, Dimensional Requirements, Buffer Screens and Parking. Those uses permitted",
+          "context": "Permitted Uses, Dimensional Requirements, Buffer Screens and Parking. Those uses permitted of right or by special use permit in the GB and IB zoning districts shall be permitted in PUD-Bs, and the dimensional requirements (i.e., minimum lot size, building setbacks, building height limitations, etc.)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Special Use Permit",
+          "context": "Special Use Permit",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA MUNICIPAL CODE Chapter 17 - UNIFIED DEVELOPMENT ORDINANCE ARTICLE XII. - OPEN SPACE Sec. 1",
+          "context": "MUNICIPAL CODE Chapter 17 - UNIFIED DEVELOPMENT ORDINANCE ARTICLE XII. - OPEN SPACE Sec. 17-1203.- Payment-in-lieu fees",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Text Amendment: 2026-O23 Chapter 17 - Article XII. - Open Space 44 - 49 Planning Technicia",
+          "context": "Text Amendment: 2026-O23 Chapter 17 - Article XII. - Open Space 44 - 49 Planning Technician - Evan McGaskill 2026-O26 Text Amendment - Action Agenda Item 2026-O26 Text Amendment",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-12-08",
+      "ti": true,
       "title": "Town Council Meeting Two - 08 Dec 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11808",
       "web_checked": true
@@ -255,6 +910,7 @@
       "id": "cw11809",
       "items": [],
       "meeting_date": "2026-12-07",
+      "ti": true,
       "title": "Special Appearance Commission - 07 Dec 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11809",
       "web_checked": true

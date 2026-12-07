@@ -6,8 +6,381 @@
       "board": "Land Use Review Board",
       "first_seen": "2026-12-04",
       "id": "es22d2daa1-97b5-468f-b40c-d1593fa7659e",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Alternate Means of Compliance. As part of a Utility Allocation/Annexation Agreement (UAA)",
+          "context": "Alternate Means of Compliance. As part of a Utility Allocation/Annexation Agreement (UAA) Development Agreement (DA) for a development project, the Town Ccouncil may apply alternate means of compliance with otherwise applicable UDO design, connectivity, sign, landscaping, parking, lighting, or simil",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Compliance with Comprehensive Plan. Zoning Text and Map Amendments shall be made in accord",
+          "context": "Compliance with Comprehensive Plan. Zoning Text and Map Amendments shall be made in accordance with a comprehensive plan. The LURB shall have advised and commented on whether the proposed amendment is consistent with any comprehensive plan that has been adopted and any other officially adopted plan ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ On February 21, 2024, the Town Council approved an expansion of the initial PUD through a",
+          "context": "On February 21, 2024, the Town Council approved an expansion of the initial PUD through a Zoning Map Amendment (ZMA-6- _______________________________________________________________________________________ Page 2 of 28 8 Town of Knightdale S",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Provided brief overview of the rezoning and permitting process",
+          "context": "Provided brief overview of the rezoning and permitting process",
+          "pins": []
+        },
+        {
+          "acres": "8.91",
+          "address": "809 Charvoz Cir",
+          "case": "REZ REQUEST: Beacon Partners has submitted a Zoning Map Amendment to rezone approximately 8.91",
+          "context": "REQUEST: Beacon Partners has submitted a Zoning Map Amendment to rezone approximately 8.91 acres located at the corner of Milburnie Lake Drive and Farmwell Road (0 Milburne Lake Dr, 809 Charvoz Cir, 817 Charvoz Cir, 5909 Farmwell Rd; Wake County PINs 1744051409, 1744052574, 1744054378, & 1744055727)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ When the lowest floor and the lowest adjacent grade of a structure or the lowest ground el",
+          "context": "When the lowest floor and the lowest adjacent grade of a structure or the lowest ground elevation of a parcel in a Special Flood Hazard Area is above the BFE, advise the property owner of the option to apply for a Letter of Map Amendment (LOMA) from FEMA. Maintain a copy of the LOMA issued by FEMA i",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "5845 Farmwell Road",
+          "case": "REZ ZMA-2-26: 5845 Farmwell Road Office Gideon Smith, Senior Planner, reviewed the location, z",
+          "context": "ZMA-2-26: 5845 Farmwell Road Office Gideon Smith, Senior Planner, reviewed the location, zoning, project proposal, and timeline for ZMA-2-26. The proposed Zoning Map Amendment would rezone 5845 Farmwell Road from General Residential Low-Density (GR3) to Neighborhood Mixed- Use- Conditional District ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "5845 Farmwell Road",
+          "case": "REZ ZMA-2-26: Farmwell Road Office - Conditional District Rezoning o On August 19, 2026, Town",
+          "context": "ZMA-2-26: Farmwell Road Office - Conditional District Rezoning o On August 19, 2026, Town Council voted to APPROVE the Zoning Map Amendment to rezone 5845 Farmwell Road (Wake County PIN 1743-95-2336) to Neighborhood Mixed-Use - Conditional District (NMX-CD) to allow for the conversion of the existin",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ ZMA-2-26: Farmwell Road Office- Conditional District Rezoning",
+          "context": "ZMA-2-26: Farmwell Road Office- Conditional District Rezoning",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Administrative Site Plan",
+          "context": "Administrative Site Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Applicability. An Administrative Site Plan Approval and associated construction improvemen",
+          "context": "Applicability. An Administrative Site Plan Approval and associated construction improvement permit (CIP) are required for an individual building or buildings on previously platted lots",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Applicability. Pursuant to N.C.G.S.160D-108(d) and not withstanding any other provision or",
+          "context": "Applicability. Pursuant to N.C.G.S.160D-108(d) and not withstanding any other provision or amendment, a landowner may apply for approval of a Site-Specific Development Plan (Master Plan) as defined in the statute that shall entitle said landowner to develop the property over a period beyond the orig",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Board Powers and Responsibilities. A request to extend Vested Rights to a previously appro",
+          "context": "Board Powers and Responsibilities. A request to extend Vested Rights to a previously approved Site- Specific Development Plan (Master Plan) shall be reviewed and approved by the Town Council after notice and public hearing",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Conversion from Motorized Spaces. During the site plan approval process, the DRC may allow",
+          "context": "Conversion from Motorized Spaces. During the site plan approval process, the DRC may allow a new or a pre-existing development to convert up to five (5) percent of its motorized vehicle spaces to non-required additional bicycle parking, as long as the spaces are conveniently located near a building ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Curb cuts and site vehicular access shall be minimized in frequency and width and shall no",
+          "context": "Curb cuts and site vehicular access shall be minimized in frequency and width and shall not dominate the site plan or the property and street frontage",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP DEVELOPMENT STANDARDS Knightdale Gateway Phase 3 is a master planned class A business park",
+          "context": "DEVELOPMENT STANDARDS Knightdale Gateway Phase 3 is a master planned class A business park designed to the development standards of the MI zoning district. 8.1 PERMITTED USES The Knightdale Gateway Phase 3 property may be used for, and only for, the uses listed immediately below. The permitted uses ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Effect of Approval of Vesting. A Vested Right shall confer upon the landowner the right to",
+          "context": "Effect of Approval of Vesting. A Vested Right shall confer upon the landowner the right to undertake and complete the development and use of said property under the terms and conditions of the approved Site-Specific Development Plan (Master Plan). The establishment of a Vested Right on a piece of pr",
+          "pins": []
+        },
+        {
+          "acres": "33",
+          "address": null,
+          "case": "SP Future Park Site Master Plan Kevin Lewis, Senior Planner, updated the board on the roughly",
+          "context": "Future Park Site Master Plan Kevin Lewis, Senior Planner, updated the board on the roughly 33 acres of land that was donated to the Town near Marks Creek Road and Knightdale Eagle Rock Road. A Community Center and Town park are being proposed. Mr. Lewis commented on the three concepts that were on d",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP INFRASTRUCTURE 9.1 STREETS AND SIDEWALKS Streets and sidewalks within Knightdale Gateway P",
+          "context": "INFRASTRUCTURE 9.1 STREETS AND SIDEWALKS Streets and sidewalks within Knightdale Gateway Phase 3 are designed to meet the standards of the Town of Knightdale, including roadway improvements along Farmwell Road. Pedestrian crossings as outlined on the Master Plan shall incorporate elements of the Riv",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Inclusion of all staff related recommendations. Since the public hearing, the applicant ha",
+          "context": "Inclusion of all staff related recommendations. Since the public hearing, the applicant has submitted a revised Master Plan that has addressed all staff recommendations such as including additional shrubs at the front of the retaining wall abutting Milburnie Lake Drive and the inclusion of a bus she",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP MASTER PLAN ..............................................................................",
+          "context": "MASTER PLAN ................................................................................................ 7",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP MASTER PLAN 7 PPAB 14282217v1 67 KNIGHTDALE GATEWAY PHASE 3 PLANNED UNIT DEVELOPMENT 8 PPA",
+          "context": "MASTER PLAN 7 PPAB 14282217v1 67 KNIGHTDALE GATEWAY PHASE 3 PLANNED UNIT DEVELOPMENT 8 PPAB 14282217v1 68 KNIGHTDALE GATEWAY PHASE 3 PLANNED UNIT DEVELOPMENT",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP MASTER PLAN V BL A LE SITE DATA TABLE",
+          "context": "MASTER PLAN V BL A LE SITE DATA TABLE",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Other Local Development Approvals. Pursuant to N.C.G.S. \u00a7160 D-1007, unless otherwise spec",
+          "context": "Other Local Development Approvals. Pursuant to N.C.G.S. \u00a7160 D-1007, unless otherwise specified herein, all other development approvals expire one (1) year after issuance unless work has substantially commenced. Expiration of a development approval does not affect the duration of a vested right esta",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Outparcel. A parcel of land designated on an approved commercial group development site pl",
+          "context": "Outparcel. A parcel of land designated on an approved commercial group development site plan or determined as such by the Land Use Administrator. An outparcel shall be secondary in nature to the primary commercial development. It shall contain a single building and be independent of the total develo",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP PROPOSED MASTER PLAN: The proposed expansion includes an additional building and incorpora",
+          "context": "PROPOSED MASTER PLAN: The proposed expansion includes an additional building and incorporates new parcels into the overall development area. As a result, an updated Planned Unit Development (PUD) is required to accommodate the expanded site and establish the appropriate development standards and mas",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Procedure. To receive Administrative Site Plan approval and a CIP, a completed Master Plan",
+          "context": "Procedure. To receive Administrative Site Plan approval and a CIP, a completed Master Plan Application must be submitted for review. Table 12.2(D)(5)(b) Administrative Site Plan Approval Procedure SUBMITTAL REVIEWING ACTION TO BE TAKEN APPEAL PROCESS REQUIREMENTS AUTHORITY Sketch Plan (12.3.D) Land ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The bus stop proposed along Farmwell Road (further identified on the subject Master Plan (",
+          "context": "The bus stop proposed along Farmwell Road (further identified on the subject Master Plan (ZMA-4-26)) shall be constructed prior to Certificate of Occupancy for the building on the subject property. In addition, said bus shelter shall be provided in coordination with the Town, NCDOT, and GoRaleigh",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Tree Preservation. Site design shall prioritize The minimum number of spaces required by S",
+          "context": "Tree Preservation. Site design shall prioritize The minimum number of spaces required by Section 7.1 (G)(2) may be adjusted by the Land Use Administrator when it has been determined that the reductions are necessary to the preserveretention a tree orof healthy trees with a twelve (12) inch or greate",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Unified Development. A parcel, or contiguous group of parcels, developed under a uniform d",
+          "context": "Unified Development. A parcel, or contiguous group of parcels, developed under a uniform development scheme, receiving site plan or master plan approval as a unit. Property can be subdivided with multiple owners",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Applicability. Subdivisions shall include all divisions of a tract or parcel of land into",
+          "context": "Applicability. Subdivisions shall include all divisions of a tract or parcel of land into two (2) or more lots, building sites, or other divisions when any one (1) or more of those divisions is created for the purposes of sale or building development, whether immediate or future, and shall include a",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Declaration of Necessity. In order to protect and promote the health, safety, and general",
+          "context": "Declaration of Necessity. In order to protect and promote the health, safety, and general welfare of the town and its ETJ, the Knightdale UDO is adopted by the Town Council to regulate and restrict by means of zoning and subdivision regulations the height and size of buildings and other structures; ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Establishment of Common Law Vesting Plans. Previously approved Site-Specific Development P",
+          "context": "Establishment of Common Law Vesting Plans. Previously approved Site-Specific Development Plans (Master Plans) shall be reviewed for compliance and consistency and subsequently approved by the Land Use Administrator or designee in accordance with the provisions of this Chapter, providing the proposed",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Exempt Plats. An Exempt Plat involves the dedication of easements or rights-of-way, or mee",
+          "context": "Exempt Plats. An Exempt Plat involves the dedication of easements or rights-of-way, or meets the standards for exempt plats as stated in G.S. 160D-802(a)(1)-(5) which include recombination plats. Exempt plats are reviewed according to the following procedure: Table 12.2(D)(6)(b) Subdivision Exempt P",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB New Application Required. Should Construction Drawing approvals expire, a new application",
+          "context": "New Application Required. Should Construction Drawing approvals expire, a new application for subdivision approval will be required in accordance with the processes outlined within this Chapter before development may re-commence and any Final Plats be approved and/or recorded",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Notice to Proceed with Construction Activity. Only after receiving Final Plat approval for",
+          "context": "Notice to Proceed with Construction Activity. Only after receiving Final Plat approval for a Family/Minor Subdivision or Construction Drawing approval for Major Subdivisions as prescribed by this Chapter and other written approval and necessary permits from the appropriate regulating agencies, shall",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Subdivision Approvals",
+          "context": "Subdivision Approvals",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Any wireless telecommunications tower that ceases to be used for a period of at least thre",
+          "context": "Any wireless telecommunications tower that ceases to be used for a period of at least three-hundred sixty-five (365) consecutive days shall be removed at the expense of the property owner or Special Use Permit holder within thirty (30) days of notification by the Land Use Administrator. Failure to r",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP The continued availability of remote parking spaces necessary to meet the requirements of",
+          "context": "The continued availability of remote parking spaces necessary to meet the requirements of this section shall be ensured by an appropriate condition that the continued validity of the zoning compliance or special use permit shall be dependent upon the permit holder's continued ability to provide the ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA A development allowance is requested to provide relief from the cross-access connection re",
+          "context": "A development allowance is requested to provide relief from the cross-access connection requirements outlined in Section 7.1.D of the Town of Knightdale Unified Development Ordinance due to existing topographical constraints, including significant grade changes across the property. 19 PPAB 14282217v",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Applicability. A Zoning Text Amendment (ZTA) may be initiated by the Town Council, the LUR",
+          "context": "Applicability. A Zoning Text Amendment (ZTA) may be initiated by the Town Council, the LURB, the Land Use Administrator or any private citizen by filing an application with the Land Use Administrator",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Do not store merchandise, equipment, products, supplies, or materials outside of the premi",
+          "context": "Do not store merchandise, equipment, products, supplies, or materials outside of the premises. Currently, the Town\u2019s UDO requires a zoning compliance permit for all businesses, including home occupations. UDO Chapter 5 also contains additional standards specific to home occupations. The text amendme",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Procedure. Table 12.2(F)(2)(d) Text Amendment Approval Procedure SUBMITTAL REVIEWING ACTIO",
+          "context": "Procedure. Table 12.2(F)(2)(d) Text Amendment Approval Procedure SUBMITTAL REVIEWING ACTION TO BE TAKEN APPEAL REQUIREMENTS AUTHORITY PROCESS Text Amendment Land Use Review for Completeness & n/a Applicat",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA STATEMENT OF CONSISTENCY: UNIFIED DEVELOPMENT ORDINANCE ........ 11",
+          "context": "STATEMENT OF CONSISTENCY: UNIFIED DEVELOPMENT ORDINANCE ........ 11",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA STATEMENT OF CONSISTENCY: UNIFIED DEVELOPMENT ORDINANCE Knightdale Gateway Phase 3 is prop",
+          "context": "STATEMENT OF CONSISTENCY: UNIFIED DEVELOPMENT ORDINANCE Knightdale Gateway Phase 3 is proposed to be developed as a Planned Unit Development Overlay District (PUD), according to the base Manufacturing and Industrial zoning district (MI). The Knightdale Gateway Phase 3 master plan is designed to comp",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA ZTA-3-26: Flood Damage Prevention Updates Kevin Lewis, Senior Planner, provided an overvie",
+          "context": "ZTA-3-26: Flood Damage Prevention Updates Kevin Lewis, Senior Planner, provided an overview of ZTA-3-26. The zoning text amendment would apply to section 9.5, 12.3.c, and 15 of the Unified Development Ordinance. Mr. Lewis reviewed the zoning text amendment\u2019s consistency with the KnightdaleNext v.2 2",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA ZTA-3-26: Flood Damage Prevention Updates o On August 19, 2026, Town Council voted to APPR",
+          "context": "ZTA-3-26: Flood Damage Prevention Updates o On August 19, 2026, Town Council voted to APPROVE the Zoning Text Amendment to amend chapters 9 and 15 of the Unified Development Ordinance related to Flood Damage Prevent requirements, consistent with North Carolina Department of Public Safety and FEMA re",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Zoning Text Amendment",
+          "context": "Zoning Text Amendment",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Board of Adjustment (BOA). For the purposes of this Ordinance, the Board of Adjustment sha",
+          "context": "Board of Adjustment (BOA). For the purposes of this Ordinance, the Board of Adjustment shall be the decision making body for Appeals of administrative decisions and requests for Variances",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Concurring vote of a super-majority (four-fifths) of the regular voting membership (exclud",
+          "context": "Concurring vote of a super-majority (four-fifths) of the regular voting membership (excluding vacant seats or disqualified members in the absence of qualified alternates) shall be necessary to grant any Variance. All other actions during the quasi-judicial segment shall be taken by a simple majority",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Quorum. A quorum for the quasi-judicial Board of Adjustment shall consist of a super-major",
+          "context": "Quorum. A quorum for the quasi-judicial Board of Adjustment shall consist of a super-majority (four-fifths) of the Board of Adjustment membership (excluding vacant seats or disqualified members in the absence of qualified alternates) for Variance cases and equal to a simple majority of the Board of ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Review, provide input, and make recommendations for variance requests",
+          "context": "Review, provide input, and make recommendations for variance requests",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ZMA-16-21",
+          "context": "with the character and objectives of the Knightdale River District, the applicant has proposed architectural standards that are intended to align with the goals and design principles identified in the Knightdale River District Small Area Plan. These standards are set forth in Section VII. These arch",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-11-09",
+      "ti": true,
       "title": "Land Use Review Board 2026-11-09",
       "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=9514",
       "web_checked": true
@@ -20,6 +393,7 @@
       "id": "es552f3307-b0a7-40c4-b0a0-2ae65d4bc1c2",
       "items": [],
       "meeting_date": "2026-09-08",
+      "ti": true,
       "title": "Knightdale Town Council Work Session 2026-09-08",
       "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=8975",
       "web_checked": true
@@ -30,8 +404,185 @@
       "board": "Board of Adjustment",
       "first_seen": "2026-12-04",
       "id": "es604ba900-1a1b-4cc3-9b48-b5f65821622a",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ At the time of initial development of the subject property, the developer shall reestablis",
+          "context": "At the time of initial development of the subject property, the developer shall reestablish the 20\u2019 landscape buffer (the \u201c20\u2019 Landscape Buffer\u201d) required by the Zoning Map Amendment Conditional Zoning Plan for Midtown Commons prepared by Withers & Ravenel dated 07/14/08 (last revised 08/11/08) and ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Subject to approval by the North Carolina Department of Transportation and Town Planning S",
+          "context": "Subject to approval by the North Carolina Department of Transportation and Town Planning Staff at the time of initial development of the subject property, the existing sidewalk located in the Knightdale Boulevard right-of-way and shown on the 2008 Conditional Zoning Plan shall be replaced with a ten",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ The Subject Property, referenced as Midtown Commons Lot 1 (Exhibit 2; Book of Maps 2008, P",
+          "context": "The Subject Property, referenced as Midtown Commons Lot 1 (Exhibit 2; Book of Maps 2008, Page 343 of the Wake County Register of Deeds), is currently zoned HBCD - Highway Business Conditional District. _______________________________________________________________________________________ Page 3 of ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ \u201cConditional Districts provide for orderly and flexible development under the spirit and i",
+          "context": "\u201cConditional Districts provide for orderly and flexible development under the spirit and intent of the general policies of the General District without the constraints of the principal structure dimensional standards. Conditional Districts are constructed in a comprehensive manner and, therefore, es",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP If this VAR-2-26 Variance Petition is approved, a site plan that conforms to the Highway B",
+          "context": "If this VAR-2-26 Variance Petition is approved, a site plan that conforms to the Highway Business (HB) District and the UDO may be submitted for review and approval through the Town\u2019s Administrative Approval Process",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP UDO Section 6.9 (Commercial Building Type Standards - Parking Location). Parking shall be",
+          "context": "UDO Section 6.9 (Commercial Building Type Standards - Parking Location). Parking shall be allowed in the front yard; provided that the maximum number of parking spaces allowed in the front yard shall be no greater than the number allowed by the final site plan for the Approved Development Project",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP UDO Section 6.9 (Commercial Building Type Standards - Yard Setbacks). The maximum front ya",
+          "context": "UDO Section 6.9 (Commercial Building Type Standards - Yard Setbacks). The maximum front yard setback shall be no greater than the setback as set forth in the final site plan for the Approved Development Project",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA According to the Town of Knightdale Unified Development Ordinance (UDO)",
+          "context": "According to the Town of Knightdale Unified Development Ordinance (UDO)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "202 Hinton Oaks Boulevard",
+          "case": "TCA SUMMARY Smith Anderson Law Firm, applicant, on behalf of Woodhaven Knightdale, LLC, proper",
+          "context": "SUMMARY Smith Anderson Law Firm, applicant, on behalf of Woodhaven Knightdale, LLC, property owner, has applied for variances related to building setbacks and parking lot location for the property located at 202 Hinton Oaks Boulevard (Wake County PIN 1744-55-0156). The requested variances are from p",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR APPLICANT OFFERED CONDITIONS Pursuant to NCGS Section 160D-705 and Section 12.2.F.3.d.ii o",
+          "context": "APPLICANT OFFERED CONDITIONS Pursuant to NCGS Section 160D-705 and Section 12.2.F.3.d.ii of the UDO, the Board of Adjustment may impose appropriate conditions and safeguards in conformity with the UDO, provided such conditions are reasonably related to the variance. Below are conditions offered by t",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Any request within any designated floodway or non-encroachment area where the variance wou",
+          "context": "Any request within any designated floodway or non-encroachment area where the variance would result in any increase in flood levels during the base flood discharge. _______________________________________________________________________________________ Page 8 of 8 12",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Exhibit 1: Variance Petition Application",
+          "context": "Exhibit 1: Variance Petition Application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR General Required Findings of Fact: The BOA must make the following determinations of fact",
+          "context": "General Required Findings of Fact: The BOA must make the following determinations of fact for all variance requests",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Items Not Cause for Variance",
+          "context": "Items Not Cause for Variance",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Once the subject property\u2019s development is approved, constructed and the final certificate",
+          "context": "Once the subject property\u2019s development is approved, constructed and the final certificate of occupancy has been issued (the \u201cApproved Development Project\u201d), the variances shall be limited as follows",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Parking is allowed in the front yard and in front of a building\u2019s primary fa\u00e7ade The submi",
+          "context": "Parking is allowed in the front yard and in front of a building\u2019s primary fa\u00e7ade The submitted Application (Exhibit 1) provides information and evidence for the Board of Adjustment to consider as it relates to the requested variances and the Findings of Fact. Additional sworn testimony and documenta",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Required Findings of Fact: The BOA, after having held a public hearing on the matter, may",
+          "context": "Required Findings of Fact: The BOA, after having held a public hearing on the matter, may grant or deny a variance based on the following",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Staff recommendations are not applicable to variance cases. Knightdale Strategic Prioritie",
+          "context": "Staff recommendations are not applicable to variance cases. Knightdale Strategic Priorities Safe Connected & Inclusive Sustainable Active & Healthy Organizational Excellence 4 Town of Knightdale Staff Rep",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR The Applicant submitted a Variance Petition Application (Exhibit 1) on May 8, 2026, which",
+          "context": "The Applicant submitted a Variance Petition Application (Exhibit 1) on May 8, 2026, which contains the requests, supporting information, and pertinent exhibits",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR The Applicant\u2019s Variance Petition Application (Exhibit 1) includes additional information",
+          "context": "The Applicant\u2019s Variance Petition Application (Exhibit 1) includes additional information and evidence. IV. SPECIFIC VARIANCE REQUESTS: The Applicant requests two variances from Chapter 6 and one variance from Chapter 7. If the subject variances are granted, the following shall apply to the Subject ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR The area between any parking lot and the intersection of Knightdale Boulevard and Hinton O",
+          "context": "The area between any parking lot and the intersection of Knightdale Boulevard and Hinton Oaks Boulevard, as generally shown as the \u201cPedestrian Walkway with Benches and Landscaping\u201d on the Illustrative Variance Exhibit submitted contemporaneously with this variance application, shall be programmed as",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR The exhibits made part of this VAR-2-26 Variance Petition application are only provided to",
+          "context": "The exhibits made part of this VAR-2-26 Variance Petition application are only provided to illustrate the potential variances, the impact of certain deed restrictions, and the location of the existing utility easement on the subject property. The depicted location of building(s), parking, and all ot",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR The variance is consistent with the spirit, purpose and intent of this Ordinance, such tha",
+          "context": "The variance is consistent with the spirit, purpose and intent of this Ordinance, such that public safety is secured and substantial justice is achieved. All findings of fact must be met in order for the variance request to be granted. ________________________________________________________________",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR VAR-2-26 202 Hinton Oaks Variance Chair Hart asked Senior Planner, Gideon Smith to speak o",
+          "context": "VAR-2-26 202 Hinton Oaks Variance Chair Hart asked Senior Planner, Gideon Smith to speak on behalf of the case. Mr. Smith gave an overview of the parcel and stated that both the applicant for the variance and Town Staff are requesting that the VAR-2-26 quasi-judicial hearing be continued to the Augu",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ZMA-10-07",
+          "context": "On November 19, 2007, Town Council adopted Ordinance #07-11-19-001 for ZMA-10-07 Midtown Commons to amend the zoning map to rezone the property to HBCD and approved the Conditional District with a site-specific development plan showing 230,922 square feet of",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-08-25",
+      "ti": true,
       "title": "Board of Adjustment 2026-08-25",
       "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=8974",
       "web_checked": true
@@ -42,8 +593,101 @@
       "board": "Joint Public Hearing",
       "first_seen": "2026-12-04",
       "id": "es8d443c81-6adb-4f7b-8576-f9b448b30e72",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Amy Jackson 17 PPAB 14282217v1 Page 78 of 178 Neighborhood Meeting Guidelines Neighborhood",
+          "context": "Amy Jackson 17 PPAB 14282217v1 Page 78 of 178 Neighborhood Meeting Guidelines Neighborhood Meetings are a required step within the rezoning process. The standards for Neighborhood Meetings can be found in UDO Section 12.2.C.3. Neighborhood Meetings may be held in-person or virtually. Why are",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Applicant presentation: applicant will describe the nature of this rezoning request",
+          "context": "Applicant presentation: applicant will describe the nature of this rezoning request",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Provided brief overview of the rezoning and permitting process",
+          "context": "Provided brief overview of the rezoning and permitting process",
+          "pins": []
+        },
+        {
+          "acres": "8.91",
+          "address": "809 Charvoz Cir",
+          "case": "REZ REQUEST: Beacon Partners has submitted a Zoning Map Amendment for approximately 8.91 acres",
+          "context": "REQUEST: Beacon Partners has submitted a Zoning Map Amendment for approximately 8.91 acres located at the corner of Milburnie Lake Drive and Farmwell Road (0 Milburnie Lake Dr, 809 Charvoz Cir, 817 Charvoz Cir, 5909 Farmwell Rd; Wake County PINs 1744051409, 1744052574, 1744054378, & 1744055727) from",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP DEVELOPMENT STANDARDS Knightdale Gateway Phase 3 is a master planned class A business park",
+          "context": "DEVELOPMENT STANDARDS Knightdale Gateway Phase 3 is a master planned class A business park designed to the development standards of the MI zoning district. 8.1 PERMITTED USES The Knightdale Gateway Phase 3 property may be used for, and only for, the uses listed immediately below. The permitted uses ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP INFRASTRUCTURE 9.1 STREETS AND SIDEWALKS Streets and sidewalks within Knightdale Gateway P",
+          "context": "INFRASTRUCTURE 9.1 STREETS AND SIDEWALKS Streets and sidewalks within Knightdale Gateway Phase 3 are designed to meet the standards of the Town of Knightdale, including roadway improvements along Farmwell Road. Pedestrian crossings as outlined on the Master Plan shall incorporate elements of the Riv",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP MASTER PLAN ..............................................................................",
+          "context": "MASTER PLAN ................................................................................................ 7",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP MASTER PLAN 7 PPAB 14282217v1 Page 68 of 178 KNIGHTDALE GATEWAY PHASE 3 PLANNED UNIT DEVEL",
+          "context": "MASTER PLAN 7 PPAB 14282217v1 Page 68 of 178 KNIGHTDALE GATEWAY PHASE 3 PLANNED UNIT DEVELOPMENT",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP PROPOSED MASTER PLAN: The proposed expansion includes an additional building and incorpora",
+          "context": "PROPOSED MASTER PLAN: The proposed expansion includes an additional building and incorporates new parcels into the overall development area. As a result, an updated Planned Unit Development (PUD) is required to accommodate the expanded site and establish the appropriate development standards and mas",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Do not store merchandise, equipment, products, supplies, or materials outside of the premi",
+          "context": "Do not store merchandise, equipment, products, supplies, or materials outside of the premises. Currently, the Town\u2019s UDO requires a zoning compliance permit for all businesses, including home occupations. UDO Chapter 5 also contains additional standards specific to home occupations. The text amendme",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA STATEMENT OF CONSISTENCY: UNIFIED DEVELOPMENT ORDINANCE ........ 11",
+          "context": "STATEMENT OF CONSISTENCY: UNIFIED DEVELOPMENT ORDINANCE ........ 11",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA STATEMENT OF CONSISTENCY: UNIFIED DEVELOPMENT ORDINANCE Knightdale Gateway Phase 3 is prop",
+          "context": "STATEMENT OF CONSISTENCY: UNIFIED DEVELOPMENT ORDINANCE Knightdale Gateway Phase 3 is proposed to be developed as a Planned Unit Development Overlay District (PUD), according to the base Manufacturing and Industrial zoning district (MI). The Knightdale Gateway Phase 3 master plan is designed to comp",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ZMA-16-21",
+          "context": "consistent with the character and objectives of the Knightdale River District, the applicant has proposed architectural standards that are intended to align with the goals and design principles identified in the Knightdale River District Small Area Plan. These standards are set forth in Section VII.",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-15",
+      "ti": true,
       "title": "Joint Public Hearing 2026-10-15",
       "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=9137",
       "web_checked": true
@@ -54,8 +698,52 @@
       "board": "Knightdale Town Council Meeting",
       "first_seen": "2026-12-04",
       "id": "es91b04144-faae-4188-b488-a865183c4607",
-      "items": [],
+      "items": [
+        {
+          "acres": "57.81",
+          "address": "4402 Old Faison Road",
+          "case": "ANX Faison Reserve Annexation Public hearing opened at 7:40 p.m. Senior Planner Gideon Smith p",
+          "context": "Faison Reserve Annexation Public hearing opened at 7:40 p.m. Senior Planner Gideon Smith presented AN-5-26, a voluntary annexation petition for 57.81 acres located at 4402 Old Faison Road and 0 Woodfield Lane. The development at this location was approved in April 2026 and will consist of 186 reside",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Knightdale Wendell Annexation Agreement Public hearing opened at 7:36 p.m. Development Ser",
+          "context": "Knightdale Wendell Annexation Agreement Public hearing opened at 7:36 p.m. Development Services Director Jason Brown provided an overview of annexation agreements, noting that Knightdale has longstanding agreements with all its neighboring communities. He shared that the original annexation agreemen",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Conduct up to three (3) virtual coordination meetings with the Owner to discuss and review",
+          "context": "Conduct up to three (3) virtual coordination meetings with the Owner to discuss and review program needs, blocking, and final test fit layout. Facilities Master Planning",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Space Needs Assessment and Facilities Master Plan",
+          "context": "Space Needs Assessment and Facilities Master Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Town Hall Conceptual Master Plan: o Develop conceptual master plan options for Town Hall",
+          "context": "Town Hall Conceptual Master Plan: o Develop conceptual master plan options for Town Hall, including one (1) relocation option and one (1) renovation of current location option. The renovation option could also explore the possibility of expansion to the existing facility. o Site master planning incl",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA ZTA-2-26 Legislative & Quarterly Updates Development Services Director Jason Brown present",
+          "context": "ZTA-2-26 Legislative & Quarterly Updates Development Services Director Jason Brown presented ZTA-2-26, a staff-initiated request to amend the Unified Development Ordinance (UDO) to comply with recent changes in NC General Statute. He shared the zoning text amendment process and indicated that chapte",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-12-07",
+      "ti": true,
       "title": "Knightdale Town Council Meeting 2026-12-07",
       "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=9586",
       "web_checked": true
@@ -68,6 +756,7 @@
       "id": "esc0eb8f84-3f01-41d4-ab00-6848182420eb",
       "items": [],
       "meeting_date": "2026-10-05",
+      "ti": true,
       "title": "Knightdale Town Council Work Session 2026-10-05",
       "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=9125",
       "web_checked": true
@@ -80,6 +769,7 @@
       "id": "esc6cf38dc-e38d-4c64-a495-ff8670ebefc3",
       "items": [],
       "meeting_date": "2026-11-02",
+      "ti": true,
       "title": "Knightdale Town Council Work Session 2026-11-02",
       "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=9498",
       "web_checked": true
@@ -90,8 +780,1627 @@
       "board": "Knightdale Town Council Meeting",
       "first_seen": "2026-12-04",
       "id": "esd9327946-34e3-4065-8986-05fb93f2e21b",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Annexation & Phasing. Developer acknowledges that Property is within the Town\u2019s Extra Terr",
+          "context": "Annexation & Phasing. Developer acknowledges that Property is within the Town\u2019s Extra Territorial Jurisdiction (ETJ) and that it will be required that the Property be annexed into the Town\u2019s Corporate Limits. Developer acknowledges that Project will be developed within seven phases and in accordance",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Knightdale-Raleigh Annexation Agreement Public hearing opened at 7:23 p.m. Development Ser",
+          "context": "Knightdale-Raleigh Annexation Agreement Public hearing opened at 7:23 p.m. Development Services Director Jason Brown reviewed the town's current annexation agreement with the City of Raleigh that was adopted in 1994, amended in 2006, and will expire in October of 2026. Mr. Brown shared that no chang",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Public Utilities. If any lot proposed by the family subdivision is within 300 feet from th",
+          "context": "Public Utilities. If any lot proposed by the family subdivision is within 300 feet from the public water line and/or public sewer system, the lot shall connect to the public water system and/or public sewer system if a residence is proposed. A voluntary annexation petition is required to be submitte",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Applicability. An amendment to the Official Zoning Map, or \u201cZoning Map Amendment\u201d (ZMA) ma",
+          "context": "Applicability. An amendment to the Official Zoning Map, or \u201cZoning Map Amendment\u201d (ZMA) may be initiated by the Town Council, the LURB, the Land Use Administrator, or any private citizen by filing an application with the Land Use Administrator",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Applicant. Conditional District classification shall only be considered upon the request o",
+          "context": "Applicant. Conditional District classification shall only be considered upon the request of the owners and/or their representatives of all the property to be included",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Compliance with Comprehensive Plan. Zoning Text and Map Amendments shall be made in accord",
+          "context": "Compliance with Comprehensive Plan. Zoning Text and Map Amendments shall be made in accordance with a comprehensive plan. The LURB shall have advised and commented on whether the proposed amendment is consistent with any comprehensive plan that has been adopted and any other officially adopted plan ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Content of Application. The Master Plan, as a site-specific Conditional Zoning Plan, is it",
+          "context": "Content of Application. The Master Plan, as a site-specific Conditional Zoning Plan, is itself a condition of the ZMA-CD. In addition to the Master Plan, the applicant shall provide the exact land use classifications proposed for the Conditional District. Such use classifications may be selected fro",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Decision. A decision concerning a petition for re-zoning shall be as follows",
+          "context": "Decision. A decision concerning a petition for re-zoning shall be as follows",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Development shall be consistent with the submitted Conditional District Master Plan",
+          "context": "Development shall be consistent with the submitted Conditional District Master Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ During the legislative portion of the LURB meeting, the entire Board shall formulate recom",
+          "context": "During the legislative portion of the LURB meeting, the entire Board shall formulate recommendations on matters referred to it by the Town Council. Such matters shall include but not be limited to. Zoning Map Amendments, Zoning Text Amendments, and amendments to the Comprehensive Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ General Re-Zoning",
+          "context": "General Re-Zoning",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Grant the re-zoning as requested; or",
+          "context": "Grant the re-zoning as requested; or,",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Grant the re-zoning to a more restrictive general zoning district; or",
+          "context": "Grant the re-zoning to a more restrictive general zoning district; or,",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Grant the re-zoning with a combination of \u201cii\u201d and \u201ciii\u201d above; or",
+          "context": "Grant the re-zoning with a combination of \u201cii\u201d and \u201ciii\u201d above; or,",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Grant the re-zoning with a reduction in the area requested; or",
+          "context": "Grant the re-zoning with a reduction in the area requested; or,",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Neighborhood Meetings. A pre-submittal neighborhood meeting is required for all applicatio",
+          "context": "Neighborhood Meetings. A pre-submittal neighborhood meeting is required for all applications for a Zoning Map Amendment as outlined in 12.2(C)(3)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Newspaper Notice. The Town shall publish a notice once a week for two (2) successive calen",
+          "context": "Newspaper Notice. The Town shall publish a notice once a week for two (2) successive calendar weeks in a newspaper having general circulation in the area with a map showing the boundaries of the area affected by the proposed re-zoning. The map shall not be less than one-half (\u00bd) of a newspaper page ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ PROJECT SHALL BE COMPLETED IN ONE PHASE. NO FUTURE PHASES ARE PROPOSED AS PART OF THIS CON",
+          "context": "PROJECT SHALL BE COMPLETED IN ONE PHASE. NO FUTURE PHASES ARE PROPOSED AS PART OF THIS CONDITIONAL DISTRICT MASTER tdale EXISTING ZONING: GR3 (GENERAL RESIDENTIA",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ PROPOSED MASTER PLAN: The applicant is proposing to convert the existing home on the subje",
+          "context": "PROPOSED MASTER PLAN: The applicant is proposing to convert the existing home on the subject property to a Professional Office for Worry Free Psychology, PLLC. According to the applicant, if the proposed rezoning is approved: \uf0b7 Worry Free Psychology, PLLC will provide neuropsychological testing, psy",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Parking: LURB inquired about the number of parking spaces proposed and potential need for",
+          "context": "Parking: LURB inquired about the number of parking spaces proposed and potential need for additional parking in the future. Staff informed LURB that the number of proposed parking spaces complies with the UDO\u2019s parking standards. If additional parking is needed in the future, Staff will evaluate the",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Planned Development District. A zoning designation, functioning as a floating overlay dist",
+          "context": "Planned Development District. A zoning designation, functioning as a floating overlay district, that may be applied for by a developer as part of a re-zoning request (Section 12.2(3)(g)). These districts establish their own uses (Section 3.1C) but are otherwise subject to the requirements and regula",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Planned Unit Development Overlay District Rezoning",
+          "context": "Planned Unit Development Overlay District Rezoning",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Procedure. Table 12.2(F)(3)(e) Map Amendment (Re-Zoning) Approval Procedure SUBMITTAL REVI",
+          "context": "Procedure. Table 12.2(F)(3)(e) Map Amendment (Re-Zoning) Approval Procedure SUBMITTAL REVIEWING ACTION TO BE TAKEN APPEAL REQUIREMENTS AUTHORITY PROCESS Map Amendment Land Use Review for Completeness & n/a Application Administrator Ordinance Compl",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Procedure. Table 12.2(F)(3)(f)(v) Conditional District Re-Zoning Approval Procedure SUBMIT",
+          "context": "Procedure. Table 12.2(F)(3)(f)(v) Conditional District Re-Zoning Approval Procedure SUBMITTAL REVIEWING ACTION TO BE TAKEN APPEAL REQUIREMENTS AUTHORITY PROCESS Sketch Plan (12.3.D) Land Use For Non-Binding Review n/a w/ Environmental Administrator",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Process for adjacent properties to redevelop: Staff informed LURB that the adjacent proper",
+          "context": "Process for adjacent properties to redevelop: Staff informed LURB that the adjacent property owners would need to submit a rezoning petition for Town Council consideration. Any other proposal would be reviewed for consistency with the UDO and the Comprehensive Plan",
+          "pins": []
+        },
+        {
+          "acres": "0.59",
+          "address": "5845 Farmwell Road",
+          "case": "REZ REQUEST: Amber Margaretten, applicant and property owner, has submitted a petition request",
+          "context": "REQUEST: Amber Margaretten, applicant and property owner, has submitted a petition requesting a Zoning Map Amendment to rezone approximately \u00b10.59 acres of land located at 5845 Farmwell Road (Wake County PIN 1743-95-2336) from General Residential Low-Density (GR3) District to Neighborhood Mixed-Use ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Re-Zoning More than 50 Properties. When a zoning reclassification action directly affects",
+          "context": "Re-Zoning More than 50 Properties. When a zoning reclassification action directly affects more than 50 properties owned by a total of at least 50 different property owners, the preceding general public hearing notice requirements may be altered as follows",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Re-Zoning. The Conditional District (ZMA-CD) re-zoning process provides a procedure for th",
+          "context": "Re-Zoning. The Conditional District (ZMA-CD) re-zoning process provides a procedure for the re- zoning of property based upon the recognition that certain types of zoning districts would be inappropriate at particular locations in the absence of special conditions. This process affords a degree of c",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Required Findings. No application for a Planned Unit Development Overlay District Rezoning",
+          "context": "Required Findings. No application for a Planned Unit Development Overlay District Rezoning shall be approved unless all the following findings are made about the proposal: (i) Comprehensive Plan. The planned unit development shall conform with the general planning policies of the Town as set forth i",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Rezoning. See \u201cZoning Amendment.\u201d",
+          "context": "Rezoning. See \u201cZoning Amendment.\u201d",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Sign(s) Posted. In addition to the published and mailed notices, the Town shall post one (",
+          "context": "Sign(s) Posted. In addition to the published and mailed notices, the Town shall post one (1) or more prominent signs on or immediately adjacent to the subject property area reasonably calculated to give public notice of the proposed re-zoning. These signs shall remain posted until after the decision",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Standards of Corresponding General District to be Met. All standards and requirements of t",
+          "context": "Standards of Corresponding General District to be Met. All standards and requirements of the corresponding General District shall be met, except to the extent that the conditions imposed are more restrictive than those standards. However, when a Conditional District is a requirement of Section 3.1, ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ The burden of providing evidence and persuasion that any planned unit development is neces",
+          "context": "The burden of providing evidence and persuasion that any planned unit development is necessary and desirable shall in every case rest with the applicant. ii. Standards for Review. Approval of development through a Planned Unit Development Overlay District rezoning, including modifications to the req",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ The existing building shall be adaptively reused as a low-intensity professional office. N",
+          "context": "The existing building shall be adaptively reused as a low-intensity professional office. No building expansion is proposed as part of this rezoning",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ To review and make recommendations to the Town Council on proposed applications for Condit",
+          "context": "To review and make recommendations to the Town Council on proposed applications for Conditional Districts, and Vested Rights. ii. Community Appearance Commission. Subject to authorization, referral, or budget appropriation by the Town Council the LURB shall have the following legislative responsibil",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Transportation Impact Analysis (TIA). A Transportation Impact Analysis (TIA) is required f",
+          "context": "Transportation Impact Analysis (TIA). A Transportation Impact Analysis (TIA) is required for any proposed Zoning Map Amendment (Section 12.2 (F)(3)) or Master Plan submittal (Section 12.3(F)) if the nature of the proposed re-zoning or development is such that the number of trips it can be expected t",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ When the lowest floor and the lowest adjacent grade of a structure or the lowest ground el",
+          "context": "When the lowest floor and the lowest adjacent grade of a structure or the lowest ground elevation of a parcel in a Special Flood Hazard Area is above the BFE, advise the property owner of the option to apply for a Letter of Map Amendment (LOMA) from FEMA. Maintain a copy of the LOMA issued by FEMA i",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Written Decision. Any decision made by the Town Council, BOA, or the LURB regarding an app",
+          "context": "Written Decision. Any decision made by the Town Council, BOA, or the LURB regarding an appeal, variance, Special Use Permit, Special Use Permit modification, Zoning Map Amendment or Zoning Text Amendment shall be reduced to writing, signed by the board Chair or other duly authorized board member, an",
+          "pins": []
+        },
+        {
+          "acres": "0.59",
+          "address": "5845 Farmwell Road",
+          "case": "REZ ZMA-2-26 5845 Farmwell Road O\ufb03ce Conversion Public hearing opened at 7:07 p.m. Senior Plan",
+          "context": "ZMA-2-26 5845 Farmwell Road O\ufb03ce Conversion Public hearing opened at 7:07 p.m. Senior Planner Gideon Smith presented ZMA-2-26, a request to rezone 0.59 acres located at 5845 Farmwell Road from General Residential Low-Density (GR3) to Neighborhood Mixed-Use - Conditional District (NMX-CD) in order to",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Zoning Map Amendments (Re-Zonings)",
+          "context": "Zoning Map Amendments (Re-Zonings)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP (c) Having expended substantial resources (time, labor, money) and having an approved site",
+          "context": "(c) Having expended substantial resources (time, labor, money) and having an approved site- specific or phased development plan as authorized by the General Statutes (N.C.G.S. \u00a7160D-108)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP 2022 Town of Knightdale Comprehensive Parks and Recreation Master Plan 4 | Introduction Pa",
+          "context": "2022 Town of Knightdale Comprehensive Parks and Recreation Master Plan 4 | Introduction Page 287 of 725 Town of Knightdale | Knightdale Community Center Needs Assessment",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP A graphic concept plan of the proposed post-development stormwater management system inclu",
+          "context": "A graphic concept plan of the proposed post-development stormwater management system including but not limited to swales, low-impact design elements, structural stormwater controls, flow paths, stream channel modifications, bridges, and culvert crossings",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP APPROVED MASTER PLAN: A Master Plan and Planned Unit Development were approved for 184 res",
+          "context": "APPROVED MASTER PLAN: A Master Plan and Planned Unit Development were approved for 184 residential lots featuring front- and rear-loaded single-family homes and townhomes, and a reserved commercial outparcel. As part of the Planned Unit Development, a site-specific plan was approved by Town Council.",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Administrative Site Plan",
+          "context": "Administrative Site Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP All Onsite Amenities will be owned and maintained by Developer until such time as the owne",
+          "context": "All Onsite Amenities will be owned and maintained by Developer until such time as the ownership and maintenance responsibility shall be transferred to an Owners Association, who shall thereafter be responsible for its maintenance. If Developer and/or any successor in interest desires to materially c",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Applicability of Agreement. This Agreement shall be applicable to the Property and the Mas",
+          "context": "Applicability of Agreement. This Agreement shall be applicable to the Property and the Master Plan as approved by Town and as the same shall thereafter be amended or modified by agreement of the then-owner(s) of the Property and Town in writing",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Applicability. An Administrative Site Plan Approval and associated construction improvemen",
+          "context": "Applicability. An Administrative Site Plan Approval and associated construction improvement permit (CIP) are required for an individual building or buildings on previously platted lots",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Applicability. Pursuant to N.C.G.S.160D-108(d) and not withstanding any other provision or",
+          "context": "Applicability. Pursuant to N.C.G.S.160D-108(d) and not withstanding any other provision or amendment, a landowner may apply for approval of a Site-Specific Development Plan (Master Plan) as defined in the statute that shall entitle said landowner to develop the property over a period beyond the orig",
+          "pins": []
+        },
+        {
+          "acres": "7.60",
+          "address": null,
+          "case": "SP Approximately 7.60 acres of active and passive open space, consisting of public and greenw",
+          "context": "Approximately 7.60 acres of active and passive open space, consisting of public and greenway trails, IPEMA-Certified playgrounds, a community clubhouse with a pool, open recreation fields, a dog park, tree groves, a community garden, pollinator gardens, benches, gazebos & pavilions, and public art, ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Architectural Standards: Architectural standards and building elevations were approved as",
+          "context": "Architectural Standards: Architectural standards and building elevations were approved as part of the Master Plan and PUD. These standards shall be carried forward with this agreement. Additional buildings proposed on this site shall otherwise conform to UDO standards found in Chapter 6",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Board Powers and Responsibilities. A request to extend Vested Rights to a previously appro",
+          "context": "Board Powers and Responsibilities. A request to extend Vested Rights to a previously approved Site- Specific Development Plan (Master Plan) shall be reviewed and approved by the Town Council after notice and public hearing",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Building & Vehicle Accommodation Area Locations. A site plan drawn to scale showing the bu",
+          "context": "Building & Vehicle Accommodation Area Locations. A site plan drawn to scale showing the building(s), driveways, parking areas, required parking spaces and traffic patterns",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Building Elevations. At Master Plan - preliminary color renderings of building elevations",
+          "context": "Building Elevations. At Master Plan - preliminary color renderings of building elevations plus typical cross- sections to clearly define the character of the project as required by the Land Use Administrator, and at Construction Drawings - final proposed elevations of all non-single-family",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP CAD site plan from the Knightdale Athletic Park project named - \u2018Base-02180875.dwg\u2019",
+          "context": "CAD site plan from the Knightdale Athletic Park project named - \u2018Base-02180875.dwg\u2019",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Community Member Page 126 of 725 APPENDIX Page 127 of 725 2021 Town of Knightdale Comprehe",
+          "context": "Community Member Page 126 of 725 APPENDIX Page 127 of 725 2021 Town of Knightdale Comprehensive Parks and Recreation Master Plan TOWN OF KNIGHTDALE COMPREHENSIVE PARKS AND RECREATION MASTER PLAN Page 128 of 725 March, 2022 2021 Town of Knightdale Comprehensive Parks and Recreation Master Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Concept Plan Contents. To accomplish this goal, the following information should be includ",
+          "context": "Concept Plan Contents. To accomplish this goal, the following information should be included in the concept plan, which should be submitted in advance of the meeting",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Concept Plan and Consultation Meeting. Town of Knightdale Chapter 9 - Environmental Protec",
+          "context": "Concept Plan and Consultation Meeting. Town of Knightdale Chapter 9 - Environmental Protection Standards Knightdale Next UDO Update Page 512 of 725 Page 8 of 43 Stormwater ManagementFlood Damage Prevention.Flood Damage Prevention",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Construct new mini park at Panther Rock property GOALS AND RECOMMENDATIONS Page 258 of 725",
+          "context": "Construct new mini park at Panther Rock property GOALS AND RECOMMENDATIONS Page 258 of 725 116 2021 Town of Knightdale Comprehensive Parks and Recreation Master Plan ACTION IMPLEMENTATION PLAN Page 259 of 725 2021 Town of Knightdale Comprehensive Parks and",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Consultation Meeting. Before a stormwater management permit application is deemed complete",
+          "context": "Consultation Meeting. Before a stormwater management permit application is deemed complete, the Stormwater Administrator or developer may request a consultation on a concept plan for the post-construction stormwater management system to be utilized in the proposed development project. This consultat",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Continually update program selection with respect to new ideas and recreation trends Page",
+          "context": "Continually update program selection with respect to new ideas and recreation trends Page 226 of 725 GOALS AND RECOMMENDATIONS 84 2021 Town of Knightdale Comprehensive Parks and Recreation Master Plan GENERAL RECOMMENDATIONS AND BEST PRACTICES General recommendations are based on professional experi",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Cultural history Page 179 of 725 37 PARKS AND RECREATION INVENTORY 2021 Town of Knightdale",
+          "context": "Cultural history Page 179 of 725 37 PARKS AND RECREATION INVENTORY 2021 Town of Knightdale Comprehensive Parks and Recreation Master Plan State of North",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Cupid 5K run Page 177 of 725 35 PARKS AND RECREATION INVENTORY 2021 Town of Knightdale Com",
+          "context": "Cupid 5K run Page 177 of 725 35 PARKS AND RECREATION INVENTORY 2021 Town of Knightdale Comprehensive Parks and Recreation Master Plan Page 178 of 725 PARKS A",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Develop a park master plan for a future neighborhood park in the southwest part of the Tow",
+          "context": "Develop a park master plan for a future neighborhood park in the southwest part of the Town",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Develop a park master plan to redesign and update Mingo Creek Park",
+          "context": "Develop a park master plan to redesign and update Mingo Creek Park",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Develop a park master plan to redesign and update the park facility Example of recommendat",
+          "context": "Develop a park master plan to redesign and update the park facility Example of recommendations for Mingo Creek Park Page 237 of 725 95 GOALS AND RECOMMENDATIONS 2021 Town of Knightdale Comprehensive",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Develop master plan for future community center and gymnasium at Wake Stone Athletic Park",
+          "context": "Develop master plan for future community center and gymnasium at Wake Stone Athletic Park",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Develop master plan for future community center and gymnasium to either be sited on the no",
+          "context": "Develop master plan for future community center and gymnasium to either be sited on the northwest side of the existing property or via a future project on adjacent parcels Examples of recommendations for Wake Stone Athletic Park Page 241 of 725 99 GOALS AND RECOMMENDATIONS",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Developer shall continue working with Staff on the feasibility and constructability of the",
+          "context": "Developer shall continue working with Staff on the feasibility and constructability of the Old Faison Road frontage roadway improvements, specifically related to a roundabout as shown on Dwg No. EX 1.0 of the approved Master Plan at Old Faison Road and Widewaters Parkway. If right-of-way and other c",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Each planned unit development should be presented and judged on its own merits. It shall n",
+          "context": "Each planned unit development should be presented and judged on its own merits. It shall not be sufficient to base justification for approval of a planned unit development upon an already existing planned unit development except to the extent such planned unit development has been approved as part o",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Early Outreach Validation + Feedback \u2022 Approvals + Adoption APRIL MAY JUNE JULY AUGUST Mas",
+          "context": "Early Outreach Validation + Feedback \u2022 Approvals + Adoption APRIL MAY JUNE JULY AUGUST Master plan timeline Page 64 of 725 EXECU",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Effect of Approval of Vesting. A Vested Right shall confer upon the landowner the right to",
+          "context": "Effect of Approval of Vesting. A Vested Right shall confer upon the landowner the right to undertake and complete the development and use of said property under the terms and conditions of the approved Site-Specific Development Plan (Master Plan). The establishment of a Vested Right on a piece of pr",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Erosion & Sedimentation Control Permit. A copy of the full soil erosion and sedimentation",
+          "context": "Erosion & Sedimentation Control Permit. A copy of the full soil erosion and sedimentation permit application including forms, plans and calculations to be submitted to the Town of Knightdale along with copies of all other local, State and Federal floodplain development permits required (i.e. Wetland",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Establish a park master plan to maximize usable land with possible nature park and Neuse R",
+          "context": "Establish a park master plan to maximize usable land with possible nature park and Neuse River access Example of recommendations for Knightdale Community Pool Page 247 of 725 105 GOALS AND RECOMMENDATIONS 202",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Existing Conditions/Proposed Site Plans. Existing conditions and proposed site layout sket",
+          "context": "Existing Conditions/Proposed Site Plans. Existing conditions and proposed site layout sketch plans, which illustrate at a minimum",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Fire hydrant locations; Town of Knightdale Chapter 12 - Administrative Standards Knightdal",
+          "context": "Fire hydrant locations; Town of Knightdale Chapter 12 - Administrative Standards Knightdale Next UDO Update Page 57 of 73 Page 604 of 725 Development Plan RequirementsDevelopment Plan RequirementsDevelopment",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Future Park Site Master Plan",
+          "context": "Future Park Site Master Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Infrastructure. Grading for infrastructure improvements (streets, sidewalks, curb, gutter",
+          "context": "Infrastructure. Grading for infrastructure improvements (streets, sidewalks, curb, gutter, water, sewer, utilities, stormwater, spoil and borrow areas, etc.) shall be phased according to the Master Plan. Prior to proceeding to another phase, the developer shall stabilize the present phase with adequ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Is not part of a larger common plan of development or sale where multiple separate and dis",
+          "context": "Is not part of a larger common plan of development or sale where multiple separate and distinct development activities may be taking place at different times on different schedules but governed by a single development plan regardless of ownership of the parcels. Town of Knightdale Chapter 9 - Enviro",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP KPRD Master Plan Update Parks and Recreation Director JP Lefever introduced Julie Young an",
+          "context": "KPRD Master Plan Update Parks and Recreation Director JP Lefever introduced Julie Young and Jason Galloway with McAdams who provided",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP LIMIT ALL EXTERIOR LIGHTING TO FULL-CUTOFF, BUILDING-MOUNTED FIXTURES AT DOORS 4. SECTION",
+          "context": "LIMIT ALL EXTERIOR LIGHTING TO FULL-CUTOFF, BUILDING-MOUNTED FIXTURES AT DOORS 4. SECTION 10.2.D REQUIRED IMPROVEMENTS FOR ALL DEVELOPMENT PLANS, PUBLIC STREETS ONLY AND ALONG THE ADA ACCESSIBLE ROUTE, ORIENTED AWAY FROM ADJOINING (PAVED) AND OTHER PUBLI",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Lighting Details. Specifications that may include but are not limited to. manufacturers ca",
+          "context": "Lighting Details. Specifications that may include but are not limited to. manufacturers catalog cuts enlarged or reduced to the correct scale of the site plan, and drawings including sections where required; of the illuminating devices, lamps, supports, and other devices, including the IESNA cut-off",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Lockhart Elementary School \u2022 Thales Academy Knightdale Pre K-8 Page 180 of 725 PARKS AND R",
+          "context": "Lockhart Elementary School \u2022 Thales Academy Knightdale Pre K-8 Page 180 of 725 PARKS AND RECREATION INVENTORY 38 2021 Town of Knightdale Comprehensive Parks and Recreation Master Plan PRIVATE RECREATION FACILITY OFFERINGS Private recreation providers, non profit org",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "3901 Barrett Dr",
+          "case": "SP MAINTAIN THE USE AS A LOW-INTENSITY PROFESSIONAL SERVICES OFFICE 6. SECTION 10.2.G REQUIRE",
+          "context": "MAINTAIN THE USE AS A LOW-INTENSITY PROFESSIONAL SERVICES OFFICE 6. SECTION 10.2.G REQUIRED IMPROVEMENTS FOR ALL DEVELOPMENT PLANS, CURB AND 3901 Barrett Dr #205 (COUNSELING/PSYCHOLOGY) WITH",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Master Plan Amendment: Following Master Plan approval, the developer inquired about the po",
+          "context": "Master Plan Amendment: Following Master Plan approval, the developer inquired about the possibility of removing the 26-foot-wide and 32-foot-wide rear-loaded single-family lots shown on the approved Master Plan and replacing them with all 40- foot-wide rear-loaded lots. Staff consulted with Town Cou",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Master Plan Requirements. All plans shall be submitted at a scale not less than 1 inch = 6",
+          "context": "Master Plan Requirements. All plans shall be submitted at a scale not less than 1 inch = 60 feet unless otherwise authorized by the Land Use Administrator. All plan pages must be submitted at the same time using the open Portable Document Format (pdf) standard in a digital format. No processing or r",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP May 26, 2026 Master Plan revisions due to Staff",
+          "context": "May 26, 2026 Master Plan revisions due to Staff",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Minimum setbacks for all Building Types shall be as detailed on the Master Plan",
+          "context": "Minimum setbacks for all Building Types shall be as detailed on the Master Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP NRB boundaries including all undisturbed buffer zones must be clearly delineated on all De",
+          "context": "NRB boundaries including all undisturbed buffer zones must be clearly delineated on all Development Plans submitted for approval by the Town, including all Construction Drawings sets and specifically on grading and clearing sheets, erosion and sediment control plan sheets, and site plan sheets. ii. ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Offsite Utilities: Utility extensions, connections, and improvements located outside the p",
+          "context": "Offsite Utilities: Utility extensions, connections, and improvements located outside the park boundaries that are required to provide service to the site. The opinion of probable cost represents a planning-level estimate intended to establish an order-of-magnitude budget for implementation of the ma",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Outparcel. A parcel of land designated on an approved commercial group development site pl",
+          "context": "Outparcel. A parcel of land designated on an approved commercial group development site plan or determined as such by the Land Use Administrator. An outparcel shall be secondary in nature to the primary commercial development. It shall contain a single building and be independent of the total develo",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Phasing & Vested Rights: The project is planned for development in seven phases, as shown",
+          "context": "Phasing & Vested Rights: The project is planned for development in seven phases, as shown on the approved Master Plan (see graphic below). Exhibit C of the Agreement is the Phasing Schedule that provides a more detailed timeline for site work and associated infrastructure, as well as for home constr",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Planned Development District (PDD) Plan Requirements. All Planned Development Districts sh",
+          "context": "Planned Development District (PDD) Plan Requirements. All Planned Development Districts shall have a corresponding plan to include the following elements",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Procedure. To receive Administrative Site Plan approval and a CIP, a completed Master Plan",
+          "context": "Procedure. To receive Administrative Site Plan approval and a CIP, a completed Master Plan Application must be submitted for review. Table 12.2(D)(5)(b) Administrative Site Plan Approval Procedure SUBMITTAL REVIEWING ACTION TO BE TAKEN APPEAL PROCESS REQUIREMENTS AUTHORITY Sketch Plan (12.3.D) Land ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Public Road Improvements. The public right-of-way dedication and street improvements requi",
+          "context": "Public Road Improvements. The public right-of-way dedication and street improvements required of Developer related to the Faison Reserve development shall be governed by this Section 4.E and, where applicable, the requirements of the North Carolina Department of Transportation (\u201cNCDOT\u201d), the approve",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Pursue funding from other sources listed in this section Page 278 of 725 ACTION IMPLEMENTA",
+          "context": "Pursue funding from other sources listed in this section Page 278 of 725 ACTION IMPLEMENTATION PLAN 136 2021 Town of Knightdale Comprehensive Parks and Recreation Master Plan MOVING FORWARD INTO THE FUTURE \u201cThe Department enhances the quality of life for citizens of Knightdale and Easter",
+          "pins": []
+        },
+        {
+          "acres": "9",
+          "address": null,
+          "case": "SP Recreational Open Space: The developer will provide both active and passive recreational o",
+          "context": "Recreational Open Space: The developer will provide both active and passive recreational open space in accordance with the approved Master Plan and PUD, totaling more than 9 acres of land. Amenities shall include public and greenway trails, IPEMA-Certified playgrounds, a community clubhouse with a p",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Residential Clearing and Grading. In order to promote land development practices that mini",
+          "context": "Residential Clearing and Grading. In order to promote land development practices that minimize disturbance to vegetation and soils, limit alteration of the natural topography, minimize surface water and ground water runoff and diversion, minimize the need for additional storm drainage facilities, re",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Revocation of Vested Rights. Once a Vested Right is granted to a particular Master Plan, n",
+          "context": "Revocation of Vested Rights. Once a Vested Right is granted to a particular Master Plan, nothing in this Section shall preclude the Town from conducting subsequent reviews and approvals to ensure compliance with the terms and conditions of the original approval, provided such reviews and approvals a",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP SECTION 10.2.I REQUIRED IMPROVEMENTS FOR ALL DEVELOPMENT PLANS, UNDERGROUND www.wolk360.co",
+          "context": "SECTION 10.2.I REQUIRED IMPROVEMENTS FOR ALL DEVELOPMENT PLANS, UNDERGROUND www.wolk360.com",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Section 6. Community Design Exceptions. Developer hereby agrees to all zoning conditions p",
+          "context": "Section 6. Community Design Exceptions. Developer hereby agrees to all zoning conditions placed on the Project as part of the approved Master Plan (ZMA-1-25) and listed in Ordinance #26-04-15-002. Referenced conditions are listed in Exhibit B. Section 7. Community Amenities: On-Site Recreational Ame",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Secure a dedicated source of revenue to address the ten-year and beyond anticipated future",
+          "context": "Secure a dedicated source of revenue to address the ten-year and beyond anticipated future recreational project list and address the goals of the master plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Signature of the owner or owner's duly authorized agent, Town of Knightdale Chapter 12 - A",
+          "context": "Signature of the owner or owner's duly authorized agent, Town of Knightdale Chapter 12 - Administrative Standards Knightdale Next UDO Update Page 56 of 73 Page 603 of 725 Development Plan RequirementsDe",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Site Description. A detailed report, containing illustrations and narrative, shall describ",
+          "context": "Site Description. A detailed report, containing illustrations and narrative, shall describe the site\u2019s characteristics, adjacent land uses, as well as any anticipated development within the site\u2019s vicinity influencing future traffic conditions. The development\u2019s latest site plan shall be included in",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Site Development Allowances: Several zoning conditions were granted with the approved Mast",
+          "context": "Site Development Allowances: Several zoning conditions were granted with the approved Master Plan and PUD. Those exceptions shall remain unchanged, are listed below, and are contained in the attached Agreement",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Site Plan Knightdale Strategic Priorities Connected & Organizational Safe Sustainable Acti",
+          "context": "Site Plan Knightdale Strategic Priorities Connected & Organizational Safe Sustainable Active & Healthy Inclusive Excellence",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Sketch Plan and Master Plan Submittal. The use of digital geographic data obtained from th",
+          "context": "Sketch Plan and Master Plan Submittal. The use of digital geographic data obtained from the Town of Knightdale or Wake County is deemed to be sufficient for the Sketch Plan and Master Plan phases of submittal requirements",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The Developer prepared a roundabout exhibit (Dwg No. EX 1.0 of the approved Master Plan) s",
+          "context": "The Developer prepared a roundabout exhibit (Dwg No. EX 1.0 of the approved Master Plan) showing that a roundabout could not be constructed within the existing rights-of-way at its site entrance at Old Faison Road, indicating that additional right-of-way needs acquired in order to build a roundabout",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The minimum and maximum distribution of single-family dwellings shall be 15% and 65%, resp",
+          "context": "The minimum and maximum distribution of single-family dwellings shall be 15% and 65%, respectively, while the minimum and maximum distribution of townhome dwellings shall be 10% and 45%, respectively, as detailed on the Master Plan and PUD Document",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Transportation Improvements: During the Master Plan review and approval process, the Devel",
+          "context": "Transportation Improvements: During the Master Plan review and approval process, the Developer agreed to the following",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Unified Development. A parcel, or contiguous group of parcels, developed under a uniform d",
+          "context": "Unified Development. A parcel, or contiguous group of parcels, developed under a uniform development scheme, receiving site plan or master plan approval as a unit. Property can be subdivided with multiple owners",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Vested Right. The right to undertake and complete the development and use of property unde",
+          "context": "Vested Right. The right to undertake and complete the development and use of property under the terms and conditions of an approved site specific development plan or an approved phased development plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Zoning Designation(s). The Planned Development District master plan shall include a reques",
+          "context": "Zoning Designation(s). The Planned Development District master plan shall include a request for a zoning designation(s) that matches the proposed density",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB \"Owners Association\" shall mean a nonprofit association incorporated under North Carolina",
+          "context": "\"Owners Association\" shall mean a nonprofit association incorporated under North Carolina law by Developer. The Owners Association shall among other things have primary enforcement responsibility for subdivision restrictive covenants within the residential portion of the 3 PPAB 12675356v2 Page 477 o",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB A cul-de-sac with an opening that is wider than the specified street design width (a \u201cbubb",
+          "context": "A cul-de-sac with an opening that is wider than the specified street design width (a \u201cbubble-sac\u201d /\u201ceyebrow\u201d) shall not have a separate street name, but shall bear the name of the main street of which it is a part. GENERAL INFORMATION SUBDIVISION NAME/PROPERTY OWNER: BRIO AR / Suncrest Real Estate &",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB A general graphic inventory of the natural resources (wetlands, lakes, ponds, forest cover",
+          "context": "A general graphic inventory of the natural resources (wetlands, lakes, ponds, forest cover, stream buffers, geologic features, native vegetative areas, etc.) at the site and surrounding area out to a radius of 300 feet around the subject subdivision or site as they exist prior to the commencement of",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB A sketch vicinity map, including north arrow, showing the location of the subdivision or s",
+          "context": "A sketch vicinity map, including north arrow, showing the location of the subdivision or site in relation to neighboring tracts, subdivisions, roads, and waterways;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Additional Right-of-Way Dedication. Family subdivision lots fronting on an existing public",
+          "context": "Additional Right-of-Way Dedication. Family subdivision lots fronting on an existing public street, which is identified as a thoroughfare or collector street as identified on the Town\u2019s Arterial and Collector Street Plan and which are not currently constructed to the ultimate cross-section shall not ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB All Final Plats",
+          "context": "All Final Plats",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB All subdivision proposals and other development proposals shall be consistent with the nee",
+          "context": "All subdivision proposals and other development proposals shall be consistent with the need to minimize flood damage",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB All subdivision proposals and other development proposals shall have adequate drainage pro",
+          "context": "All subdivision proposals and other development proposals shall have adequate drainage provided to reduce exposure to flood hazards",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB All subdivision proposals and other development proposals shall have public utilities and",
+          "context": "All subdivision proposals and other development proposals shall have public utilities and facilities such as sewer, gas, electrical, and water systems located and constructed to minimize flood damage",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB All subdivision proposals and other development proposals shall have received all necessar",
+          "context": "All subdivision proposals and other development proposals shall have received all necessary permits from those governmental agencies for which approval is required by federal or state law, including Section 404 of the Federal Water Pollution Control Act Amendments of 1972, 33 U.S.C. 1334",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Applicability. Subdivisions shall include all divisions of a tract or parcel of land into",
+          "context": "Applicability. Subdivisions shall include all divisions of a tract or parcel of land into two (2) or more lots, building sites, or other divisions when any one (1) or more of those divisions is created for the purposes of sale or building development, whether immediate or future, and shall include a",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Approve or deny the preliminary plat subdivision or site plan; or",
+          "context": "Approve or deny the preliminary plat subdivision or site plan; or",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Aria Village Subdivision Name RES #26-08-19-004",
+          "context": "Aria Village Subdivision Name RES #26-08-19-004",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB As-Built Drawings. Prior to the issuance of a Certificate of Occupancy associated with a S",
+          "context": "As-Built Drawings. Prior to the issuance of a Certificate of Occupancy associated with a Site Development Approval or prior to the acceptance of public infrastructure for maintenance in Major Subdivisions, as-built drawings of all water, sewer, and stormwater management facilities illustrating their",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Certificate of Ownership and Dedication. I hereby certify that I am the owner of the prope",
+          "context": "Certificate of Ownership and Dedication. I hereby certify that I am the owner of the property shown and described, which is located in the subdivision jurisdiction of the Town of Knightdale and that I hereby adopt this plan of subdivision or lot recombination with my free consent, establish minimum ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Conditionally approve preliminary plats or site plans subject to final review by the Land",
+          "context": "Conditionally approve preliminary plats or site plans subject to final review by the Land Use Administrator; or",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Consideration. The parties hereto agree that this Agreement is mutually beneficial in that",
+          "context": "Consideration. The parties hereto agree that this Agreement is mutually beneficial in that it provides for orderly urban growth and systematic extension of municipal improvements while at the same time saving a substantial amount of money for the development by relieving it of certain infrastructure",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Contain any special conditions or requirements lawfully imposed by the permit-issuing auth",
+          "context": "Contain any special conditions or requirements lawfully imposed by the permit-issuing authority. ii. Master Plan Applications. Within ninety (90) days from the submittal of a Master Plan Application, the DRC shall review the site development permit (Section 12.2(D)(5)) or Major Subdivision Plan (Sec",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Conveyance. Only lineal family members acting personally or through their legal representa",
+          "context": "Conveyance. Only lineal family members acting personally or through their legal representatives, including but not limited to. estate executors, trustees, attorneys-in-fact, or legal guardians; may be grantees of the land from the grantor as stated in the definition of family subdivision in subsecti",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Cover Sheet. The following certifications must appear on the cover sheet for Construction",
+          "context": "Cover Sheet. The following certifications must appear on the cover sheet for Construction Drawings for Site Plans and Major Subdivisions",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Deed Recordation and Indications on Plat. The applicable operations and maintenance agreem",
+          "context": "Deed Recordation and Indications on Plat. The applicable operations and maintenance agreement pertaining to every engineered stormwater control shall be referenced on the final plat and shall be recorded with the Register of Deeds of the county in which the stormwater control is located upon final p",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Deeds. The deed for each lot in a family subdivision must contain an express statement tha",
+          "context": "Deeds. The deed for each lot in a family subdivision must contain an express statement that the conveyance is a conveyance of a lot within a family subdivision and must contain an express grant of a public or private right of way to a public street",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Developer and Town acknowledge that the Master Plan was submitted under the Town's Water A",
+          "context": "Developer and Town acknowledge that the Master Plan was submitted under the Town's Water Allocation Policy (Ordinance # 24-12-18-002) now in effect, which awards a major subdivision 15 base points and requires a project be awarded at least 50 total points to merit water allocation. Developer acknowl",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Development Fees. Family subdivision lots shall be exempt from paying development fees as",
+          "context": "Development Fees. Family subdivision lots shall be exempt from paying development fees as outlined in the Town\u2019s Fee Schedule. The subdivider shall be responsible for payment to the Town of all fees and charges required by the Town including, but not limited to, the costs of permits, inspections, ut",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Development and Subdivision Names shall be assigned by the developer subject to the approv",
+          "context": "Development and Subdivision Names shall be assigned by the developer subject to the approval by resolution of the Town Council",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Each Sheet. The following certification must appear on each sheet containing drawings for",
+          "context": "Each Sheet. The following certification must appear on each sheet containing drawings for Construction Drawings for Site Plans and Major Subdivisions",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Establishment of Common Law Vesting Plans. Previously approved Site-Specific Development P",
+          "context": "Establishment of Common Law Vesting Plans. Previously approved Site-Specific Development Plans (Master Plans) shall be reviewed for compliance and consistency and subsequently approved by the Land Use Administrator or designee in accordance with the provisions of this Chapter, providing the proposed",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Exempt Plats. An Exempt Plat involves the dedication of easements or rights-of-way, or mee",
+          "context": "Exempt Plats. An Exempt Plat involves the dedication of easements or rights-of-way, or meets the standards for exempt plats as stated in G.S. 160D-802(a)(1)-(5) which include recombination plats. Exempt plats are reviewed according to the following procedure: Table 12.2(D)(6)(b) Subdivision Exempt P",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Family Subdivisions",
+          "context": "Family Subdivisions",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Final Plat Requirements. The final plat shall be prepared by a registered land surveyor, l",
+          "context": "Final Plat Requirements. The final plat shall be prepared by a registered land surveyor, licensed to practice in the State of North Carolina, and shall constitute all portions of the site, which the subdivider proposes to record and develop at the time. Final Plats must be drawn to a scale of not mo",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Final Plats with Private or Individual Utilities. The following Certificate shall be place",
+          "context": "Final Plats with Private or Individual Utilities. The following Certificate shall be placed on the final plat only when the proposed subdivision is not to be connected to publicly owned and operated water supply and sewage disposal systems: \u25cf Certification of Approval of Water Supply and Sewage Disp",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Forward the preliminary plat or site plan to the Town Council for further consideration. A",
+          "context": "Forward the preliminary plat or site plan to the Town Council for further consideration. Any of the preceding actions taken that involves a final decision by the DRC may be appealed to the Town Council (see Section 12.2 (F)(2)). ii. Schedule. The DRC shall establish a regular meeting schedule and sh",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB General Site Information. The proposed name of the development, street names, the owner\u2019s",
+          "context": "General Site Information. The proposed name of the development, street names, the owner\u2019s name and address, the names of adjoining subdivisions or property owners, the name of the Township, county, and state in which the development is located, the date of plan preparation, and the zoning classifica",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB General. Beginning with and subsequent to its effective date, this article shall be applic",
+          "context": "General. Beginning with and subsequent to its effective date, this article shall be applicable to all development and redevelopment-including, but not limited to, applications for Site Plan Approval, Subdivision Approval, Construction Drawing Approval, and grading approval-unless exempt pursuant to ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB If BFE data is available from other sources, all new construction and substantial improvem",
+          "context": "If BFE data is available from other sources, all new construction and substantial improvements within such areas shall also comply with all applicable provisions of this ordinance and shall be elevated or floodproofed in accordance with Section 9.5 (D)(3). ii. All subdivision and major development p",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Improvements Required. The Final Plat shall constitute all portions of the approved Constr",
+          "context": "Improvements Required. The Final Plat shall constitute all portions of the approved Construction Drawings. No Final Plat shall be approved unless and until the developer has installed in that area all improvements required by this Ordinance or has posted any required improvement guarantees approved ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Landscape Plan Sheet(s): The Land Use Administrator may allow the following Certificate to",
+          "context": "Landscape Plan Sheet(s): The Land Use Administrator may allow the following Certificate to be placed on the Landscape Plan sheets for Construction Drawings for Site Plans and Major Subdivisions if a reasonable amount of time has passed, and a Lighting Plan has not yet been able to be procured from t",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Lot of Record. A lot which is a part of a subdivision, a plat of which has been recorded i",
+          "context": "Lot of Record. A lot which is a part of a subdivision, a plat of which has been recorded in the office of the register of deeds of Wake County; or a lot described by metes and bounds, the description of which has been so recorded",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Lot. A portion of a subdivision or a parcel of land intended as a unit for transfer of own",
+          "context": "Lot. A portion of a subdivision or a parcel of land intended as a unit for transfer of ownership, for development or both. The word \"lot\" includes the word \"plot\" or \"parcel.\" Town of Knightdale Chapter 15 - Definitions Knightdale Next UDO Update Page 19 of 39",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Lots & Numbering. Proposed lot lines, lot dimensions, lot and block numbers, and exact dim",
+          "context": "Lots & Numbering. Proposed lot lines, lot dimensions, lot and block numbers, and exact dimensions (for Major Subdivisions only)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Lots. Grading of individual lots within the major subdivision shall not begin without havi",
+          "context": "Lots. Grading of individual lots within the major subdivision shall not begin without having first obtained a building permit from the Stormwater Administrator and shall be limited to those areas comprising the building footprint, driveway and a minimal area surrounding the building footprint to acc",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Major Non-PUD Subdivisions",
+          "context": "Major Non-PUD Subdivisions",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Master Plan Approval Schedule. Developer has received Town approval of a Master Plan, with",
+          "context": "Master Plan Approval Schedule. Developer has received Town approval of a Master Plan, with case number ZMA-1-25 and Ordinance #26-04-15-002, and subsequent extensions of vested rights. Developer intends to develop the Project, submitting a subdivision site plan for approval by Town for the Project. ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Minor Subdivisions",
+          "context": "Minor Subdivisions",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB NRBs cannot be located on any single-family residential building lot (detached or attached",
+          "context": "NRBs cannot be located on any single-family residential building lot (detached or attached) within a major subdivision as defined in Section 12.2 (D)(6). In general terms, NRBs in major subdivisions must be platted as separate lots where the responsibility of maintaining (in a natural state) said ri",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB New Application Required. Should Construction Drawing approvals expire, a new application",
+          "context": "New Application Required. Should Construction Drawing approvals expire, a new application for subdivision approval will be required in accordance with the processes outlined within this Chapter before development may re-commence and any Final Plats be approved and/or recorded",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB North Carolina Department of Transportation Certification. Division of Highways Proposed S",
+          "context": "North Carolina Department of Transportation Certification. Division of Highways Proposed Subdivision Road Construction Standards Certification APPROVED:___________________________ DATE:__________",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Notice to Proceed with Construction Activity. Only after receiving Final Plat approval for",
+          "context": "Notice to Proceed with Construction Activity. Only after receiving Final Plat approval for a Family/Minor Subdivision or Construction Drawing approval for Major Subdivisions as prescribed by this Chapter and other written approval and necessary permits from the appropriate regulating agencies, shall",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Placement of recreational vehicles in the regulatory floodway or non-encroachment area is",
+          "context": "Placement of recreational vehicles in the regulatory floodway or non-encroachment area is prohibited. No manufactured homes shall be permitted, except replacement manufactured homes in an existing manufactured home park or subdivision provided the following provisions are met",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Plats to be Recorded. Approved Final Plats must be filed by the applicant for recording wi",
+          "context": "Plats to be Recorded. Approved Final Plats must be filed by the applicant for recording with the Wake County Register of Deeds within thirty (30) days of the date of approval by the Land Use Administrator; otherwise, such approval shall be null and void. After recordation, the developer shall provid",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Preliminary Plat. A draft plat used to determine if the proposed development is in general",
+          "context": "Preliminary Plat. A draft plat used to determine if the proposed development is in general conformance with Town standards and ordinances",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Preliminary Plat/Site Plan Approval. Upon reviewing the plans for adherence to the UDO, th",
+          "context": "Preliminary Plat/Site Plan Approval. Upon reviewing the plans for adherence to the UDO, the DRC may take the following action with regard to preliminary plat subdivisions and site plans",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Prior to approval of final plat of each phase of development, a payment shall be made to t",
+          "context": "Prior to approval of final plat of each phase of development, a payment shall be made to the Town\u2019s Affordable Housing Trust Fund in the amount of $250 per front-loaded residential lot and $100 per rear- loaded residential lot in the phase being platted",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Purpose & Definition. A Major Non-PUD Subdivision is a subdivision of land that is not res",
+          "context": "Purpose & Definition. A Major Non-PUD Subdivision is a subdivision of land that is not residential and does not meet the definition of an Exempt Plat, Family Subdivision, or Minor Subdivision. ii. Procedure. To receive Major Subdivision approval and a CIP, a completed Master Plan Application must be",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Purpose & Definition. Minor subdivisions are those that involve the creation of not more t",
+          "context": "Purpose & Definition. Minor subdivisions are those that involve the creation of not more than four (4) lots fronting on an existing street that meets all of the requirements of this UDO, and do not involve any of the following",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Purpose & Definition. The specific purpose of a family subdivision is to allow the creatio",
+          "context": "Purpose & Definition. The specific purpose of a family subdivision is to allow the creation of lots from larger tracts where lots are conveyed to or developed for building purposes by members of the lineal family. A family subdivision shall be defined as the division of land into not more than five ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Recommend major and/or minor changes to the preliminary plat or site plan to be considered",
+          "context": "Recommend major and/or minor changes to the preliminary plat or site plan to be considered by the developer; or Town of Knightdale Chapter 12 - Administrative Standards Knightdale Next UDO Update Page 8 of 73",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Residential subdivisions with lots less than sixty (60) feet wide",
+          "context": "Residential subdivisions with lots less than sixty (60) feet wide",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Review Period. The developer shall initiate the final subdivision plat approval process by",
+          "context": "Review Period. The developer shall initiate the final subdivision plat approval process by submitting the Final Plat and copies of any required surety or improvement guarantees (as specified in Section 10.1(E)) to the Land Use Administrator or other departments as required. The Land Use Administrato",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Right-of-Way Reservation. Where a planned NCDOT or Town of Knightdale street is located wi",
+          "context": "Right-of-Way Reservation. Where a planned NCDOT or Town of Knightdale street is located within the boundaries of the family subdivision land, a reservation of the right of way is required to be shown on the plat to reserve the land for the future street",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB SCM Maintenance & Access Easement. All Final Plats that include a SCM Maintenance and Acce",
+          "context": "SCM Maintenance & Access Easement. All Final Plats that include a SCM Maintenance and Access Easement shall be noted with the following statement: \"SCM Maintenance & Access Easement grants Town of Knightdale entry/access for inspections and should there be an issue, failure, emergency, etc. Otherwis",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Sign, Monument. Any monolithic sign in which the bottom (base) of the sign is flush with t",
+          "context": "Sign, Monument. Any monolithic sign in which the bottom (base) of the sign is flush with the ground, and the base itself is at least 10 percent (10%) larger, in both width and depth, than the body of the sign. AA. Sign, Neighborhood/Campus Entrance. A sign for a subdivision, group housing project, o",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Street Frontage. All lots proposed for subdivision, including the original tract, shall fr",
+          "context": "Street Frontage. All lots proposed for subdivision, including the original tract, shall front on a dedicated private or public right of way of at least fifty-four (54) feet in width which connects to a public street. The final plat is required to show this right of way",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Street Standards. All lots proposed for subdivision, including the original tract, shall f",
+          "context": "Street Standards. All lots proposed for subdivision, including the original tract, shall front on a street built to the following standards: (i) If determined by the Town to be a logical location for a street, a 54-foot public or private right-of-way is required. (ii) If determined by the Town to be",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Subdivision Approvals",
+          "context": "Subdivision Approvals",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Table the preliminary plat or site plan for further study or additional information; or",
+          "context": "Table the preliminary plat or site plan for further study or additional information; or",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB The creation of any new or residual parcels not conforming to the requirements of these re",
+          "context": "The creation of any new or residual parcels not conforming to the requirements of these regulations and related ordinances. ii. Procedure. The request for a minor subdivision approval shall be filed by submitting an application for Final Plat to the Land Use Administrator. iii. Expedited Review. Exc",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB The name of the proposed subdivision",
+          "context": "The name of the proposed subdivision;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB The names of existing and proposed adjoining subdivisions or property owners",
+          "context": "The names of existing and proposed adjoining subdivisions or property owners,",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Title Block Information. The name of the township in which the subdivision is located, the",
+          "context": "Title Block Information. The name of the township in which the subdivision is located, the name of the subdivision, the name of the owner, the name, registration number, and seal of the registered surveyor under whose supervision the plat was prepared, the date of the plat, and the words \u201cFinal Plat",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Upon Subdivision Plan approval, water and sewer allocation from the Town shall be reserved",
+          "context": "Upon Subdivision Plan approval, water and sewer allocation from the Town shall be reserved in an amount appropriate to the Project. Such reserved capacity from the Town shall be allocated to new development on the Property once Developer\u2019s Master Plan/Site Plan is approved and recorded",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Vicinity Map. A sketch vicinity map at a scale no smaller than one (1) inch equals 1,200 f",
+          "context": "Vicinity Map. A sketch vicinity map at a scale no smaller than one (1) inch equals 1,200 feet showing the relationship between the proposed subdivision or building site and the surrounding area",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Vicinity Map. A vicinity map at a scale no smaller than 1 inch equals 1,200 feet showing t",
+          "context": "Vicinity Map. A vicinity map at a scale no smaller than 1 inch equals 1,200 feet showing the location of the subdivision with respect to adjacent streets and properties;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Vicinity Map. A vicinity map showing the location of the subdivision with respect to adjac",
+          "context": "Vicinity Map. A vicinity map showing the location of the subdivision with respect to adjacent streets and properties",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Water Allocation Policy Compliance: Per the adopted Water Allocation Policy, the residenti",
+          "context": "Water Allocation Policy Compliance: Per the adopted Water Allocation Policy, the residential portion of the development was awarded 15 base points as a major residential subdivision. The following table shows how the development will be compliant with this Policy: Point Total Major Subdivisio",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Zoning Conformity. All lots proposed under the family subdivision section shall conform to",
+          "context": "Zoning Conformity. All lots proposed under the family subdivision section shall conform to the zoning requirements of the zoning district in which the subdivision is located, including, but not limited to, minimum lot size and width",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Applicability. A special use permit (SUP) ensures the appropriateness of the use at a part",
+          "context": "Applicability. A special use permit (SUP) ensures the appropriateness of the use at a particular location within a given District. Special Uses are generally compatible with the land uses permitted by right in a District, but which require individual review of their location, design, and configurati",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Procedure. Table 12.2(E)(4)(h) Special Use Permit Approval Procedure SUBMITTAL REVIEWING A",
+          "context": "Procedure. Table 12.2(E)(4)(h) Special Use Permit Approval Procedure SUBMITTAL REVIEWING ACTION TO BE TAKEN APPEAL REQUIREMENTS AUTHORITY PROCESS Sketch Plan (12.3.D) Land Use For Non-Binding Review n/a w/ Environm",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Rescission or Extension of Special Use Permits. The Town Council may completely rescind or",
+          "context": "Rescission or Extension of Special Use Permits. The Town Council may completely rescind or extend for a specified period of time a SUP after notice by the Land Use Administrator and subsequent hearing upon one (1) or more of the following grounds",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP Special Use Permits",
+          "context": "Special Use Permits",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA \"Master Plan\" shall mean the approved plans for the Project (Site Plan, Subdivision Plan",
+          "context": "\"Master Plan\" shall mean the approved plans for the Project (Site Plan, Subdivision Plan, Planned Unit Development or other approval required by the Town's Unified Development Ordinance, however termed), and all subsequent modifications, amendments and extensions, construction drawings, and specific",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA \"Standard Specifications\" shall mean all applicable legal requirements pertaining to the d",
+          "context": "\"Standard Specifications\" shall mean all applicable legal requirements pertaining to the development of the Property including, but not limited to, Master Plan, applicable permits, and construction drawings required for all Infrastructure, including, without limitation, the Town's Unified Developmen",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Applicability. A Zoning Text Amendment (ZTA) may be initiated by the Town Council, the LUR",
+          "context": "Applicability. A Zoning Text Amendment (ZTA) may be initiated by the Town Council, the LURB, the Land Use Administrator or any private citizen by filing an application with the Land Use Administrator",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Procedure. Table 12.2(F)(2)(d) Text Amendment Approval Procedure SUBMITTAL REVIEWING ACTIO",
+          "context": "Procedure. Table 12.2(F)(2)(d) Text Amendment Approval Procedure SUBMITTAL REVIEWING ACTION TO BE TAKEN APPEAL REQUIREMENTS AUTHORITY PROCESS Text Amendment Land Use Review for Completeness & n/a Applicat",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA The submitted Master Plan and PUD Document will serve as the site-specific development pla",
+          "context": "The submitted Master Plan and PUD Document will serve as the site-specific development plan. The Applicant must submit Construction Drawings to the Town that conform to the approved conditions of the UR12-PUD zoning district, the Unified Development Ordinance, and this Master Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA The terms \u201cOrdinance,\u201d \u201cUDO\u201d and \u201cUnified Development Ordinance\u201d shall be synonymous and r",
+          "context": "The terms \u201cOrdinance,\u201d \u201cUDO\u201d and \u201cUnified Development Ordinance\u201d shall be synonymous and refer to the \u201cTown of Knightdale Unified Development Ordinance.\u201d",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA UDO Consistency. A statement of consistency with the Unified Development Ordinance. Any se",
+          "context": "UDO Consistency. A statement of consistency with the Unified Development Ordinance. Any section of the UDO that is proposed to be modified shall be included as an additional section of the PDD plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Zoning Text Amendment",
+          "context": "Zoning Text Amendment",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Adult Establishments and Sweepstakes Centers. To assure that any such variance is consiste",
+          "context": "Adult Establishments and Sweepstakes Centers. To assure that any such variance is consistent with the spirit, purpose, and intent of the Ordinance, variances to the minimum distance between adult establishments and/or sweepstakes centers shall only be issued upon the following findings of fact, in a",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Any other type of development provided it meets the requirements stated in this section. i",
+          "context": "Any other type of development provided it meets the requirements stated in this section. iii. Items Not Cause for Variance",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Any person may petition the Town for a variance granting permission to use the person's la",
+          "context": "Any person may petition the Town for a variance granting permission to use the person's land in a manner otherwise prohibited by this article. For all proposed major and minor variances from the requirements of this article, the Board of Adjustment shall make findings of fact showing that",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Any request within any designated floodway or non-encroachment area where the variance wou",
+          "context": "Any request within any designated floodway or non-encroachment area where the variance would result in an increase in flood levels during the base flood discharge",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Appeals from the local government decision on a major or minor variance request are made o",
+          "context": "Appeals from the local government decision on a major or minor variance request are made on certiorari to the local Superior Court. Appeals from the Commission decision on a major variance request are made on judicial review to Superior Court. Town of Knightdale Chapter 9 - Environmental Protection ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Applicant with Standing. A petition for a variance may be initiated only by the owner of t",
+          "context": "Applicant with Standing. A petition for a variance may be initiated only by the owner of the affected property, an agent authorized in writing to act on the owner's behalf or a person having a written contractual interest in the affected property upon the submission of a completed application",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Board of Adjustment (BOA). For the purposes of this Ordinance, the Board of Adjustment sha",
+          "context": "Board of Adjustment (BOA). For the purposes of this Ordinance, the Board of Adjustment shall be the decision making body for Appeals of administrative decisions and requests for Variances",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Board of Adjustment. The Board of Adjustment is a five (5) member appointed body responsib",
+          "context": "Board of Adjustment. The Board of Adjustment is a five (5) member appointed body responsible for the decision making for appeals of administrative decisions and requests for Variance",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Concurring vote of a super-majority (four-fifths) of the regular voting membership (exclud",
+          "context": "Concurring vote of a super-majority (four-fifths) of the regular voting membership (excluding vacant seats or disqualified members in the absence of qualified alternates) shall be necessary to grant any Variance. All other actions during the quasi-judicial segment shall be taken by a simple majority",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Flood Damage Prevention. (i) Specific Procedures. Variances to flood damage prevention req",
+          "context": "Flood Damage Prevention. (i) Specific Procedures. Variances to flood damage prevention requirements shall only be issued prior to development permit approval. To assure that any such variance is consistent with the spirit, purpose, and intent of the Ordinance, in passing upon variances to flood dama",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR General Required Findings of Fact. The BOA must make the following determinations of fact",
+          "context": "General Required Findings of Fact. The BOA must make the following determinations of fact for all variance requests. (i) Unnecessary hardship would result from the strict application of the Ordinance; (ii) The identified hardship is the result of conditions peculiar to the property, such as location",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR In General. When unnecessary hardships would result from carrying out the strict letter of",
+          "context": "In General. When unnecessary hardships would result from carrying out the strict letter of this Ordinance and the required findings of fact set forth in Section 12.2 (F)(3)(d)(i) are made, the BOA shall vary any of the regulations or provisions of this Ordinance. ii. Flood Damage Protection. Varianc",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR In granting the variance, the public safety and welfare have been assured and substantial",
+          "context": "In granting the variance, the public safety and welfare have been assured and substantial justice has been done",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR In the case of a request for a minor variance, the Board of Adjustment may vary or modify",
+          "context": "In the case of a request for a minor variance, the Board of Adjustment may vary or modify any of the regulations or provisions of the article so that the spirit of the article shall be observed, public safety and welfare secured, and substantial justice done, and may impose reasonable and appropriat",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Penalties for Violation. Violation of the provisions of this ordinance or failure to compl",
+          "context": "Penalties for Violation. Violation of the provisions of this ordinance or failure to comply with any of its requirements, including violation of conditions and safeguards established in connection with grants of variance or special exceptions, shall constitute a Class 1 misdemeanor pursuant to N.C.G",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Procedure. Table 12.2(E)(3)(f) Variance Approval Procedure SUBMITTAL REVIEWING ACTION TO B",
+          "context": "Procedure. Table 12.2(E)(3)(f) Variance Approval Procedure SUBMITTAL REVIEWING ACTION TO BE APPEAL REQUIREMENTS AUTHORITY TAKEN PROCESS Variance Application Land Use Review for n/a",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Quorum. A quorum for the quasi-judicial Board of Adjustment shall consist of a super-major",
+          "context": "Quorum. A quorum for the quasi-judicial Board of Adjustment shall consist of a super-majority (four-fifths) of the Board of Adjustment membership (excluding vacant seats or disqualified members in the absence of qualified alternates) for Variance cases and equal to a simple majority of the Board of ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Required Findings of Fact. The BOA, after having held a public hearing on the matter, may",
+          "context": "Required Findings of Fact. The BOA, after having held a public hearing on the matter, may grant or deny a variance based on the following",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Review, provide input, and make recommendations for variance requests",
+          "context": "Review, provide input, and make recommendations for variance requests",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Site Development Allowances. Notwithstanding any limitations on variances which can be app",
+          "context": "Site Development Allowances. Notwithstanding any limitations on variances which can be approved as contained elsewhere in this UDO, site development allowances, i.e., deviations from the underlying zoning provisions set forth outside this Chapter may be approved provided the applicant specifically i",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Stormwater Variances",
+          "context": "Stormwater Variances",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR TO ENSURE THAT THE SUBJECT VARIANCE REMAINS CONSISTENT WITH THE INTENT OF CHAPTER WIRING 1",
+          "context": "TO ENSURE THAT THE SUBJECT VARIANCE REMAINS CONSISTENT WITH THE INTENT OF CHAPTER WIRING 10 OF THE UDO AND THE TOWN\u2019S COMPREHENSIVE TRANSPORTATION PLAN, THE APPLICANT 9. SECTION 10.4.A.1.C, GENERAL INFRASTRUCTURE DESIGN GUIDELINES, LOCAL STREET",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR That the granting of a variance will not result in increased flood heights, additional thr",
+          "context": "That the granting of a variance will not result in increased flood heights, additional threats to public safety, or extraordinary public expense, create nuisance, cause fraud on or victimization of the public, or conflict with existing local laws or ordinances. Town of Knightdale Chapter 12 - Adm",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR That the variance is the minimum necessary, considering the flood hazard, to afford relief",
+          "context": "That the variance is the minimum necessary, considering the flood hazard, to afford relief;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR The Board of Adjustment may attach conditions to the major or minor variance approval that",
+          "context": "The Board of Adjustment may attach conditions to the major or minor variance approval that support the purpose of the local watershed protection regulations. If the variance request qualifies as a major variance, and the Board of Adjustment decides in favor of granting the major variance, the Board ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR The authority given to the Administrator to grant such modification shall be construed to",
+          "context": "The authority given to the Administrator to grant such modification shall be construed to be permissive and not mandatory, and the Administrator may decline to make such modification. In the event this occurs, the applicant shall have the right to submit an application to the Board of Adjustment to ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR The costs of providing governmental services during and after flood conditions including m",
+          "context": "The costs of providing governmental services during and after flood conditions including maintenance and repair of public utilities and facilities such as sewer, gas, electrical and water systems, and streets and bridges. Any applicant to whom a variance is granted shall be given written notice spec",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR The repair or rehabilitation of historic structures upon the determination that the propos",
+          "context": "The repair or rehabilitation of historic structures upon the determination that the proposed repair or rehabilitation will not preclude the structure\u2019s continued designation as a historic structure and that the variance is the minimum necessary to preserve the historic character and design of the st",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR The variance is in harmony with the general purpose and intent of the local watershed prot",
+          "context": "The variance is in harmony with the general purpose and intent of the local watershed protection regulations and preserves their spirit; and",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "VAR Variance. An authorization granted by the BOA to vary or modify any of the regulations or",
+          "context": "Variance. An authorization granted by the BOA to vary or modify any of the regulations or provisions of the UDO, apart from the list of permitted uses established in Section 3.1(C), so that the spirit of the UDO shall be observed, public safety and welfare secured, and substantial justice done; only",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-08-19",
+      "ti": true,
       "title": "Knightdale Town Council Meeting 2026-08-19",
       "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=8940",
       "web_checked": true
@@ -122,8 +2431,598 @@
       "board": "Knightdale Town Council Meeting",
       "first_seen": "2026-12-04",
       "id": "esf1578066-c811-421c-aba7-0f13da623683",
-      "items": [],
+      "items": [
+        {
+          "acres": "57.81",
+          "address": "4402 Old Faison Road",
+          "case": "ANX A voluntary contiguous annexation petition was submitted for two parcels, totaling approxi",
+          "context": "A voluntary contiguous annexation petition was submitted for two parcels, totaling approximately 57.81 acres, located on the north side of Old Faison Road (4402 Old Faison Road & 0 Woodfield Lane; Wake County PINs 1743-88-6921 & 1743-89-5866)",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX AN-4-26 Aria Village Annexation Planner ORD #26-10-21-002",
+          "context": "AN-4-26 Aria Village Annexation Planner ORD #26-10-21-002",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Annexation & Phasing. Developer acknowledges Project is currently within the Corporate Lim",
+          "context": "Annexation & Phasing. Developer acknowledges Project is currently within the Corporate Limits of the Town and no further petition is required. Developer acknowledges that Project will be developed in two phases and in accordance with the Phasing Schedule set forth on Exhibit C",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Annexation & Phasing. Developer acknowledges that Property is within the Town\u2019s Extra Terr",
+          "context": "Annexation & Phasing. Developer acknowledges that Property is within the Town\u2019s Extra Territorial Jurisdiction (ETJ) and that it will be required that the Property be annexed into the Town\u2019s Corporate Limits. Developer acknowledges that Project will be developed within seven phases and in accordance",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Assumptions outlined in the Basic Plan also apply to this Annex",
+          "context": "Assumptions outlined in the Basic Plan also apply to this Annex",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Concepts of Operations from the Basic Plan apply to this Annex",
+          "context": "Concepts of Operations from the Basic Plan apply to this Annex",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Coordinate logistics requests through the EOC and Wake County Logistics Section. ANNEX DEV",
+          "context": "Coordinate logistics requests through the EOC and Wake County Logistics Section. ANNEX DEVELOPMENT AND MAINTENANCE Town of Knightdale Fire Department is responsible for coordinating a periodic review of plans and SOGs. Such efforts will be coordinated with appropriate agencies and departments. The r",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Equipment, resources, and personnel availability will be catalogued and shared with the EO",
+          "context": "Equipment, resources, and personnel availability will be catalogued and shared with the EOC as needed. Page 316 of 717 ANNEX DEVELOPMENT AND MAINTENANCE Town of Knightdale Fire Department is responsible for coordinating a periodic review of plans and SOGs. Such efforts will be coordinated with appro",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Hazardous materials incidents will be managed according to the type and severity of the re",
+          "context": "Hazardous materials incidents will be managed according to the type and severity of the release, with initial response, scene isolation, and life safety prioritized. See Hazardous Materials Release Hazard-Specific Annex for additional details",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Local and state agencies delivering ESF 6 functions, including the American Red Cross and",
+          "context": "Local and state agencies delivering ESF 6 functions, including the American Red Cross and Wake County Human Services. ADMINISTRATION, FINANCE, AND LOGISTICS Coordination with the Finance/Administration Section will ensure proper tracking of staff time and expenses. The Logistics Section will support",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX NCGS 160A-31 \u201cAnnexation by petition\u201d TYPE OF PUBLIC HEARING, if applicable",
+          "context": "NCGS 160A-31 \u201cAnnexation by petition\u201d TYPE OF PUBLIC HEARING, if applicable",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX NCGS \u00a7160A-31 permits the annexation of contiguous areas upon receipt of a valid petition",
+          "context": "NCGS \u00a7160A-31 permits the annexation of contiguous areas upon receipt of a valid petition signed by all the owners. The Town Clerk will investigate the sufficiency of the petition and provide the statement of sufficiency. The below recommended actions will set a public hearing date for November 18, ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Overall responsibility for coordination of the Command Staff is the responsibility of the",
+          "context": "Overall responsibility for coordination of the Command Staff is the responsibility of the EOC Manager. As described within the Basic Plan, the Policy Group will designate an appropriately trained and experienced individual to serve as the EOC Manager. The EOC Manager will subsequently task individua",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Promoting public engagement in recovery planning and feedback processes. ADMINISTRATION, F",
+          "context": "Promoting public engagement in recovery planning and feedback processes. ADMINISTRATION, FINANCE, AND LOGISTICS The Recovery Transition Unit works with the Finance/Administration Section to document recovery-related costs and funding sources. Logistics provides any necessary support for planning mee",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Set Public Hearing for Wendell Annexation Agreement RES #26-10-21-001",
+          "context": "Set Public Hearing for Wendell Annexation Agreement RES #26-10-21-001",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Situations outlined in the Town of Knightdale Emergency Operations Plan (EOP) Basic Plan a",
+          "context": "Situations outlined in the Town of Knightdale Emergency Operations Plan (EOP) Basic Plan also apply to this Annex",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX The EOC is organized in accordance with the National Incident Management System (NIMS). CO",
+          "context": "The EOC is organized in accordance with the National Incident Management System (NIMS). CONCEPT OF OPERATIONS This section describes general sequences of response and operational concepts employed by the Town of Knightdale. General Concepts of Operations from the Basic Plan apply to this Annex",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX The Town of Knightdale may seek reimbursement from state or federal agencies for eligible",
+          "context": "The Town of Knightdale may seek reimbursement from state or federal agencies for eligible claims incurred during disaster response operations. ANNEX MAINTENANCE AND DEVELOPMENT Town of Knightdale Fire Department is responsible for coordinating a periodic review of plans and SOGs. Such efforts will b",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX The Unit will ensure compliance with town policies, labor regulations, and FEMA reimbursem",
+          "context": "The Unit will ensure compliance with town policies, labor regulations, and FEMA reimbursement guidelines. ANNEX MAINTENANCE AND DEVELOPMENT Town of Knightdale Fire Department is responsible for coordinating a periodic review of plans and SOGs. Such efforts will be coordinated with appropriate agenci",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX The departments, agencies, and personnel supporting operations outlined in this Annex act",
+          "context": "The departments, agencies, and personnel supporting operations outlined in this Annex act as a team to address emergency finance issues to ensure accountability of funds during and after disasters",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX The situation overview outlined in the Town of Knightdale EOP Basic Plan also applies to t",
+          "context": "The situation overview outlined in the Town of Knightdale EOP Basic Plan also applies to this Annex",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX The situation overview outlined in the Town of Knightdale EOP Basic Plan applies to this A",
+          "context": "The situation overview outlined in the Town of Knightdale EOP Basic Plan applies to this Annex",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX The situation overview outlined in the Town of Knightdale EOP Basic Plan, as well as relev",
+          "context": "The situation overview outlined in the Town of Knightdale EOP Basic Plan, as well as relevant NIMS guidelines, applies to this Annex",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX The situation overview outlined in the Town of Knightdale Emergency Operations Plan (EOP)",
+          "context": "The situation overview outlined in the Town of Knightdale Emergency Operations Plan (EOP) Basic Plan also applies to this Annex",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX This Assumptions outlined in the Basic Plan also apply to this Annex",
+          "context": "This Assumptions outlined in the Basic Plan also apply to this Annex;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX This annex does not replace the primary responsibilities of the government and employers",
+          "context": "This annex does not replace the primary responsibilities of the government and employers; rather it ensures that in fulfilling these responsibilities, response organizations plan and prepare in a consistent manner and that interoperability is a primary consideration for worker safety and health",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX function communications occurs and/or internal resources are exhausted. This applies Page",
+          "context": "function communications occurs and/or internal resources are exhausted. This applies Page 273 of 717 to each support function and tasked support department and agency described in this Annex unless described further within a related Appendix. Refer to the Town of Knightdale EOP Basic Plan and/or dir",
+          "pins": []
+        },
+        {
+          "acres": "0.59",
+          "address": "5845 Farmwell Road",
+          "case": "REZ ZMA-2-26 5845 Farmwell Road Office Senior Planner Gideon Smith reviewed ZMA-2-26, a reques",
+          "context": "ZMA-2-26 5845 Farmwell Road Office Senior Planner Gideon Smith reviewed ZMA-2-26, a request to rezone 0.59 acres located at 5845 Farmwell Road from General Residential Low-Density (GR3) to Neighborhood Mixed-Use - Conditional District (NMX-CD) in order to convert the existing property to a professio",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP APPROVED MASTER PLAN: A Master Plan and Planned Unit Development were approved for 171 res",
+          "context": "APPROVED MASTER PLAN: A Master Plan and Planned Unit Development were approved for 171 residential lots featuring front- and rear-loaded single-family homes and townhomes. As part of the Planned Unit Development, a site-specific plan was approved by Town Council. Construction Drawings are under revi",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP APPROVED MASTER PLAN: A Master Plan and Planned Unit Development were approved for 184 res",
+          "context": "APPROVED MASTER PLAN: A Master Plan and Planned Unit Development were approved for 184 residential lots featuring front- and rear-loaded single-family homes and townhomes, and a reserved commercial outparcel. As part of the Planned Unit Development, a site-specific plan was approved by Town Council.",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP All Onsite Amenities will be owned and maintained by Developer until such time as the owne",
+          "context": "All Onsite Amenities will be owned and maintained by Developer until such time as the ownership and maintenance responsibility shall be transferred to an Owners Association, who shall thereafter be responsible for its maintenance. If Developer and/or any successor in interest desires to materially c",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Along Alley #6, as shown on the current iteration of the Master Plan, the elevation of the",
+          "context": "Along Alley #6, as shown on the current iteration of the Master Plan, the elevation of the alley on average will be three feet below the elevation of the adjacent Type B Buffer",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Amendment; Modification; Termination; or Extension of the Agreement Term. This Agreement m",
+          "context": "Amendment; Modification; Termination; or Extension of the Agreement Term. This Agreement may be amended, modified, terminated, or extended by the mutual consent of the Parties. The following modifications shall be considered major modifications and require the same procedure as required by North Car",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Applicability of Agreement. This Agreement shall be applicable to the Property and the Mas",
+          "context": "Applicability of Agreement. This Agreement shall be applicable to the Property and the Master Plan as approved by Town and as the same shall thereafter be amended or modified by agreement of the then-owner(s) of the Property and Town in writing",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Approved development plans along the corridor. Kittelson will review and synthesize transp",
+          "context": "Approved development plans along the corridor. Kittelson will review and synthesize transportation, land use, and development recommendations from relevant plans, studies, and policy documents to build upon previous planning efforts and identify any gaps, inconsistencies, or conflicting recommendati",
+          "pins": []
+        },
+        {
+          "acres": "7.60",
+          "address": null,
+          "case": "SP Approximately 7.60 acres of active and passive open space, consisting of public and greenw",
+          "context": "Approximately 7.60 acres of active and passive open space, consisting of public and greenway trails, IPEMA-Certified playgrounds, a community clubhouse with a pool, open recreation fields, a dog park, tree groves, a community garden, pollinator gardens, benches, gazebos & pavilions, and public art, ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Architectural Standards: Architectural standards and building elevations were approved as",
+          "context": "Architectural Standards: Architectural standards and building elevations were approved as part of the Master Plan and PUD. These standards shall be carried forward with this agreement. Additional buildings proposed on this site shall otherwise conform to UDO standards found in Chapter 6",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Developer shall continue working with Staff on the feasibility and constructability of the",
+          "context": "Developer shall continue working with Staff on the feasibility and constructability of the Old Faison Road frontage roadway improvements, specifically related to a roundabout as shown on Dwg No. EX 1.0 of the approved Master Plan at Old Faison Road and Widewaters Parkway. If right-of-way and other c",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Easements. The parties acknowledge that the installation of the Public Infrastructure may",
+          "context": "Easements. The parties acknowledge that the installation of the Public Infrastructure may require Developer to acquire certain easements or rights-of-way located outside the Property (the \" Off-Site Easements\") or North Carolina Department of Transportation (NCDOT) Right-of-Way Encroachment Agreemen",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Future Park Site Master Plan ...Motion to approve the Future Knightdale Park Master Plan",
+          "context": "Future Park Site Master Plan ...Motion to approve the Future Knightdale Park Master Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP In lieu of a traditional cul-de-sac, an enhanced, custom turnaround shall be constructed a",
+          "context": "In lieu of a traditional cul-de-sac, an enhanced, custom turnaround shall be constructed at the northern terminus of Street F, as shown on the Master Plan, which shall not be bound by the Local Street minimum centerline radius",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Install a wayfinding sign meeting the Town\u2019s approved specifications in the general locati",
+          "context": "Install a wayfinding sign meeting the Town\u2019s approved specifications in the general location identified on the Master Plan and provide the Town with an Access and Maintenance Easement for said sign; OR",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Make a payment to the Town in the amount of $40,000 to cover the Town\u2019s expense to install",
+          "context": "Make a payment to the Town in the amount of $40,000 to cover the Town\u2019s expense to install a wayfinding sign in the general location identified on the Master Plan. The Developer shall also provide the Town with an Access and Maintenance Easement for the sign for any area outside of the right-of-way ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Master Plan Amendment: Following Master Plan approval, the developer inquired about the po",
+          "context": "Master Plan Amendment: Following Master Plan approval, the developer inquired about the possibility of removing the 26-foot-wide and 32-foot-wide rear-loaded single-family lots shown on the approved Master Plan and replacing them with all 40- foot-wide rear-loaded lots. Staff consulted with Town Cou",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Minimum setbacks for all Building Types shall be as detailed on the Master Plan",
+          "context": "Minimum setbacks for all Building Types shall be as detailed on the Master Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Minimum setbacks for all Building Types shall be as detailed on the Master Plan and PUD Do",
+          "context": "Minimum setbacks for all Building Types shall be as detailed on the Master Plan and PUD Document",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Phasing & Vested Rights: The project is planned for development in seven phases, as shown",
+          "context": "Phasing & Vested Rights: The project is planned for development in seven phases, as shown on the approved Master Plan (see graphic on next page). Exhibit C of the Agreement is the Phasing Schedule that provides a more detailed timeline for site work and associated infrastructure, as well as for home",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Phasing & Vested Rights: The project is planned for development in two phases, with Phase",
+          "context": "Phasing & Vested Rights: The project is planned for development in two phases, with Phase 1 encompassing the residential units, open spaces, and infrastructure between Poole Road and proposed Street \u201cB\u201d, and Phase 2 encompassing the residential units, open spaces, and infrastructure north of Street ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Public Road Improvements. The public right-of-way dedication and street improvements requi",
+          "context": "Public Road Improvements. The public right-of-way dedication and street improvements required of Developer related to the Faison Reserve development shall be governed by this Section 4.E and, where applicable, the requirements of the North Carolina Department of Transportation (\u201cNCDOT\u201d), the approve",
+          "pins": []
+        },
+        {
+          "acres": "9",
+          "address": null,
+          "case": "SP Recreational Open Space: The developer will provide both active and passive recreational o",
+          "context": "Recreational Open Space: The developer will provide both active and passive recreational open space in accordance with the approved Master Plan and PUD, totaling more than 9 acres of land. Amenities shall include public and greenway trails, IPEMA-Certified playgrounds, a community clubhouse with a p",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Roundabout at Old Faison Road and Widewaters Parkway. Pursuant to the zoning conditions in",
+          "context": "Roundabout at Old Faison Road and Widewaters Parkway. Pursuant to the zoning conditions in the Master Plan (case number ZMA-1-25) and Ordinance #26-04-15-002, Developer has continued to work with Town staff to determine the feasibility and constructability of a potential roundabout at the intersecti",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Section 6. Community Design Exceptions. Developer hereby agrees to all zoning conditions p",
+          "context": "Section 6. Community Design Exceptions. Developer hereby agrees to all zoning conditions placed on the Project as part of the approved Master Plan (ZMA-1-25) and listed in Ordinance #26-04-15-002. Referenced conditions are listed in Exhibit B. Section 7. Community Amenities: On-Site Recreational Ame",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Site Development Allowances: Several zoning conditions were granted with the approved Mast",
+          "context": "Site Development Allowances: Several zoning conditions were granted with the approved Master Plan and PUD. Those exceptions shall remain unchanged, are listed below, and are contained in the attached Agreement",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Street \u201cB\u201d shall be constructed to the Main Street cross-section per Section 10.4.A.2.a of",
+          "context": "Street \u201cB\u201d shall be constructed to the Main Street cross-section per Section 10.4.A.2.a of the UDO, except for where this road bisects the riparian buffer towards the northeastern side of the subject property. At that location, the Main Street cross-section shall be modified, as detailed on Sheet C8",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The Developer prepared a roundabout exhibit (Dwg No. EX 1.0 of the approved Master Plan) s",
+          "context": "The Developer prepared a roundabout exhibit (Dwg No. EX 1.0 of the approved Master Plan) showing that a roundabout could not be constructed within the existing rights-of-way at its site entrance at Old Faison Road, indicating that additional right-of-way needs acquired in order to build a roundabout",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The minimum and maximum distribution of single-family dwellings shall be 15% and 65%, resp",
+          "context": "The minimum and maximum distribution of single-family dwellings shall be 15% and 65%, respectively, while the minimum and maximum distribution of townhome dwellings shall be 10% and 45%, respectively, as detailed on the Master Plan and PUD Document",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The minimum and maximum distribution of single-family dwellings shall be 15% and 85%, resp",
+          "context": "The minimum and maximum distribution of single-family dwellings shall be 15% and 85%, respectively, while the minimum and maximum distribution of townhome dwellings shall be 10% and 40%, respectively, as detailed on the Master Plan and PUD Document",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP The site shall provide at least one bioretention cell as a method of green stormwater infr",
+          "context": "The site shall provide at least one bioretention cell as a method of green stormwater infrastructure. Said bioretention cell shall be provided south of the pool and will include flowering pollinator plants, as shown on the current iteration of the Master Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Transportation Improvements: During the Master Plan review and approval process, the Devel",
+          "context": "Transportation Improvements: During the Master Plan review and approval process, the Developer agreed to the following",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Use of Collected Funds Funds collected through fee in lieu contribu ons will be allocated",
+          "context": "Use of Collected Funds Funds collected through fee in lieu contribu ons will be allocated to priority public art projects as iden \ufb01ed in the Town\u2019s Public Art Master Plan or adopted Capital Improvement Program. 13 Page 582 of 717 Option 4) Artist Live/Work Space - Provide ar",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Wake County Greenway Master Plan",
+          "context": "Wake County Greenway Master Plan;",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP ZMA-1-25 Faison Reserve Development Agreement Public hearing opened at 7:46 p.m. Senior Pl",
+          "context": "ZMA-1-25 Faison Reserve Development Agreement Public hearing opened at 7:46 p.m. Senior Planner Gideon Smith presented the development agreement for ZMA-1- 25 Faison Reserve, sharing the project profile and master plan. He indicated the applicant has requested a continuance. Council commented on the",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB \"Owners Association\" shall mean a nonprofit association incorporated under North Carolina",
+          "context": "\"Owners Association\" shall mean a nonprofit association incorporated under North Carolina law by Developer. The Owners Association shall among other things have primary enforcement responsibility for subdivision restrictive covenants within the residential portion of the 3 PPAB 12675356v2 Page 626 o",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB All Onsite Amenities will be owned and maintained by Developer until such time as the owne",
+          "context": "All Onsite Amenities will be owned and maintained by Developer until such time as the ownership and maintenance responsibility shall be transferred to an Owners Association, who shall thereafter be responsible for its maintenance. If Developer and/or any successor in interest desires to materially c",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Applicability of Agreement. This Agreement shall be applicable to the Property and the Mas",
+          "context": "Applicability of Agreement. This Agreement shall be applicable to the Property and the Master Subdivision Plan as approved by Town and as the same shall thereafter be amended or modified by agreement of the then-owner(s)/Owner(s) of the Property and Town in writing",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Approximately fourteen acres of active and passive open space, consisting of amenity cente",
+          "context": "Approximately fourteen acres of active and passive open space, consisting of amenity center with a pool, a playground, yard games, a nine-hole disc golf course, and public greenway trails, pollinator gardens, and seating areas found throughout preserved natural areas and SCM \u201cA\u201d, in substantially th",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Aria Village Subdivision Name ...Motion to adopt Resolution #26-08-19-004 approving subdiv",
+          "context": "Aria Village Subdivision Name ...Motion to adopt Resolution #26-08-19-004 approving subdivision and street names",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Brio Street Names ...Motion to adopt Resolution #26-08-19-005 approving subdivision and st",
+          "context": "Brio Street Names ...Motion to adopt Resolution #26-08-19-005 approving subdivision and street names",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Consideration. The parties hereto agree that this Agreement is mutually beneficial in that",
+          "context": "Consideration. The parties hereto agree that this Agreement is mutually beneficial in that it provides for orderly urban growth and systematic extension of municipal improvements while at the same time saving a substantial amount of money for the development by relieving it of certain infrastructure",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Developer and Town acknowledge that the Master Plan was submitted under the Town's Water A",
+          "context": "Developer and Town acknowledge that the Master Plan was submitted under the Town's Water Allocation Policy (Ordinance # 24-12-18-002) now in effect, which awards a major 9 PPAB 12675356v2 Page 632 of 717 subdivision 15 base points and requires a project be awarded at least 50 total points to merit w",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Developer and Town acknowledge that the Master Subdivision Plan was submitted under the To",
+          "context": "Developer and Town acknowledge that the Master Subdivision Plan was submitted under the Town's Water Allocation Policy (Ordinance # 24-12-18-002) then in effect, which required a project be awarded at least 50 total points to merit water allocation. Developer and Town also acknowledge that the Town'",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Master Plan Approval Schedule. Developer has received Town approval of a Master Plan, with",
+          "context": "Master Plan Approval Schedule. Developer has received Town approval of a Master Plan, with case number ZMA-1-25 and Ordinance #26-04-15-002, and subsequent extensions of vested rights. Developer intends to develop the Project, submitting a subdivision site plan for approval by Town for the Project. ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Master Subdivision Plan Approval Schedule. Developer has received Town approval of a Maste",
+          "context": "Master Subdivision Plan Approval Schedule. Developer has received Town approval of a Master Subdivision Plan, with case number ZMA-7-24 and Ordinance #25-09-17-004 and subsequent extensions of vested rights. Developer intends to develop the Project, submitting a subdivision site plan for approval by",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Prior to approval of final plat of each phase of development, a payment shall be made to t",
+          "context": "Prior to approval of final plat of each phase of development, a payment shall be made to the Town\u2019s Affordable Housing Trust Fund in the amount of $250 per front-loaded residential lot and $100 per rear- loaded residential lot in the phase being platted",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Upon Subdivision Plan approval, water and sewer allocation from the Town shall be reserved",
+          "context": "Upon Subdivision Plan approval, water and sewer allocation from the Town shall be reserved in an amount appropriate to the Project. Such reserved capacity from the Town shall be allocated to new development on the Property once Developer\u2019s Master Plan/Site Plan is approved and recorded",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Water Allocation Policy Compliance: Per the adopted Water Allocation Policy, the residenti",
+          "context": "Water Allocation Policy Compliance: Per the adopted Water Allocation Policy, the residential portion of the development was awarded 15 base points as a major residential subdivision. The following table shows how the development will be compliant with this Policy: Point Total Major Subdivisio",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA \"Master Plan\" shall mean the approved plans for the Project (Site Plan, Subdivision Plan",
+          "context": "\"Master Plan\" shall mean the approved plans for the Project (Site Plan, Subdivision Plan, Planned Unit Development or other approval required by the Town's Unified Development Ordinance, however termed), and all subsequent modifications, amendments and extensions, construction drawings, and specific",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA \"Master Subdivision Plan \" shall mean the approved plans for the Project (Site Plan, Subdi",
+          "context": "\"Master Subdivision Plan \" shall mean the approved plans for the Project (Site Plan, Subdivision Plan, Planned Unit Development or other approval required by the Town's Unified Development Ordinance, however termed), and all subsequent modifications, amendments and extensions, construction drawings,",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA \"Standard Specifications\" shall mean all applicable legal requirements pertaining to the d",
+          "context": "\"Standard Specifications\" shall mean all applicable legal requirements pertaining to the development of the Property including, but not limited to, Master Plan, applicable permits, and construction drawings required for all Infrastructure, including, without limitation, the Town's Unified Developmen",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Code of Ordinance Text Amendment for Advisory Boards ORD #26-10-21-001",
+          "context": "Code of Ordinance Text Amendment for Advisory Boards ORD #26-10-21-001",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA The submitted Master Plan and PUD Document will serve as the site-specific development pla",
+          "context": "The submitted Master Plan and PUD Document will serve as the site-specific development plan. The Applicant must submit Construction Drawings to the Town that conform to the approved conditions of the UR12-PUD zoning district, the Unified Development Ordinance, and this Master Plan",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA The submitted PUD Document and submitted Master Plan will serve as the site-specific devel",
+          "context": "The submitted PUD Document and submitted Master Plan will serve as the site-specific development plan. The Applicant must submit Construction Drawings to the Town that conform to the approved conditions of the GR8-PUD zoning district, Master Plan comments, the Unified Development Ordinance, and comm",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA ZTA-3-26 Flood Damage Prevention Development Services Director Jason Brown reviewed ZTA-3",
+          "context": "ZTA-3-26 Flood Damage Prevention Development Services Director Jason Brown reviewed ZTA-3-26, a staff-initiated request to amend the Unified Development Ordinance (UDO) to comply with new NC Department of Public Safety (NCDPS) and Federal Emergency Management Agency (FEMA) recommendations. Mr. Brown",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ZMA-12-22",
+          "context": "Enhanced roadside landscaping and hardscaping shall be installed along Poole Road, which shall be comparable to the enhanced landscaping applied to the adjacent Haven at Griffith Meadows\u2019 PUD to the east ( ZMA-12-22 ). Neighborhood Gateway signage at the neighborhood entrance on Poole Road may be lo",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-21",
+      "ti": true,
       "title": "Knightdale Town Council Meeting 2026-10-21",
       "url": "https://pub-knightdalenc.escribemeetings.com/FileStream.ashx?DocumentId=9494",
       "web_checked": true

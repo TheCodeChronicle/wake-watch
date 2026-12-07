@@ -5,8 +5,52 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "pl101926_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "308 W Wellons St",
+          "case": "ANX Barry Stanley, Petitioner, and the Town of Four Oaks, Owner - Request voluntary annexation",
+          "context": "Barry Stanley, Petitioner, and the Town of Four Oaks, Owner - Request voluntary annexation for parcel # 08014015B, located at 308 W Wellons St",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "308 W Wellons St",
+          "case": "ANX LEGISLATIVE: Pulled from agenda. Will be heard in November Barry Stanley, Petitioner, and",
+          "context": "LEGISLATIVE: Pulled from agenda. Will be heard in November Barry Stanley, Petitioner, and the Town of Four Oaks, Owner - Request voluntary annexation for parcel # 08014015B, located at 308 W Wellons St",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Owner would like to request Voluntary Annexation \uf0a7 Public notice was in the FO Benson News",
+          "context": "Owner would like to request Voluntary Annexation \uf0a7 Public notice was in the FO Benson News in Review on September 30, 2026, and October 7, 2026",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Resolution directing the Clerk to investigate the sufficiency of voluntary annexation for",
+          "context": "Resolution directing the Clerk to investigate the sufficiency of voluntary annexation for parcel # 08H10042A, located off Hollingsworth Road",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX The clerk was directed to investigate; the certificate of sufficiency confirmed this parce",
+          "context": "The clerk was directed to investigate; the certificate of sufficiency confirmed this parcel is contiguous to the Town\u2019s ETJ and now needs to adopt the Ordinance to annex the property",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "207 E. Wellons St",
+          "case": "REZ Lucinda VanHoy, Amy Futrell, and Stephanie Thompson. Petitioners and Owners - request rezo",
+          "context": "Lucinda VanHoy, Amy Futrell, and Stephanie Thompson. Petitioners and Owners - request rezoning from B2-H to B-1C on Parcel # 08012048, located at 207 E. Wellons St",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-19",
+      "ti": true,
       "title": "Board of Commissioners 2026-10-19",
       "url": "https://fouroaks-nc.com/documents/646/10.19.26_Agenda.pdf",
       "web_checked": true
@@ -18,6 +62,7 @@
       "id": "plapril_9_2025_special_meeting_agendapdf",
       "items": [],
       "meeting_date": "2025-04-09",
+      "ti": true,
       "title": "Board of Commissioners Special Meeting 2025-04-09",
       "url": "https://fouroaks-nc.com/documents/646/APRIL_9_2025_SPECIAL_MEETING_Agenda.pdf",
       "web_checked": true
@@ -29,6 +74,7 @@
       "id": "plboc_agenda_42026pdf",
       "items": [],
       "meeting_date": "2026-04-20",
+      "ti": true,
       "title": "Board of Commissioners 2026-04-20",
       "url": "https://fouroaks-nc.com/documents/646/BOC_Agenda_4.20.26.pdf",
       "web_checked": true
@@ -40,6 +86,7 @@
       "id": "plorc_102025_agendapdf",
       "items": [],
       "meeting_date": "2025-10-20",
+      "ti": true,
       "title": "Board of Commissioners 2025-10-20",
       "url": "https://fouroaks-nc.com/documents/646/ORC_10.20.25_Agenda.pdf",
       "web_checked": true
@@ -49,8 +96,24 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_111725_agenda_for_websitepdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "1558 Parkertown Rd",
+          "case": "REZ LEGISLATIVE: John Price, petitioner, and Thomas and Janice Price, owners- Application for",
+          "context": "LEGISLATIVE: John Price, petitioner, and Thomas and Janice Price, owners- Application for Rezoning parcel# 08H11002B from R-A to B2-H. Parcel is located at 1558 Parkertown Rd. The parcel is in the Town\u2019s ETJ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "5146 Black Creek Rd",
+          "case": "SUB LEGISLATIVE: Black Creek Road, LAN, LLC, Petitioner and Owner - Application for a 47-lot s",
+          "context": "LEGISLATIVE: Black Creek Road, LAN, LLC, Petitioner and Owner - Application for a 47-lot single-family residential subdivision, Parcel # 15I09024, located at 5146 Black Creek Rd. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-11-17",
+      "ti": true,
       "title": "Board of Commissioners 2025-11-17",
       "url": "https://fouroaks-nc.com/documents/646/ORC_11.17.25_Agenda_for_Website.pdf",
       "web_checked": true
@@ -62,6 +125,7 @@
       "id": "plorc_120125_special_meeting_agendapdf",
       "items": [],
       "meeting_date": "2025-12-01",
+      "ti": true,
       "title": "Board of Commissioners Special Meeting 2025-12-01",
       "url": "https://fouroaks-nc.com/documents/646/ORC_12.01.25_SPECIAL_MEETING_AGENDA.pdf",
       "web_checked": true
@@ -71,8 +135,31 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_12026_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "5146 Black Creek Rd",
+          "case": "SUB 47-lot subdivision at 5146 Black Creek Rd, Parcel# 15I09024",
+          "context": "47-lot subdivision at 5146 Black Creek Rd, Parcel# 15I09024",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "2469 Hockaday Rd",
+          "case": "SUB LEGISLATIVE: Hockaday Thompson Road, LAN, LLC, Petitioner and Owner - Application for a 41",
+          "context": "LEGISLATIVE: Hockaday Thompson Road, LAN, LLC, Petitioner and Owner - Application for a 41-lot single-family residential subdivision, Parcel # 08I12015 & 08I12013, located at 2469 Hockaday Rd. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "419 Blackmon St",
+          "case": "SUP QUASI: Brent Haumont, Petitioner and Owner - Special Use Application for a Special Use Per",
+          "context": "QUASI: Brent Haumont, Petitioner and Owner - Special Use Application for a Special Use Permit to allow for a 30x50 storage building, located at 419 Blackmon St., Parcel # 08003028C. Parcel is in the Town\u2019s City Limits",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-01-20",
+      "ti": true,
       "title": "Board of Commissioners 2026-01-20",
       "url": "https://fouroaks-nc.com/documents/646/ORC_1.20.26_Agenda.pdf",
       "web_checked": true
@@ -82,8 +169,38 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_121525_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "5146 Black Creek Rd",
+          "case": "SUB Black Creek Road, LAN, LLC, Petitioner and Owner - Application for a 47-lot single- family",
+          "context": "Black Creek Road, LAN, LLC, Petitioner and Owner - Application for a 47-lot single- family residential subdivision, Parcel # 15I09024, located at 5146 Black Creek Rd. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "5146 Black Creek Rd",
+          "case": "SUB Black Creek Road, LAN, LLC, Petitioner and Owner - Application for a Variance for sidewalk",
+          "context": "Black Creek Road, LAN, LLC, Petitioner and Owner - Application for a Variance for sidewalks, curbs, and gutters on 47-lot single-family residential subdivision, Parcel # 15I09024, located at 5146 Black Creek Rd. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "2469 Hockaday Rd",
+          "case": "SUB Hockaday Thompson Road, LAN, LLC, Petitioner and Owner - Application for a 41- lot single",
+          "context": "Hockaday Thompson Road, LAN, LLC, Petitioner and Owner - Application for a 41- lot single-family residential subdivision, Parcel # 08I12015 & 08I12013, located at 2469 Hockaday Rd. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "811 NC Hwy",
+          "case": "VAR Capital Outdoor Inc., Petitioner and Owner - Application for a Variance to rebuild a nonco",
+          "context": "Capital Outdoor Inc., Petitioner and Owner - Application for a Variance to rebuild a nonconforming billboard. Parcel # 08I11023H, located at 811 NC Hwy 96 S. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-12-15",
+      "ti": true,
       "title": "Board of Commissioners 2025-12-15",
       "url": "https://fouroaks-nc.com/documents/646/ORC_12.15.25_Agenda.pdf",
       "web_checked": true
@@ -93,8 +210,17 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_31626_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ LEGISLATIVE: Ortiz Heritage Properties, LLC - Rezoning Application for Parcel # 07H10068C",
+          "context": "LEGISLATIVE: Ortiz Heritage Properties, LLC - Rezoning Application for Parcel # 07H10068C, located off Parkertown Road. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-03-16",
+      "ti": true,
       "title": "Board of Commissioners 2026-03-16",
       "url": "https://fouroaks-nc.com/documents/646/ORC_3.16.26_Agenda.pdf",
       "web_checked": true
@@ -106,6 +232,7 @@
       "id": "plorc_61526_budget_meeting_agendapdf",
       "items": [],
       "meeting_date": "2026-06-15",
+      "ti": true,
       "title": "Board of Commissioners 2026-06-15",
       "url": "https://fouroaks-nc.com/documents/646/ORC_6.15.26_BUDGET_MEETING_AGENDA.pdf",
       "web_checked": true
@@ -115,8 +242,17 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_61625_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Resolution to Authorize the Clerk to Investigate Voluntary Annexation request- CLD Land, L",
+          "context": "Resolution to Authorize the Clerk to Investigate Voluntary Annexation request- CLD Land, LLC located off Old Brewer Rd. Parcel # 08I11053",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-06-16",
+      "ti": true,
       "title": "Board of Commissioners 2025-06-16",
       "url": "https://fouroaks-nc.com/documents/646/ORC_6.16.25_Agenda.pdf",
       "web_checked": true
@@ -126,8 +262,17 @@
       "board": "Board of Commissioners Special Meeting",
       "first_seen": "2026-12-05",
       "id": "plorc_6325_special_meeting_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "2356 Keen Rd",
+          "case": "SUP Quasi-Judicial: Allison Creek, Petitioners and Ronnie & Barbara Hockaday, Owners- Applicat",
+          "context": "Quasi-Judicial: Allison Creek, Petitioners and Ronnie & Barbara Hockaday, Owners- Application for Special Use Permit to allow for an indoor entertainment center. This will be for a children\u2019s birthday venue with indoor inflatables. Parcel# 08J12027B. Located at 2356 Keen Rd. Parcel is in the Town\u2019s ",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-06-03",
+      "ti": true,
       "title": "Board of Commissioners Special Meeting 2025-06-03",
       "url": "https://fouroaks-nc.com/documents/646/ORC_6.3.25_SPECIAL_MEETING_AGENDA.pdf",
       "web_checked": true
@@ -137,8 +282,24 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_72125_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Certificate of Sufficiency for Voluntary Annexation of Parcel # 08I11053. Request made by",
+          "context": "Certificate of Sufficiency for Voluntary Annexation of Parcel # 08I11053. Request made by CLD Land, LLC located on Old Brewer Road",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Resolution fixing the date for Public Hearing on the question of annexation for CLD Land",
+          "context": "Resolution fixing the date for Public Hearing on the question of annexation for CLD Land, LLC Parcel # 08I11053 located on Old Brewer Rd",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-07-21",
+      "ti": true,
       "title": "Board of Commissioners 2025-07-21",
       "url": "https://fouroaks-nc.com/documents/646/ORC_7.21.25_Agenda.pdf",
       "web_checked": true
@@ -148,8 +309,45 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_81825_agenda_finalpdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX LEGISLATIVE: Certificate of Sufficiency & Annexation Ordinance - CLD, LLC Petitioner and O",
+          "context": "LEGISLATIVE: Certificate of Sufficiency & Annexation Ordinance - CLD, LLC Petitioner and Owner, Parcel # 08I11053 located on Old Brewer Rd., Four Oaks",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "108 N Main Street",
+          "case": "SUP QUASI: *** Planning Board Tabled until September 9, 2025 meeting. Will bring back to the B",
+          "context": "QUASI: *** Planning Board Tabled until September 9, 2025 meeting. Will bring back to the BOC at the September 15, 2025 meeting. Mara Mejia, Petitioner and BRL Investments, Property Owner - Application for a Special Use Permit to allow Mystic Grove Games & Gathering to operate at 108 N Main Street. P",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "1104 S. Lakeside Dr",
+          "case": "VAR QUASI: Fred & Linda Jensen, Petitioners and Owners - Application for a Variance on Parcel",
+          "context": "QUASI: Fred & Linda Jensen, Petitioners and Owners - Application for a Variance on Parcel # 08J11023X, located at 1104 S. Lakeside Dr. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "304 N. Baker St",
+          "case": "VAR QUASI: Jonathan & Cassidy Barbour, Petitioners and Owners - Application for a Variance at",
+          "context": "QUASI: Jonathan & Cassidy Barbour, Petitioners and Owners - Application for a Variance at 304 N. Baker St. Parcel # 08009020. Parcel is in the Town\u2019s City Limits",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "278 N. Coral Bells Way",
+          "case": "VAR QUASI: NVR, Inc., Petitioner and Owner - Application for a Variance at 278 N. Coral Bells",
+          "context": "QUASI: NVR, Inc., Petitioner and Owner - Application for a Variance at 278 N. Coral Bells Way. Parcel # 08H10016M. Parcel is in the Town\u2019s City Limits",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-08-18",
+      "ti": true,
       "title": "Board of Commissioners 2025-08-18",
       "url": "https://fouroaks-nc.com/documents/646/ORC_8.18.25_Agenda_FINAL.pdf",
       "web_checked": true
@@ -159,8 +357,31 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_91525_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "106 Parker Street",
+          "case": "ANX Resolution for Annexation Investigation - S&B Real Estate Ventures, LLC, located at 106 Pa",
+          "context": "Resolution for Annexation Investigation - S&B Real Estate Ventures, LLC, located at 106 Parker Street, Four Oaks, NC. Parcel # 08021001",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "5146 Black Creek Rd",
+          "case": "SUB Pulled from agenda until plan review is completed. LEGISLATIVE: Black Creek Rd - LAN, LLC",
+          "context": "Pulled from agenda until plan review is completed. LEGISLATIVE: Black Creek Rd - LAN, LLC, Petitioner and Owner - Application for a 47 lot single-family residential subdivision located at 5146 Black Creek Rd. Smithfield, NC. Parcel # 15I09024 is zoned R-A and is in the Town\u2019s ETJ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP QUASI: Mara Mejia, Petitioner and BRL Investments, Property Owner - Application for a Spec",
+          "context": "QUASI: Mara Mejia, Petitioner and BRL Investments, Property Owner - Application for a Special Use Permit to allow Mystic Grove Games & Gathering to operate at 108",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-09-15",
+      "ti": true,
       "title": "Board of Commissioners 2025-09-15",
       "url": "https://fouroaks-nc.com/documents/646/ORC_9.15.25_Agenda.pdf",
       "web_checked": true
@@ -170,8 +391,45 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_92126_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "308 W Wellons St",
+          "case": "ANX Acceptance of the Certificate of Sufficiency for voluntary annexation of 308 W Wellons St",
+          "context": "Acceptance of the Certificate of Sufficiency for voluntary annexation of 308 W Wellons St",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Resolution directing the clerk to investigate Parcel # 08014015B for voluntary annexation",
+          "context": "Resolution directing the clerk to investigate Parcel # 08014015B for voluntary annexation",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "308 W. Wellons St",
+          "case": "ANX Voluntary Annexation of Parcel # 08014015B located at 308 W. Wellons St",
+          "context": "Voluntary Annexation of Parcel # 08014015B located at 308 W. Wellons St",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ LEGISLATIVE: Barry Stanley, Petitioner, and the Town of Four Oaks, Owner - Request rezonin",
+          "context": "LEGISLATIVE: Barry Stanley, Petitioner, and the Town of Four Oaks, Owner - Request rezoning of Parcel # 08014015 from RA to B2H. Parcel is located at 306 and is in the Town\u2019s ETJ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Owner would like to request Rezoning from RA to B2H to clean up the Town\u2019s maps. \uf0a7 Public",
+          "context": "Owner would like to request Rezoning from RA to B2H to clean up the Town\u2019s maps. \uf0a7 Public notice was in the FO Benson News in Review on September 2, 2026, and September 9, 2026",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-09-21",
+      "ti": true,
       "title": "Board of Commissioners 2026-09-21",
       "url": "https://fouroaks-nc.com/documents/646/ORC_9.21.26_Agenda.pdf",
       "web_checked": true
@@ -181,8 +439,24 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_agenda_21626pdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Legislative Hearing for Rezoning for Parcel# 07H10068C",
+          "context": "Legislative Hearing for Rezoning for Parcel# 07H10068C",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "5146 Black Creek Rd",
+          "case": "SUB LEGISLATIVE: Black Creek Road, LAN, LLC, Petitioner and Owner - Application for a 47-lot s",
+          "context": "LEGISLATIVE: Black Creek Road, LAN, LLC, Petitioner and Owner - Application for a 47-lot single-family residential subdivision, Parcel # 15I09024, located at 5146 Black Creek Rd. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-02-16",
+      "ti": true,
       "title": "Board of Commissioners 2026-02-16",
       "url": "https://fouroaks-nc.com/documents/646/ORC_Agenda_2.16.26.pdf",
       "web_checked": true
@@ -192,8 +466,17 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_april_21_2025_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP QUASI: Golden Leaf, LLC, Petitioner & Owner - Application for a Special Use Permit for a f",
+          "context": "QUASI: Golden Leaf, LLC, Petitioner & Owner - Application for a Special Use Permit for a five-unit townhome. Parcel # 08H99032V and 08H99033A located on Austin Street. Parcel is in the Town\u2019s City Limits",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-04-21",
+      "ti": true,
       "title": "Board of Commissioners 2025-04-21",
       "url": "https://fouroaks-nc.com/documents/646/ORC_April_21_2025_Agenda.pdf",
       "web_checked": true
@@ -205,6 +488,7 @@
       "id": "plorc_boc_agenda_51826pdf",
       "items": [],
       "meeting_date": "2026-05-18",
+      "ti": true,
       "title": "Board of Commissioners 2026-05-18",
       "url": "https://fouroaks-nc.com/documents/646/ORC_BOC_Agenda_5.18.26.pdf",
       "web_checked": true
@@ -214,8 +498,24 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_feb_17_2025_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUB Ordinance 152.31 Subdivision Regulations",
+          "context": "Ordinance 152.31 Subdivision Regulations",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP QUASI: Shelby Moss, Petitioner & Owner - Application for a Special Use Permit to allow for",
+          "context": "QUASI: Shelby Moss, Petitioner & Owner - Application for a Special Use Permit to allow for a new 14x56 manufactured home, located at 2050 Hwy 701 S., Parcel is in the town\u2019s ETJ",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-02-17",
+      "ti": true,
       "title": "Board of Commissioners 2025-02-17",
       "url": "https://fouroaks-nc.com/documents/646/ORC_Feb_17_2025_AGENDA.pdf",
       "web_checked": true
@@ -225,8 +525,24 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_jan_23_2025_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX LEGISLATIVE: Certificate of Sufficiency & Annexation Ordinance - Delcid Property Managemen",
+          "context": "LEGISLATIVE: Certificate of Sufficiency & Annexation Ordinance - Delcid Property Management, petitioner and owner of Parcel# 08J11033W located at US Hwy 701 S., Four Oaks",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP QUASI: Nicholas Byrd, Petitioner & Cory Bowes, Owners - Applications for a Special Use Per",
+          "context": "QUASI: Nicholas Byrd, Petitioner & Cory Bowes, Owners - Applications for a Special Use Permit to allow for a 2-unit townhome located S. Main St. Parcel # 08017016. Parcel is in the Town\u2019s city limits",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-01-23",
+      "ti": true,
       "title": "Board of Commissioners 2025-01-23",
       "url": "https://fouroaks-nc.com/documents/646/ORC_Jan_23_2025_AGENDA.pdf",
       "web_checked": true
@@ -236,8 +552,17 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_march_17_2025__agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP QUASI: Interstate Outdoor, Petitioner & Crystal Johnson, Owner - Application for a Special",
+          "context": "QUASI: Interstate Outdoor, Petitioner & Crystal Johnson, Owner - Application for a Special Use Permit to erect a new billboard located on Parker Road. Parcel # 08H10105. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-03-17",
+      "ti": true,
       "title": "Board of Commissioners 2025-03-17",
       "url": "https://fouroaks-nc.com/documents/646/ORC_March_17_2025__AGENDA.pdf",
       "web_checked": true
@@ -247,8 +572,31 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_may_19_2025_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": "2356 Keen Rd",
+          "case": "REZ LEGISLATIVE: Ronnie & Barbara Hockaday, Petitioners and Owners - Application for rezoning",
+          "context": "LEGISLATIVE: Ronnie & Barbara Hockaday, Petitioners and Owners - Application for rezoning of Parcel # 08J12027B, located at 2356 Keen Rd. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "725 Boyette Rd",
+          "case": "SUB LEGISLATIVE: Tri-County Community Health Council, Petitioners & Owners - Application for a",
+          "context": "LEGISLATIVE: Tri-County Community Health Council, Petitioners & Owners - Application for a Commercial Subdivision of Parcel 08I11013K, located at 725 Boyette Rd. Parcel is in the Town\u2019s City Limits",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "SUP QUASI: Becker Morgan Group - Petitioners, CLD Land, LLC-Owners - Application for a Special",
+          "context": "QUASI: Becker Morgan Group - Petitioners, CLD Land, LLC-Owners - Application for a Special Use Permit of Parcel 08I11053 located, Old Brewer Rd. Parcel is in the Town\u2019s ETJ",
+          "pins": []
+        }
+      ],
       "meeting_date": "2025-05-19",
+      "ti": true,
       "title": "Board of Commissioners 2025-05-19",
       "url": "https://fouroaks-nc.com/documents/646/ORC_May_19_2025_Agenda.pdf",
       "web_checked": true
@@ -258,8 +606,24 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_website_agenda_61526pdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Resolution directing the clerk to investigate sufficiency of annexation petition for Meado",
+          "context": "Resolution directing the clerk to investigate sufficiency of annexation petition for Meadow Hills Subdivision located off E. Sanders Street, Track One Parcel #08I10049B and Track Two Parcel #08I10050V",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Call for a Public Hearing July 20, 2026. Application for rezoning and application for a si",
+          "context": "Call for a Public Hearing July 20, 2026. Application for rezoning and application for a single-family residential subdivision, on Parcel# 08H10042A, located on Old School Road",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-06-15",
+      "ti": true,
       "title": "Board of Commissioners 2026-06-15",
       "url": "https://fouroaks-nc.com/documents/646/ORC_Website_Agenda_6.15.26.pdf",
       "web_checked": true
@@ -269,8 +633,38 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plorc_website_agenda_72026pdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Acceptance of the Town Clerk\u2019s Certificate of Sufficiency for the voluntary annexation pet",
+          "context": "Acceptance of the Town Clerk\u2019s Certificate of Sufficiency for the voluntary annexation petition for Parcels 08I10049B and 08I10050V",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX Adoption of a Resolution setting August 17, 2026, as the date for a public hearing to cons",
+          "context": "Adoption of a Resolution setting August 17, 2026, as the date for a public hearing to consider the voluntary annexation of Parcels 08I10049B and 08I10050V",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Old School Road - LAN, LLC, Petitioner and Thomas Clint Lee, Owner - Application for rezon",
+          "context": "Old School Road - LAN, LLC, Petitioner and Thomas Clint Lee, Owner - Application for rezoning and a single-family residential subdivision on Parcel # 08H10042A. Parcel is located on Old School Road and is within the Town\u2019s ETJ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Presentation of Unified Development Ordinance (UDO), draft to date, by Anna Willis",
+          "context": "Presentation of Unified Development Ordinance (UDO), draft to date, by Anna Willis",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-07-20",
+      "ti": true,
       "title": "Board of Commissioners 2026-07-20",
       "url": "https://fouroaks-nc.com/documents/646/ORC_Website_Agenda_7.20.26.pdf",
       "web_checked": true
@@ -280,8 +674,24 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-05",
       "id": "plwebsite_81726_agendapdf",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "ANX LEGISLATIVE: Meadow Hills, LLC, Petitioner and Owner - Consider adoption of Ordinance for",
+          "context": "LEGISLATIVE: Meadow Hills, LLC, Petitioner and Owner - Consider adoption of Ordinance for voluntary annexation of Parcel number 08I10049B and Parcel number 08I10050V. Parcel is located off E. Sanders St",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "4460 US Hwy",
+          "case": "REZ LEGISLATIVE: Bernardo Carrillo Galinda, Petitioner, and Real Estate Paradise LLC, Owner",
+          "context": "LEGISLATIVE: Bernardo Carrillo Galinda, Petitioner, and Real Estate Paradise LLC, Owner - Request rezoning of Parcel number 08J11047 from RA to LI. Parcel is located at 4460 US Hwy 301 S. and is in the Town\u2019s ETJ",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-08-17",
+      "ti": true,
       "title": "Board of Commissioners 2026-08-17",
       "url": "https://fouroaks-nc.com/documents/646/Website_8.17.26_Agenda.pdf",
       "web_checked": true

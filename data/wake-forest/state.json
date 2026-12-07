@@ -5,8 +5,24 @@
       "board": "Board of Commissioners",
       "first_seen": "2026-12-03",
       "id": "wf10-20-26_bocagenda",
-      "items": [],
+      "items": [
+        {
+          "acres": "16.38",
+          "address": "4925 Unicon Drive",
+          "case": "ANX Planning Items 7.A Consideration of a contiguous annexation submitted by the property owne",
+          "context": "Planning Items 7.A Consideration of a contiguous annexation submitted by the property owner, South Forest LLC, located at 4925 Unicon Drive being Wake County PIN 1739- 51-7399 being approximately 16.38 acres",
+          "pins": []
+        },
+        {
+          "acres": "16.38",
+          "address": "4925 Unicon Drive",
+          "case": "ANX Public hearings / Public Comment 4.A Public Hearing on a contiguous annexation submitted b",
+          "context": "Public hearings / Public Comment 4.A Public Hearing on a contiguous annexation submitted by the property owner, South Forest LLC, located at 4925 Unicon Drive being Wake County PIN 1739517399 being approximately 16.38 acres. BOC Agenda Summary.pdf",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-10-20",
+      "ti": true,
       "title": "Board of Commissioners 2026-10-20",
       "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/10-20-26_bocagenda.pdf",
       "web_checked": true
@@ -39,6 +55,7 @@
       "id": "wf11-17-26_bocagenda",
       "items": [],
       "meeting_date": "2026-11-17",
+      "ti": true,
       "title": "Board of Commissioners 2026-11-17",
       "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/11-17-26_bocagenda.pdf",
       "web_checked": true
@@ -50,6 +67,7 @@
       "id": "wf11-3-26_bocwsagenda",
       "items": [],
       "meeting_date": "2026-11-03",
+      "ti": true,
       "title": "Board of Commissioners Work Session 2026-11-03",
       "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/11-3-26_bocwsagenda.pdf",
       "web_checked": true
@@ -136,6 +154,7 @@
       "id": "wf9-1-26_bocwsagenda",
       "items": [],
       "meeting_date": "2026-09-01",
+      "ti": true,
       "title": "Board of Commissioners Work Session 2026-09-01",
       "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/9-1-26_bocwsagenda.pdf",
       "web_checked": true

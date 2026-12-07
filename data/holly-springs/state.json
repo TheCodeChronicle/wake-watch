@@ -29,8 +29,10 @@
       "id": "cc646",
       "items": [],
       "meeting_date": "2026-09-15",
+      "ti": true,
       "title": "September 15, 2026 Town Council Meeting",
-      "url": "https://hollyspringsnc.portal.civicclerk.com/event/646/files/agenda/3240"
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/646/files/agenda/3240",
+      "web_checked": true
     },
     "cc647": {
       "baseline": false,
@@ -185,10 +187,20 @@
       "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3229,plainText=false)",
       "first_seen": "2026-12-02",
       "id": "cc696",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ Friendship Industrial Project Rezoning",
+          "context": "Friendship Industrial Project Rezoning",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-09-01",
+      "ti": true,
       "title": "September 1, 2026 Land Use Advisory Committee",
-      "url": "https://hollyspringsnc.portal.civicclerk.com/event/696/files/agenda/3229"
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/696/files/agenda/3229",
+      "web_checked": true
     },
     "cc745": {
       "baseline": true,
@@ -199,8 +211,10 @@
       "id": "cc745",
       "items": [],
       "meeting_date": "2026-10-06",
+      "ti": true,
       "title": "October 6, 2026 Land Use Advisory Committee",
-      "url": "https://hollyspringsnc.portal.civicclerk.com/event/745/files/agenda/3247"
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/745/files/agenda/3247",
+      "web_checked": true
     },
     "cc746": {
       "baseline": false,
@@ -211,8 +225,10 @@
       "id": "cc746",
       "items": [],
       "meeting_date": "2026-11-03",
+      "ti": true,
       "title": "November 3, 2026 Land Use Advisory Committee",
-      "url": "https://hollyspringsnc.portal.civicclerk.com/event/746/files/agenda/3266"
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/746/files/agenda/3266",
+      "web_checked": true
     },
     "cc747": {
       "baseline": false,
@@ -250,8 +266,10 @@
       "id": "cc777",
       "items": [],
       "meeting_date": "2026-09-08",
+      "ti": true,
       "title": "September 8, 2026 Town Council Workshop",
-      "url": "https://hollyspringsnc.portal.civicclerk.com/event/777/files/agenda/3239"
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/777/files/agenda/3239",
+      "web_checked": true
     },
     "cc778": {
       "baseline": false,
@@ -262,8 +280,10 @@
       "id": "cc778",
       "items": [],
       "meeting_date": "2026-10-13",
+      "ti": true,
       "title": "October 13, 2026 Town Council Workshop Meeting",
-      "url": "https://hollyspringsnc.portal.civicclerk.com/event/778/files/agenda/3254"
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/778/files/agenda/3254",
+      "web_checked": true
     },
     "cc779": {
       "baseline": false,
@@ -272,10 +292,27 @@
       "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3270,plainText=false)",
       "first_seen": "2026-12-02",
       "id": "cc779",
-      "items": [],
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "SP Festival Street Part II (45 min.) Staff Resource(s): Chris Hills, Sean Ryan, Development S",
+          "context": "Festival Street Part II (45 min.) Staff Resource(s): Chris Hills, Sean Ryan, Development Services, and Grant Meacci Synopsis: At the September 30th Town Council Workshop, staff and consultant Bolton and Menk presented three concept plans to the Town Council to receive feedback and direction on prefe",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA UDO Updates (30 min.) Staff Resource(s): Chris Hills and Sean Ryan, Development Services S",
+          "context": "UDO Updates (30 min.) Staff Resource(s): Chris Hills and Sean Ryan, Development Services Synopsis: At the June 9, 2026 Town Council Workshop, the Town Council authorized staff to proceed with developing a UDO text amendment for future consideration that would support the migration of the Development",
+          "pins": []
+        }
+      ],
       "meeting_date": "2026-11-10",
+      "ti": true,
       "title": "November 10, 2026 Town Council Workshop Meeting",
-      "url": "https://hollyspringsnc.portal.civicclerk.com/event/779/files/agenda/3270"
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/779/files/agenda/3270",
+      "web_checked": true
     },
     "cc780": {
       "baseline": false,
@@ -286,6 +323,7 @@
       "id": "cc780",
       "items": [],
       "meeting_date": "2026-12-08",
+      "ti": true,
       "title": "December 8, 2026 Town Council Workshop",
       "url": "https://hollyspringsnc.portal.civicclerk.com/event/780/files/agenda/3291",
       "web_checked": true
@@ -319,8 +357,10 @@
       "id": "cc811",
       "items": [],
       "meeting_date": "2026-09-01",
+      "ti": true,
       "title": "September 1, 2026 Town Council Quarterly Meeting",
-      "url": "https://hollyspringsnc.portal.civicclerk.com/event/811/files/agenda/3231"
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/811/files/agenda/3231",
+      "web_checked": true
     },
     "cc814": {
       "baseline": false,
@@ -331,8 +371,10 @@
       "id": "cc814",
       "items": [],
       "meeting_date": "2026-12-01",
+      "ti": true,
       "title": "December 1, 2026 Town Council Quarterly Meeting",
-      "url": "https://hollyspringsnc.portal.civicclerk.com/event/814/files/agenda/3288"
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/814/files/agenda/3288",
+      "web_checked": true
     },
     "cc827": {
       "baseline": true,
@@ -343,8 +385,10 @@
       "id": "cc827",
       "items": [],
       "meeting_date": "2026-09-30",
+      "ti": true,
       "title": "September 30, 2026 Town Council Workshop",
-      "url": "https://hollyspringsnc.portal.civicclerk.com/event/827/files/agenda/3246"
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/827/files/agenda/3246",
+      "web_checked": true
     }
   },
   "baseline": false,
@@ -484,6 +528,14 @@
       "time": "19:00",
       "title": "Planning Board",
       "url": "https://hollyspringsnc.portal.civicclerk.com/event/662/files"
+    },
+    {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2027-04-05",
+      "time": "18:30",
+      "title": "Board of Adjustment",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/804/files"
     }
   ]
 }

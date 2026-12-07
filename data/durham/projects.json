@@ -1559,36 +1559,6 @@
     "status_changed": null,
     "type": "Annexation"
   },
-  "case:D2400280": {
-    "baseline": true,
-    "dates": {
-      "approved": "2026-02-12",
-      "completed": null,
-      "construction_start": null,
-      "proposed": "2024-12-06"
-    },
-    "description": "Construction of 21 cottages and 4 multifamily buildings. Level 4 - Administrative Site Plan; planner JALISA HARRIS.",
-    "first_seen": "2026-12-05",
-    "group": "homes",
-    "hearing_date": null,
-    "id": 20847,
-    "key": "case:D2400280",
-    "kind": "Site plan",
-    "lat": 36.04664947292467,
-    "link": null,
-    "link_label": "Town project page",
-    "lon": -78.93905475810554,
-    "lots": null,
-    "master_plan": null,
-    "mf_units": null,
-    "name": "Croasdaile Village Phase IV",
-    "non_res_sq_ft": null,
-    "number": "D2400280",
-    "previous_status": null,
-    "status": "Approved",
-    "status_changed": null,
-    "type": "Site plan"
-  },
   "case:D2400290": {
     "baseline": true,
     "dates": {
