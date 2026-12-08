@@ -830,14 +830,5 @@
     }
   },
   "baseline": false,
-  "meetings": [
-    {
-      "board": "Regular Council",
-      "canceled": false,
-      "date": "2026-12-07",
-      "time": null,
-      "title": "Regular Council",
-      "url": "https://townofarcherlodge.civicweb.net/Portal/MeetingInformation.aspx?Id=2386"
-    }
-  ]
+  "meetings": []
 }

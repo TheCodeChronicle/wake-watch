@@ -963,6 +963,15 @@
       "time": "18:00",
       "title": "Town Council Work Session",
       "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=7ab6e195-df6a-4311-ac3e-03270026bc8e&lang=English"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "category": "Town Council Regular Meeting",
+      "date": "2027-04-06",
+      "time": "18:00",
+      "title": "Town Council Regular Meeting",
+      "url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=44c477e3-60a0-4d58-9a69-b7ae9b5e1e3b&lang=English"
     }
   ]
 }

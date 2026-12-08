@@ -184,14 +184,5 @@
     }
   },
   "baseline": false,
-  "meetings": [
-    {
-      "board": "Board of County Commissioners",
-      "canceled": false,
-      "date": "2026-12-07",
-      "time": "09:00",
-      "title": "Board of County Commissioners",
-      "url": "https://durhamcounty.legistar.com/MeetingDetail.aspx?LEGID=1481&GID=499&G=BD976FD9-4C28-4A4F-B79E-6E39676A59CF"
-    }
-  ]
+  "meetings": []
 }

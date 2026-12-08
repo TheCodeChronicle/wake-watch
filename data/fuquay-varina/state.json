@@ -1236,15 +1236,6 @@
   "baseline": false,
   "meetings": [
     {
-      "board": "Town Board",
-      "canceled": false,
-      "date": "2026-12-07",
-      "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
-      "time": "19:00",
-      "title": "Town Board Meeting",
-      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
-    },
-    {
       "board": "Board of Adjustment",
       "canceled": false,
       "date": "2026-12-14",

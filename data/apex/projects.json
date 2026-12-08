@@ -2034,9 +2034,9 @@
     "name": "Apex Gateway Phase 2C Grading & Infrastructure",
     "non_res_sq_ft": null,
     "number": null,
-    "previous_status": null,
-    "status": "Approved",
-    "status_changed": null,
+    "previous_status": "Approved",
+    "status": "Under Construction",
+    "status_changed": "2026-12-08",
     "type": "Commercial"
   },
   "fid:517": {
@@ -2664,9 +2664,9 @@
     "name": "Apex Gateway Ph 2B Grading and Infrastructure",
     "non_res_sq_ft": null,
     "number": null,
-    "previous_status": null,
-    "status": "Approved",
-    "status_changed": null,
+    "previous_status": "Approved",
+    "status": "Under Construction",
+    "status_changed": "2026-12-08",
     "type": "Commercial"
   },
   "fid:567": {
@@ -2773,7 +2773,7 @@
     "hearing_date": null,
     "id": 571,
     "key": "fid:571",
-    "kind": "Mixed use",
+    "kind": "Commercial",
     "lat": 35.69776,
     "link": "https://www.apexnc.org/DocumentCenter/View/50980/Veridea-East-Village-Non-R",
     "link_label": "Plans and details",
@@ -2787,7 +2787,7 @@
     "previous_status": null,
     "status": "Approved",
     "status_changed": null,
-    "type": "Mixed use"
+    "type": "Commercial"
   },
   "fid:572": {
     "baseline": true,
@@ -5833,7 +5833,7 @@
     "hearing_date": null,
     "id": 746,
     "key": "fid:746",
-    "kind": "Mixed use",
+    "kind": "Commercial",
     "lat": 35.69904,
     "link": "https://www.apexnc.org/DocumentCenter/View/57233",
     "link_label": "Plans and details",
@@ -5847,6 +5847,6 @@
     "previous_status": null,
     "status": "Proposed",
     "status_changed": null,
-    "type": "Mixed use"
+    "type": "Commercial"
   }
 }

@@ -224,12 +224,28 @@
       "url": "https://rolesvillenc.portal.civicclerk.com/event/526/files"
     },
     {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2027-01-12",
+      "time": "12:00",
+      "title": "Board of Adjustment",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/608/files"
+    },
+    {
       "board": "Board of Commissioners",
       "canceled": false,
       "date": "2027-01-19",
       "time": "18:30",
       "title": "Board of Commissioners Meeting",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/560/files"
+    },
+    {
+      "board": "Planning Board",
+      "canceled": false,
+      "date": "2027-01-25",
+      "time": "19:00",
+      "title": "Planning Board",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/595/files"
     },
     {
       "board": "Board of Commissioners",
@@ -240,12 +256,28 @@
       "url": "https://rolesvillenc.portal.civicclerk.com/event/527/files"
     },
     {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2027-02-09",
+      "time": "12:00",
+      "title": "Board of Adjustment",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/609/files"
+    },
+    {
       "board": "Board of Commissioners",
       "canceled": false,
       "date": "2027-02-16",
       "time": "18:30",
       "title": "Board of Commissioners Meeting",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/564/files"
+    },
+    {
+      "board": "Planning Board",
+      "canceled": false,
+      "date": "2027-02-22",
+      "time": "19:00",
+      "title": "Planning Board",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/596/files"
     },
     {
       "board": "Board of Commissioners",
@@ -256,12 +288,36 @@
       "url": "https://rolesvillenc.portal.civicclerk.com/event/552/files"
     },
     {
+      "board": "Board of Adjustment",
+      "canceled": false,
+      "date": "2027-03-09",
+      "time": "12:00",
+      "title": "Board of Adjustment",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/610/files"
+    },
+    {
       "board": "Board of Commissioners",
       "canceled": false,
       "date": "2027-03-16",
       "time": "18:30",
       "title": "Board of Commissioners Meeting",
       "url": "https://rolesvillenc.portal.civicclerk.com/event/565/files"
+    },
+    {
+      "board": "Planning Board",
+      "canceled": false,
+      "date": "2027-03-22",
+      "time": "19:00",
+      "title": "Planning Board",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/597/files"
+    },
+    {
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "date": "2027-04-06",
+      "time": "18:30",
+      "title": "Board of Commissioners Meeting",
+      "url": "https://rolesvillenc.portal.civicclerk.com/event/541/files"
     }
   ]
 }

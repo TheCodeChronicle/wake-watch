@@ -343,22 +343,6 @@
   "baseline": false,
   "meetings": [
     {
-      "board": "Town Council",
-      "canceled": false,
-      "date": "2026-12-07",
-      "time": "15:00",
-      "title": "Town Council Work Session",
-      "url": "https://claytonnc.portal.civicclerk.com/event/1096/files"
-    },
-    {
-      "board": "Town Council",
-      "canceled": false,
-      "date": "2026-12-07",
-      "time": "18:00",
-      "title": "Town Council Regular Meeting",
-      "url": "https://claytonnc.portal.civicclerk.com/event/1070/files"
-    },
-    {
       "board": "Planning Board",
       "canceled": false,
       "date": "2026-12-15",
@@ -381,6 +365,14 @@
       "time": "18:00",
       "title": "Town Council Regular Meeting",
       "url": "https://claytonnc.portal.civicclerk.com/event/1083/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-01-04",
+      "time": "15:00",
+      "title": "Town Council Work Session",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2439/files"
     },
     {
       "board": "Town Council",
@@ -410,6 +402,14 @@
       "board": "Town Council",
       "canceled": false,
       "date": "2027-02-01",
+      "time": "15:00",
+      "title": "Town Council Work Session",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2440/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-02-01",
       "time": "18:00",
       "title": "Town Council Regular Meeting ",
       "url": "https://claytonnc.portal.civicclerk.com/event/2346/files"
@@ -429,6 +429,14 @@
       "time": "18:00",
       "title": "Board of Adjustment Meeting",
       "url": "https://claytonnc.portal.civicclerk.com/event/2415/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-03-01",
+      "time": "15:00",
+      "title": "Town Council Work Session",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2441/files"
     },
     {
       "board": "Town Council",
@@ -469,6 +477,14 @@
       "time": "18:00",
       "title": "Board of Adjustment Meeting",
       "url": "https://claytonnc.portal.civicclerk.com/event/2416/files"
+    },
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2027-04-05",
+      "time": "15:00",
+      "title": "Town Council Work Session",
+      "url": "https://claytonnc.portal.civicclerk.com/event/2442/files"
     },
     {
       "board": "Town Council",

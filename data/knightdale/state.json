@@ -3049,15 +3049,5 @@
     }
   },
   "baseline": false,
-  "meetings": [
-    {
-      "board": "Town Council",
-      "canceled": false,
-      "category": "Knightdale Town Council Meeting",
-      "date": "2026-12-07",
-      "time": "19:00",
-      "title": "Knightdale Town Council Meeting",
-      "url": "https://pub-knightdalenc.escribemeetings.com/Meeting.aspx?Id=91b04144-faae-4188-b488-a865183c4607&lang=English"
-    }
-  ]
+  "meetings": []
 }
