@@ -1246,11 +1246,11 @@
     },
     {
       "board": "Planning Board",
-      "canceled": false,
+      "canceled": true,
       "date": "2026-12-21",
       "location": "John W. Byrne Municipal Building - 134 N. Main Street  Fuquay-Varina NC 27526",
       "time": "18:00",
-      "title": "Planning Board Meeting",
+      "title": "CANCELED - Planning Board Meeting",
       "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
     },
     {

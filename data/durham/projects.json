@@ -3329,6 +3329,36 @@
     "status_changed": null,
     "type": "Site plan"
   },
+  "case:D2500215": {
+    "baseline": false,
+    "dates": {
+      "approved": null,
+      "completed": null,
+      "construction_start": null,
+      "proposed": "2025-08-28"
+    },
+    "description": "New 7200 Commercial Flex building and Parking. Level 4 - Administrative Site Plan; planner JALISA HARRIS.",
+    "first_seen": "2026-12-08",
+    "group": "business",
+    "hearing_date": null,
+    "id": 21624,
+    "key": "case:D2500215",
+    "kind": "Site plan",
+    "lat": 35.92280528282726,
+    "link": null,
+    "link_label": "Town project page",
+    "lon": -78.84264795789528,
+    "lots": null,
+    "master_plan": null,
+    "mf_units": null,
+    "name": "TW Alexander Flex Building",
+    "non_res_sq_ft": null,
+    "number": "D2500215",
+    "previous_status": null,
+    "status": "Proposed",
+    "status_changed": null,
+    "type": "Site plan"
+  },
   "case:D2500216": {
     "baseline": true,
     "dates": {
@@ -5132,7 +5162,7 @@
   "case:D2600010": {
     "baseline": true,
     "dates": {
-      "approved": null,
+      "approved": "2026-12-07",
       "completed": null,
       "construction_start": null,
       "proposed": "2026-01-15"
@@ -5154,9 +5184,9 @@
     "name": "Discovery Charter-Parking Lot",
     "non_res_sq_ft": null,
     "number": "D2600010",
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Approved",
+    "status_changed": "2026-12-08",
     "type": "Site plan"
   },
   "case:D2600014": {
@@ -9504,6 +9534,36 @@
     "name": "Oak Grove Subdivision",
     "non_res_sq_ft": null,
     "number": "D2600274",
+    "previous_status": null,
+    "status": "Proposed",
+    "status_changed": null,
+    "type": "Site plan"
+  },
+  "case:D2600275": {
+    "baseline": false,
+    "dates": {
+      "approved": null,
+      "completed": null,
+      "construction_start": null,
+      "proposed": "2026-11-18"
+    },
+    "description": "Conversion of an existing office campus into a Pre-K through 12th grade school. Level 4 - Administrative Site Plan; planner PEYTON BLANCHARD.",
+    "first_seen": "2026-12-08",
+    "group": "business",
+    "hearing_date": null,
+    "id": 22829,
+    "key": "case:D2600275",
+    "kind": "Site plan",
+    "lat": 35.9400797649085,
+    "link": null,
+    "link_label": "Town project page",
+    "lon": -78.86657455594691,
+    "lots": null,
+    "master_plan": null,
+    "mf_units": null,
+    "name": "Basis Independent School",
+    "non_res_sq_ft": null,
+    "number": "D2600275",
     "previous_status": null,
     "status": "Proposed",
     "status_changed": null,
