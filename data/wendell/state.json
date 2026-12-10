@@ -385,8 +385,56 @@
       "title": "Board of Commissioners 2026-11-25",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&clip_id=191",
       "web_checked": true
+    },
+    "wd2026-12-14": {
+      "baseline": false,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-10",
+      "id": "wd2026-12-14",
+      "items": [
+        {
+          "acres": "19.64",
+          "address": null,
+          "case": "A26-02",
+          "context": "Certificate of Sufficiency and Resolution Fixing the Date of a Public Hearing for a Contiguous Annexation ( A26-02 ) for Approximately 19.64 Acres, PIN: 1784855822, Located at 0 Old Zebulon Road Staff Contact: Bryan Coates Planning Director bcoates@townofwe",
+          "pins": [
+            "1784855822"
+          ]
+        },
+        {
+          "acres": null,
+          "address": "1116 Grady Ray Road",
+          "case": "SUP 26-02",
+          "context": "Special Use Permit ( SUP26-02 ) Approval of the Findings of Fact and Conclusions of Law to Allow a Mixed Use Industrial Project Located at 1108 & 1116 Grady Ray Road (PINS # 1775203905 & 1775103747) Staff Contact:",
+          "pins": [
+            "1775203905",
+            "1775103747"
+          ]
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA PUBLIC HEARINGS 5.a Public Hearing for Zoning Text Amendment (ZTA26-01) to Update the Unif",
+          "context": "PUBLIC HEARINGS 5.a Public Hearing for Zoning Text Amendment (ZTA26-01) to Update the Unified Development Ordinance (UDO) Staff Contact: Stacy Griffin Assistant Planning Director sgriffin@townofwendellnc.gov",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-14",
+      "ti": true,
+      "title": "Board of Commissioners 2026-12-14",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&event_id=430",
+      "web_checked": true
     }
   },
   "baseline": false,
-  "meetings": []
+  "meetings": [
+    {
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "date": "2026-12-14",
+      "time": null,
+      "title": "Board of Commissioners",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&event_id=430"
+    }
+  ]
 }

@@ -799,6 +799,48 @@
       "title": "Board of Adjustment 2026-12-03",
       "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=5268"
     },
+    "esf32ca745-1c80-4092-863e-35610c2d06fa": {
+      "alt_url": "https://pub-townofgarner.escribemeetings.com/Meeting.aspx?Id=f32ca745-1c80-4092-863e-35610c2d06fa&Agenda=Agenda&lang=English",
+      "baseline": false,
+      "board": "Planning Commission",
+      "first_seen": "2026-12-10",
+      "id": "esf32ca745-1c80-4092-863e-35610c2d06fa",
+      "items": [
+        {
+          "acres": "38.98",
+          "address": "6301 Jones Sausage Road",
+          "case": "REZ GZ-26-001, Neighborhood Meeting.pdf General use rezoning request (# GZ-26-001) submitted b",
+          "context": "GZ-26-001, Neighborhood Meeting.pdf General use rezoning request (# GZ-26-001) submitted by Sarah Van Every of McAdams to rezone approximately 38.98 +/- acres from Residential 2 (R2), Light Industrial (LI) and Light Industrial (LI-C62) Conditional to Residential 2 (R2). The site is located at 6301 J",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "REZ General Rezoning Request # GZ-26-001, East Garner Middle School",
+          "context": "General Rezoning Request # GZ-26-001, East Garner Middle School",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA ZTA-26-004, Legislative Compliance Updates.pdf Zoning text amendment request (ZTA-26-004)",
+          "context": "ZTA-26-004, Legislative Compliance Updates.pdf Zoning text amendment request (ZTA-26-004) submitted by staff to address Unified Development Ordinance compliance with recent state legislation including, but not limited to, Session Laws 2026-39, 2026-41, 2026-51, and 2026-59. Requested Action: Motion ",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Zoning Text Amendment Request # ZTA-26-004, Legislative Compliance Updates",
+          "context": "Zoning Text Amendment Request # ZTA-26-004, Legislative Compliance Updates",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-14",
+      "ti": true,
+      "title": "Planning Commission 2026-12-14",
+      "url": "https://pub-townofgarner.escribemeetings.com/FileStream.ashx?DocumentId=5389",
+      "web_checked": true
+    },
     "esfc999a50-32f7-4265-b487-594995147b17": {
       "baseline": true,
       "board": "Planning Commission",

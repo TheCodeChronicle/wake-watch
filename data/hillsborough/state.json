@@ -1129,20 +1129,12 @@
   "baseline": false,
   "meetings": [
     {
-      "board": "Board of Adjustment",
-      "canceled": false,
-      "date": "2026-12-09",
-      "time": "18:00",
-      "title": "Board of Adjustment Regular Meeting",
-      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-dd94644d6dfe44eab9b75f669565b731.pdf"
-    },
-    {
       "board": "Board of Commissioners",
       "canceled": false,
       "date": "2026-12-14",
       "time": "19:00",
       "title": "Board of Commissioners Regular Meeting",
-      "url": "https://hillsborough-nc.municodemeetings.com/"
+      "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Agenda-ccfcad1f838242248adfb16679b397c4.pdf"
     }
   ]
 }

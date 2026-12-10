@@ -32,8 +32,39 @@
       "title": "Town Council 2026-12-01",
       "url": "https://meetings.boardbook.org/Public/Agenda/3901?meeting=780093",
       "web_checked": true
+    },
+    "bb782051": {
+      "baseline": false,
+      "board": "Town Council",
+      "canceled": false,
+      "first_seen": "2026-12-10",
+      "id": "bb782051",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "CZ-26-03",
+          "context": "Conditional Zoning Request - CZ-26-03 : Speaker(s): Planning Director Brent Reck Description: Durwood Stephenson is requesting approval of",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-15",
+      "ti": true,
+      "time": null,
+      "title": "Town Council 2026-12-15",
+      "url": "https://meetings.boardbook.org/Public/Agenda/3901?meeting=782051",
+      "web_checked": true
     }
   },
   "baseline": false,
-  "meetings": []
+  "meetings": [
+    {
+      "board": "Town Council",
+      "canceled": false,
+      "date": "2026-12-15",
+      "time": null,
+      "title": "Town Council",
+      "url": "https://meetings.boardbook.org/Public/Agenda/3901?meeting=782051"
+    }
+  ]
 }

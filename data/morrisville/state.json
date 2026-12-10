@@ -754,14 +754,5 @@
     }
   },
   "baseline": false,
-  "meetings": [
-    {
-      "board": "Town Council",
-      "canceled": false,
-      "date": "2026-12-08",
-      "time": "18:00",
-      "title": "Town Council",
-      "url": "https://www.morrisvillenc.gov/Events-directory/Council-Meeting"
-    }
-  ]
+  "meetings": []
 }

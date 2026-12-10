@@ -917,14 +917,5 @@
     }
   },
   "baseline": false,
-  "meetings": [
-    {
-      "board": "Town Council Meeting Two",
-      "canceled": false,
-      "date": "2026-12-08",
-      "time": null,
-      "title": "Town Council Meeting Two",
-      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11808"
-    }
-  ]
+  "meetings": []
 }

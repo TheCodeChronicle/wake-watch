@@ -677,22 +677,5 @@
     }
   },
   "baseline": false,
-  "meetings": [
-    {
-      "board": "Historic District Commission",
-      "canceled": false,
-      "date": "2026-12-08",
-      "time": "18:30",
-      "title": "Historic District Commission",
-      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2373&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188"
-    },
-    {
-      "board": "Town Council",
-      "canceled": false,
-      "date": "2026-12-09",
-      "time": "18:00",
-      "title": "Town Council",
-      "url": "https://chapelhill.legistar.com/MeetingDetail.aspx?LEGID=2357&GID=695&G=B2734B8A-E6A5-4A62-BE5B-2E714AA20188"
-    }
-  ]
+  "meetings": []
 }
