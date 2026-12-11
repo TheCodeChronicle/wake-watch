@@ -88,6 +88,56 @@
       "title": "November 17, 2026 Town Council Meeting",
       "url": "https://hollyspringsnc.portal.civicclerk.com/event/648/files/agenda/3277"
     },
+    "cc649": {
+      "baseline": false,
+      "board": "Town Council",
+      "file_id": 3294,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3294,plainText=false)",
+      "first_seen": "2026-12-11",
+      "id": "cc649",
+      "items": [
+        {
+          "acres": null,
+          "address": "4917 Friendship Road",
+          "case": "25-REZ-12",
+          "context": "Rezoning 25-REZ-12 4917 Friendship Road",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "26-UDO-02",
+          "context": "Middle Creek Greenway (TOHS Project 21-012) final change order PUBLIC HEARINGS Unified Development Ordinance Amendments 26-UDO-02 Semi-annual Amendments - Legislative Public",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "26-UDO-03",
+          "context": "Hearing Unified Development Ordinance Text Amendments 26-UDO-03 Quasi-Judicial and Administrative",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "A25-08",
+          "context": "Voluntary Annexation A25-08 Twin Springs - Determination of Sufficiency",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": "4917 Friendship Road",
+          "case": "A26-02",
+          "context": "Voluntary Annexation A26-02 4917 Friendship Road - Determination of Sufficiency",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-15",
+      "ti": true,
+      "title": "December 15, 2026 Town Council Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/649/files/agenda/3294",
+      "web_checked": true
+    },
     "cc655": {
       "baseline": true,
       "board": "Planning Board",

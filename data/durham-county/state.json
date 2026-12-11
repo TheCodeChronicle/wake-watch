@@ -194,8 +194,47 @@
       "title": "Board of County Commissioners 2026-12-07",
       "url": "https://durhamcounty.legistar.com/MeetingDetail.aspx?LEGID=1481&GID=499&G=BD976FD9-4C28-4A4F-B79E-6E39676A59CF",
       "web_checked": true
+    },
+    "lg1482": {
+      "baseline": false,
+      "board": "Board of County Commissioners",
+      "canceled": false,
+      "file_url": "https://durhamcounty.legistar1.com/durhamcounty/meetings/2026/12/1482_A_Board_of_County_Commissioners_26-12-14_Meeting_Agenda.pdf",
+      "first_seen": "2026-12-11",
+      "id": "lg1482",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Omnibus 20 (TC2600003) (30min) Agenda Text: The Board is requested to conduct a public hea",
+          "context": "Omnibus 20 (TC2600003) (30min) Agenda Text: The Board is requested to conduct a public hearing to receive comments on the proposed Unified Development Ordinance text amendment. Motions To conduct a public hearing to receive comments and consider the following motions: Motion 1: To adopt an ordinance",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "TCA Public Hearings (30 min) 26-0646 Public Hearing for Unified Development Ordinance Text Ame",
+          "context": "Public Hearings (30 min) 26-0646 Public Hearing for Unified Development Ordinance Text Amendment",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-14",
+      "ti": true,
+      "time": "17:00",
+      "title": "Board of County Commissioners 2026-12-14",
+      "url": "https://durhamcounty.legistar.com/MeetingDetail.aspx?LEGID=1482&GID=499&G=BD976FD9-4C28-4A4F-B79E-6E39676A59CF",
+      "web_checked": true
     }
   },
   "baseline": false,
-  "meetings": []
+  "meetings": [
+    {
+      "board": "Board of County Commissioners",
+      "canceled": false,
+      "date": "2026-12-14",
+      "time": "17:00",
+      "title": "Board of County Commissioners",
+      "url": "https://durhamcounty.legistar.com/MeetingDetail.aspx?LEGID=1482&GID=499&G=BD976FD9-4C28-4A4F-B79E-6E39676A59CF"
+    }
+  ]
 }

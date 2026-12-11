@@ -932,7 +932,7 @@
   "pl:asr-0024-2026": {
     "baseline": true,
     "dates": {
-      "approved": null,
+      "approved": "2026-12-09",
       "completed": null,
       "construction_start": null,
       "proposed": "2026-03-27"
@@ -954,9 +954,9 @@
     "name": "Dslc- North Hills Extension Tower Ii",
     "non_res_sq_ft": null,
     "number": "ASR-0024-2026",
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Approved",
+    "status_changed": "2026-12-11",
     "type": "Other development"
   },
   "pl:asr-0025-2025": {
@@ -1772,7 +1772,7 @@
   "pl:asr-0039-2026": {
     "baseline": true,
     "dates": {
-      "approved": null,
+      "approved": "2026-12-09",
       "completed": null,
       "construction_start": null,
       "proposed": "2026-05-19"
@@ -1794,9 +1794,9 @@
     "name": "Dslc - Affordable Housing - Polly St Rebuild",
     "non_res_sq_ft": null,
     "number": "ASR-0039-2026",
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Approved",
+    "status_changed": "2026-12-11",
     "type": "Other development"
   },
   "pl:asr-0040-2026": {
@@ -4614,6 +4614,36 @@
     "name": "Dslc - Apex Energy",
     "non_res_sq_ft": null,
     "number": "ASR-0099-2026",
+    "previous_status": null,
+    "status": "Proposed",
+    "status_changed": null,
+    "type": "Other development"
+  },
+  "pl:asr-0100-2026": {
+    "baseline": false,
+    "dates": {
+      "approved": null,
+      "completed": null,
+      "construction_start": null,
+      "proposed": "2026-12-09"
+    },
+    "description": "Site plan for a new building or expansion. Developer: Kimley-Horn. Near 2211 S New Hope Rd.",
+    "first_seen": "2026-12-11",
+    "group": "other",
+    "hearing_date": null,
+    "id": 54402,
+    "key": "pl:asr-0100-2026",
+    "kind": "Other development",
+    "lat": 35.741113542620006,
+    "link": "https://raleighnc-energovpub.tylerhost.net/apps/selfservice#/search?m=1&fm=1&ps=10&pn=1&em=true&st=ASR-0100-2026",
+    "link_label": "City plan record",
+    "lon": -78.56127737810706,
+    "lots": null,
+    "master_plan": null,
+    "mf_units": null,
+    "name": "Dslc - Dominium",
+    "non_res_sq_ft": null,
+    "number": "ASR-0100-2026",
     "previous_status": null,
     "status": "Proposed",
     "status_changed": null,
@@ -8036,6 +8066,36 @@
     "number": "SUB-0073-2025",
     "previous_status": null,
     "status": "Approved",
+    "status_changed": null,
+    "type": "Homes"
+  },
+  "pl:sub-0073-2026": {
+    "baseline": false,
+    "dates": {
+      "approved": null,
+      "completed": null,
+      "construction_start": null,
+      "proposed": "2026-12-09"
+    },
+    "description": "Plan to divide land into lots. Developer: Kimley-Horn. Near 2211 S New Hope Rd.",
+    "first_seen": "2026-12-11",
+    "group": "homes",
+    "hearing_date": null,
+    "id": 54403,
+    "key": "pl:sub-0073-2026",
+    "kind": "Homes",
+    "lat": 35.741113542620006,
+    "link": "https://raleighnc-energovpub.tylerhost.net/apps/selfservice#/search?m=1&fm=1&ps=10&pn=1&em=true&st=SUB-0073-2026",
+    "link_label": "City plan record",
+    "lon": -78.56127737810706,
+    "lots": 3,
+    "master_plan": null,
+    "mf_units": null,
+    "name": "Dslc - Dominium",
+    "non_res_sq_ft": null,
+    "number": "SUB-0073-2026",
+    "previous_status": null,
+    "status": "Proposed",
     "status_changed": null,
     "type": "Homes"
   },

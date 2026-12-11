@@ -1559,6 +1559,36 @@
     "status_changed": null,
     "type": "Annexation"
   },
+  "case:BDG2600016": {
+    "baseline": false,
+    "dates": {
+      "approved": null,
+      "completed": null,
+      "construction_start": null,
+      "proposed": "2026-12-09"
+    },
+    "description": "City of durham - water treatment plant Consolidated Annexation; planner Aaron Cain.",
+    "first_seen": "2026-12-11",
+    "group": "other",
+    "hearing_date": null,
+    "id": 22889,
+    "key": "case:BDG2600016",
+    "kind": "Annexation",
+    "lat": 35.89983029402106,
+    "link": null,
+    "link_label": "Town project page",
+    "lon": -78.97740718899604,
+    "lots": null,
+    "master_plan": null,
+    "mf_units": null,
+    "name": "Durham Water Treatment Plant",
+    "non_res_sq_ft": null,
+    "number": "BDG2600016",
+    "previous_status": null,
+    "status": "Proposed",
+    "status_changed": null,
+    "type": "Annexation"
+  },
   "case:D2400290": {
     "baseline": true,
     "dates": {
@@ -6182,7 +6212,7 @@
   "case:D2600070": {
     "baseline": true,
     "dates": {
-      "approved": null,
+      "approved": "2026-12-09",
       "completed": null,
       "construction_start": null,
       "proposed": "2026-03-31"
@@ -6204,9 +6234,9 @@
     "name": "Community Service Facility and Sport Courts",
     "non_res_sq_ft": null,
     "number": "D2600070",
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Approved",
+    "status_changed": "2026-12-11",
     "type": "Site plan"
   },
   "case:D2600072": {
@@ -7357,7 +7387,7 @@
       "construction_start": null,
       "proposed": "2026-06-26"
     },
-    "description": "74 Multi-family for rent unites (Townhomes). Level 4 - Administrative Site Plan; planner PEYTON BLANCHARD.",
+    "description": "74 Multi-family for rent units (Townhomes). Level 4 - Administrative Site Plan; planner PEYTON BLANCHARD.",
     "first_seen": "2026-12-05",
     "group": "homes",
     "hearing_date": null,
@@ -12174,6 +12204,36 @@
     "name": "Pointe Grand Smallwood",
     "non_res_sq_ft": null,
     "number": "Z2600042",
+    "previous_status": null,
+    "status": "Proposed",
+    "status_changed": null,
+    "type": "Rezoning"
+  },
+  "case:Z2600043": {
+    "baseline": false,
+    "dates": {
+      "approved": null,
+      "completed": null,
+      "construction_start": null,
+      "proposed": "2026-12-09"
+    },
+    "description": "Construction of a new drinking Water Treatment Plant for City of Durham Zoning Map Change; planner Aaron Cain.",
+    "first_seen": "2026-12-11",
+    "group": "other",
+    "hearing_date": null,
+    "id": 22896,
+    "key": "case:Z2600043",
+    "kind": "Rezoning",
+    "lat": 35.903994648618,
+    "link": null,
+    "link_label": "Town project page",
+    "lon": -78.97850992756236,
+    "lots": null,
+    "master_plan": null,
+    "mf_units": null,
+    "name": "Durham Water Treatment Plant",
+    "non_res_sq_ft": null,
+    "number": "Z2600043",
     "previous_status": null,
     "status": "Proposed",
     "status_changed": null,

@@ -914,8 +914,30 @@
       "title": "Special Appearance Commission - 07 Dec 2026",
       "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11809",
       "web_checked": true
+    },
+    "cw11810": {
+      "baseline": false,
+      "board": "Appearance Commission",
+      "file_url": "https://selma.civicweb.net/document/137638/Appearance%20Commission%20-%2021%20Dec%202026.pdf?handle=514998D389074585B9F99480F1C17173",
+      "first_seen": "2026-12-11",
+      "id": "cw11810",
+      "items": [],
+      "meeting_date": "2026-12-21",
+      "ti": true,
+      "title": "Appearance Commission - 21 Dec 2026",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11810",
+      "web_checked": true
     }
   },
   "baseline": false,
-  "meetings": []
+  "meetings": [
+    {
+      "board": "Appearance Commission",
+      "canceled": false,
+      "date": "2026-12-21",
+      "time": null,
+      "title": "Appearance Commission",
+      "url": "https://selma.civicweb.net/Portal/MeetingInformation.aspx?Id=11810"
+    }
+  ]
 }
