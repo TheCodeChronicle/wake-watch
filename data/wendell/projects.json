@@ -2162,12 +2162,12 @@
   "oid:217": {
     "baseline": true,
     "dates": {
-      "approved": null,
+      "approved": "2026-11-30",
       "completed": null,
       "construction_start": null,
-      "proposed": "2026-11-30"
+      "proposed": null
     },
-    "description": "A Planned Unit Development (PUD) has been proposed for a 50-acre Industrial and Commercial development known as Dock Eighty-Seven",
+    "description": "A Planned Unit Development (PUD) has been approved by the Town Board for a 50-acre Industrial and Commercial development known as Dock Eighty-Seven.",
     "first_seen": "2026-12-03",
     "group": "business",
     "hearing_date": null,
@@ -2184,9 +2184,9 @@
     "name": "Dock Eighty-Seven PUD",
     "non_res_sq_ft": null,
     "number": null,
-    "previous_status": null,
-    "status": "Proposed",
-    "status_changed": null,
+    "previous_status": "Proposed",
+    "status": "Approved",
+    "status_changed": "2026-12-12",
     "type": "Commercial"
   },
   "oid:219": {
@@ -2242,6 +2242,36 @@
     "master_plan": null,
     "mf_units": null,
     "name": "Davistown Road",
+    "non_res_sq_ft": null,
+    "number": null,
+    "previous_status": null,
+    "status": "Proposed",
+    "status_changed": null,
+    "type": "Homes"
+  },
+  "oid:227": {
+    "baseline": false,
+    "dates": {
+      "approved": null,
+      "completed": null,
+      "construction_start": null,
+      "proposed": "2026-12-11"
+    },
+    "description": "A Conditional District Master Plan is in review for a 66 single family home community.",
+    "first_seen": "2026-12-12",
+    "group": "homes",
+    "hearing_date": null,
+    "id": 227,
+    "key": "oid:227",
+    "kind": "Homes",
+    "lat": 35.785806,
+    "link": "https://wendell-plan.maps.arcgis.com/sharing/rest/content/items/f6bb0ec0f2af4841a1fd7625b74ac55d/data",
+    "link_label": "Plans and details",
+    "lon": -78.397112,
+    "lots": 66,
+    "master_plan": null,
+    "mf_units": null,
+    "name": "Whites Lane",
     "non_res_sq_ft": null,
     "number": null,
     "previous_status": null,

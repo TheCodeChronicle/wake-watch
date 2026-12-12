@@ -119,36 +119,6 @@
     "status_changed": null,
     "type": "Public project"
   },
-  "fid:235": {
-    "baseline": true,
-    "dates": {
-      "approved": "2017-01-26",
-      "completed": null,
-      "construction_start": null,
-      "proposed": null
-    },
-    "description": "Latest action: TRC Approved (2017-01-26). Town planner: Bruce Venable.",
-    "first_seen": "2026-12-02",
-    "group": "business",
-    "hearing_date": null,
-    "id": 235,
-    "key": "fid:235",
-    "kind": "Commercial",
-    "lat": 35.738168,
-    "link": "http://www.apexnc.org/DocumentCenter/View/14582",
-    "link_label": "Plans and details",
-    "lon": -78.889061,
-    "lots": null,
-    "master_plan": null,
-    "mf_units": null,
-    "name": "Olive Chapel Professional Park",
-    "non_res_sq_ft": null,
-    "number": null,
-    "previous_status": null,
-    "status": "Under Construction",
-    "status_changed": null,
-    "type": "Commercial"
-  },
   "fid:240": {
     "baseline": true,
     "dates": {

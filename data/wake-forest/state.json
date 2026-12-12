@@ -91,6 +91,26 @@
       "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/12-1-26_bocwsagenda.pdf",
       "web_checked": true
     },
+    "wf12-15-26_bocagenda": {
+      "baseline": false,
+      "board": "Board of Commissioners",
+      "first_seen": "2026-12-12",
+      "id": "wf12-15-26_bocagenda",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "TA-24-01",
+          "context": "Public Hearing and discussion on LEGISLATIVE CASE TA-24-01 , Repeal of Existing Unified Development Ordinance and Adoption of New Unified Development Ordinance",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-15",
+      "ti": true,
+      "title": "Board of Commissioners 2026-12-15",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/12-15-26_bocagenda.pdf",
+      "web_checked": true
+    },
     "wf8-18-26_bocagenda": {
       "baseline": true,
       "board": "Board of Commissioners",
@@ -182,5 +202,14 @@
     }
   },
   "baseline": false,
-  "meetings": []
+  "meetings": [
+    {
+      "board": "Board of Commissioners",
+      "canceled": false,
+      "date": "2026-12-15",
+      "time": null,
+      "title": "Board of Commissioners",
+      "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/12-15-26_bocagenda.pdf"
+    }
+  ]
 }

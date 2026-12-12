@@ -218,6 +218,42 @@
       "title": "November 18, 2026 Planning Board Meeting",
       "url": "https://hollyspringsnc.portal.civicclerk.com/event/658/files/agenda/3274"
     },
+    "cc659": {
+      "baseline": false,
+      "board": "Planning Board",
+      "file_id": 3296,
+      "file_url": "https://hollyspringsnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3296,plainText=false)",
+      "first_seen": "2026-12-12",
+      "id": "cc659",
+      "items": [
+        {
+          "acres": null,
+          "address": null,
+          "case": "25-REZ-10",
+          "context": "Rezoning 25-REZ-10 Twin Springs UDO Text Amendments",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "26-UDO-02",
+          "context": "Unified Development Ordinance Amendments 26-UDO-02 Semi-annual Amendments Unified Development Ordinance Text Amendments",
+          "pins": []
+        },
+        {
+          "acres": null,
+          "address": null,
+          "case": "26-UDO-03",
+          "context": "Semi-annual Amendments Unified Development Ordinance Text Amendments 26-UDO-03 Quasi-Judicial and Administrative",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-16",
+      "ti": true,
+      "title": "December 16, 2026 Planning Board Meeting",
+      "url": "https://hollyspringsnc.portal.civicclerk.com/event/659/files/agenda/3296",
+      "web_checked": true
+    },
     "cc671": {
       "baseline": true,
       "board": "Development Review Committee",

@@ -424,6 +424,33 @@
       "title": "Board of Commissioners 2026-12-14",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&event_id=430",
       "web_checked": true
+    },
+    "wd2026-12-16": {
+      "baseline": false,
+      "board": "Planning Board",
+      "first_seen": "2026-12-12",
+      "id": "wd2026-12-16",
+      "items": [
+        {
+          "acres": "13.59",
+          "address": "2201 Wendell Boulevard",
+          "case": "CD 26-03",
+          "context": "CD26-03 - Request to Rezone Approximately +/- 13.59 Acres Located at 2201 Wendell Boulevard from Neighborhood Center (NC) Zoning District to Manufacturing & Industrial Conditional District (MI-CD) to",
+          "pins": []
+        },
+        {
+          "acres": "13.59",
+          "address": "2201 Wendell Boulevard",
+          "case": "REZ NEW BUSINESS 3.a CD26-03 - Request to Rezone Approximately +/- 13.59 Acres Located at 2201",
+          "context": "NEW BUSINESS 3.a CD26-03 - Request to Rezone Approximately +/- 13.59 Acres Located at 2201 Wendell Boulevard from Neighborhood Center (NC) Zoning District to Manufacturing & Industrial Conditional District (MI-CD) to Create an Industrial Warehouse. Staff Contact: Kevin McCarthy Planner III kmccarthy",
+          "pins": []
+        }
+      ],
+      "meeting_date": "2026-12-16",
+      "ti": true,
+      "title": "Planning Board 2026-12-16",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&event_id=469",
+      "web_checked": true
     }
   },
   "baseline": false,
@@ -435,6 +462,14 @@
       "time": null,
       "title": "Board of Commissioners",
       "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&event_id=430"
+    },
+    {
+      "board": "Planning Board",
+      "canceled": false,
+      "date": "2026-12-16",
+      "time": null,
+      "title": "Planning Board",
+      "url": "https://townofwendellnc.granicus.com/AgendaViewer.php?view_id=2&event_id=469"
     }
   ]
 }
